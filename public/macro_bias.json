@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-11-30T03:46:38Z",
+ "timestamp_utc": "2026-11-30T04:02:04Z",
  "bias": -0.171,
  "confidence": 0.093,
  "regime": "moderatamente sfavorevole",
@@ -32,6 +32,7 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
+  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -44,32 +45,32 @@
     "ora": "2026-11-29T19:00:13.000-0500",
     "unita_variazioni": "pb",
     "var_1h": 0.0,
-    "var_4h": -1.1,
+    "var_4h": 0.0,
     "var_24h": 0.2
    },
    "tasso_10y": {
-    "ultimo": 4.956,
-    "ora": "2026-11-29T22:45:55.000-0500",
+    "ultimo": 4.944,
+    "ora": "2026-11-29T23:00:25.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 2.0,
-    "var_4h": 1.6,
-    "var_24h": 2.2
+    "var_1h": 0.8,
+    "var_4h": 0.4,
+    "var_24h": 1.0
    },
    "tasso_2y": {
-    "ultimo": 4.724,
-    "ora": "2026-11-29T22:45:20.000-0500",
+    "ultimo": 4.716,
+    "ora": "2026-11-29T22:58:56.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 1.4,
-    "var_4h": 1.2,
-    "var_24h": 2.0
+    "var_1h": 0.6,
+    "var_4h": 0.2,
+    "var_24h": 1.2
    },
    "dollaro_dxy": {
-    "ultimo": 104.175,
-    "ora": "2026-11-29T22:45:55.000-0500",
+    "ultimo": 104.149,
+    "ora": "2026-11-29T23:01:14.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.013,
-    "var_4h": 0.108,
-    "var_24h": 0.155
+    "var_1h": -0.012,
+    "var_4h": 0.072,
+    "var_24h": 0.13
    },
    "vix": {
     "ultimo": 23.81,
@@ -96,12 +97,12 @@
     "var_24h": 1.177
    },
    "petrolio_wti": {
-    "ultimo": 84.04,
-    "ora": "2026-11-29T22:35:52.000-0500",
+    "ultimo": 84.09,
+    "ora": "2026-11-29T22:51:10.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.937,
-    "var_4h": 0.961,
-    "var_24h": 1.156
+    "var_1h": 0.997,
+    "var_4h": 1.106,
+    "var_24h": 1.216
    },
    "rame": {
     "ultimo": 5.5065,
@@ -120,15 +121,15 @@
     "var_24h": 2.122
    },
    "usdcny": {
-    "ultimo": 6.6534,
-    "ora": "2026-11-29T22:45:00.000-0500",
+    "ultimo": 6.6533,
+    "ora": "2026-11-29T23:00:00.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.002,
-    "var_4h": -0.012,
-    "var_24h": -0.012
+    "var_1h": -0.003,
+    "var_4h": -0.014,
+    "var_24h": -0.014
    },
-   "punteggio_4h": -0.019,
-   "punteggio_24h": -0.175,
+   "punteggio_4h": -0.034,
+   "punteggio_24h": -0.145,
    "rapporto_oro_argento": 83.92
   },
   "etf": {
@@ -298,48 +299,41 @@
   "banche_centrali": {
    "titoli_45g": [
     {
-     "titolo": "Central Bank Gold Statistics: September 2026 | Post by Marissa Salim | Insights - World Gold Council",
-     "data": "2026-11-04"
-    },
-    {
      "titolo": "Natixis Says Gold Could Hit $3,340. What the Data Shows - GoldSilver",
      "data": "2026-11-24"
     },
     {
-     "titolo": "Algeria leads Africa’s central bank gold rankings as Tanzania claims fifth place - Yahoo Finance",
-     "data": "2026-11-20"
-    },
-    {
-     "titolo": "Gold demand remains near record highs as central bank buying surges 42% – WGC - Kitco",
-     "data": "2026-11-03"
-    },
-    {
-     "titolo": "Central Bank Gold Buying: Why 39 Tonnes Matters - GoldSilver",
-     "data": "2026-10-16"
+     "titolo": "Central Bank Gold Statistics: September 2026 | Post by Marissa Salim | Insights - World Gold Council",
+     "data": "2026-11-04"
     },
     {
      "titolo": "China gold market update: Robust demand in October | Post by Ray Jia | Insights - World Gold Council",
      "data": "2026-11-17"
     },
     {
-     "titolo": "Central bank buying and ETF inflows support gold demand in Q3 - World Gold Council",
-     "data": "2026-11-03"
+     "titolo": "Gold faces renewed pressure from rising real yields: Wells Fargo - TradingView",
+     "data": "2026-11-24"
     },
     {
-     "titolo": "World Gold Council: Global central banks reported net gold purchases of 61 tonnes in September, marking the highest monthly total since 2026. - Moomoo",
-     "data": "2026-11-19"
+     "titolo": "Gold Demand Holds Firm as Central Banks Buy Into the Price Collapse - Investing.com",
+     "data": "2026-11-23"
+    },
+    {
+     "titolo": "China’s Gold Buying Spree Crosses $209 Billion: Is Beijing Preparing for a World Beyond the US Dollar? - theopenpress.in",
+     "data": "2026-11-29"
+    },
+    {
+     "titolo": "Your gold ETFs are falling, but central banks continue buying bullion. Is this a sign to invest in yellow - The Economic Times",
+     "data": "2026-11-24"
+    },
+    {
+     "titolo": "Explained: Why did central banks just buy 320 tonnes of gold this quarter and can this last amid uncertain - The Economic Times",
+     "data": "2026-11-18"
     }
    ],
    "pboc_mesi_di_acquisti": null,
    "prossimo_dato_pboc_utc": "2026-12-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
-  },
-  "geopolitica": {
-   "intensita_24h": 3.1837,
-   "media_30g": 3.0076,
-   "z": 0.21,
-   "allarme": false,
-   "punteggio": 0.104
   },
   "sintesi": "tagli Fed prezzati in calo"
  },
