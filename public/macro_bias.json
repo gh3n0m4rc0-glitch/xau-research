@@ -1,16 +1,16 @@
 {
- "timestamp_utc": "2026-11-30T01:46:33Z",
- "bias": -0.171,
+ "timestamp_utc": "2026-11-30T02:02:13Z",
+ "bias": -0.19,
  "confidence": 0.093,
  "regime": "moderatamente sfavorevole",
- "summary": "Macro ribassista (bias -0.17, conf 0.09): inflazione attesa contro oro (-0.94); VIX pro oro (+0.91); dollaro contro oro (-0.72); tasso 2y (Fed) pro oro (+0.55) | reale 10y 2.73%",
+ "summary": "Macro ribassista (bias -0.19, conf 0.09): inflazione attesa contro oro (-0.94); VIX pro oro (+0.91); dollaro contro oro (-0.72); tasso 2y (Fed) pro oro (+0.55) | reale 10y 2.73%",
  "components": {
   "real_yield_10y": -0.068,
   "dollar_broad": -0.724,
   "nominal_2y": 0.55,
   "breakeven_10y": -0.939,
   "vix": 0.912,
-  "cot": 0.0
+  "cot": null
  },
  "news": {},
  "risk_flags": [],
@@ -26,10 +26,12 @@
   "nominal_2y": "FRED",
   "breakeven_10y": "FRED",
   "vix": "FRED",
-  "cot": "CFTC",
+  "cot": "MANCA: 503 Server Error: Service Unavailable for url: https://publicreporting.cftc.gov/resource/72hh-3qpy.j",
   "calendario": "ForexFactory"
  },
- "fonti_mancanti": [],
+ "fonti_mancanti": [
+  "cot"
+ ],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
   "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
@@ -49,28 +51,28 @@
     "var_24h": 0.2
    },
    "tasso_10y": {
-    "ultimo": 4.942,
-    "ora": "2026-11-29T20:45:38.000-0500",
+    "ultimo": 4.944,
+    "ora": "2026-11-29T21:01:07.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 0.0,
-    "var_4h": 0.6,
-    "var_24h": 0.8
+    "var_1h": 0.2,
+    "var_4h": 0.8,
+    "var_24h": 1.0
    },
    "tasso_2y": {
-    "ultimo": 4.708,
-    "ora": "2026-11-29T20:45:05.000-0500",
+    "ultimo": 4.712,
+    "ora": "2026-11-29T21:01:11.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": -0.2,
-    "var_4h": -0.2,
-    "var_24h": 0.4
+    "var_1h": 0.2,
+    "var_4h": 0.2,
+    "var_24h": 0.8
    },
    "dollaro_dxy": {
-    "ultimo": 104.213,
-    "ora": "2026-11-29T20:45:49.000-0500",
+    "ultimo": 104.242,
+    "ora": "2026-11-29T21:01:23.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.094,
-    "var_4h": 0.191,
-    "var_24h": 0.191
+    "var_1h": 0.122,
+    "var_4h": 0.199,
+    "var_24h": 0.219
    },
    "vix": {
     "ultimo": 23.81,
@@ -81,12 +83,12 @@
     "var_24h": -2.99
    },
    "oro_futures": {
-    "ultimo": 3682.5,
-    "ora": "2026-11-29T20:35:25.000-0500",
+    "ultimo": 3673.7,
+    "ora": "2026-11-29T20:44:25.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.038,
-    "var_4h": 1.179,
-    "var_24h": 1.179
+    "var_1h": -0.201,
+    "var_4h": 0.937,
+    "var_24h": 0.937
    },
    "argento": {
     "ultimo": 44.265,
@@ -97,20 +99,20 @@
     "var_24h": 2.544
    },
    "petrolio_wti": {
-    "ultimo": 83.25,
-    "ora": "2026-11-29T20:35:49.000-0500",
+    "ultimo": 83.46,
+    "ora": "2026-11-29T20:51:21.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.072,
-    "var_4h": 0.205,
-    "var_24h": 0.205
+    "var_1h": 0.325,
+    "var_4h": 0.457,
+    "var_24h": 0.457
    },
    "rame": {
-    "ultimo": 5.527,
-    "ora": "2026-11-29T20:13:17.000-0500",
+    "ultimo": 5.5065,
+    "ora": "2026-11-29T20:39:04.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.361,
-    "var_4h": 0.181,
-    "var_24h": 0.181
+    "var_1h": -0.73,
+    "var_4h": -0.19,
+    "var_24h": -0.19
    },
    "gld": {
     "ultimo": 334.4,
@@ -121,23 +123,23 @@
     "var_24h": 2.122
    },
    "usdcny": {
-    "ultimo": 6.6542,
-    "ora": "2026-11-29T20:45:00.000-0500",
+    "ultimo": 6.6535,
+    "ora": "2026-11-29T21:01:00.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.0,
-    "var_4h": 0.0,
-    "var_24h": 0.0
+    "var_1h": -0.011,
+    "var_4h": -0.011,
+    "var_24h": -0.011
    },
-   "punteggio_4h": -0.21,
-   "punteggio_24h": -0.213,
-   "rapporto_oro_argento": 83.19
+   "punteggio_4h": -0.206,
+   "punteggio_24h": -0.224,
+   "rapporto_oro_argento": 82.99
   },
   "etf": {
-   "gld_tonnellate_stimate": 1018.5,
+   "gld_tonnellate_stimate": 1020.9,
    "data": "2026-11-30",
    "giorni_di_storico": 22,
    "nota": "stima: azioni in circolazione x prezzo GLD / prezzo oro",
-   "flusso_5g_t": -20.4,
+   "flusso_5g_t": -18.0,
    "flusso_20g_t": null,
    "punteggio": null
   },
@@ -287,14 +289,6 @@
      "dove": "Before the U.S. House Financial Services Committee"
     }
    ]
-  },
-  "cot_flusso": {
-   "data": "2026-11-17",
-   "netto_fondi_pct_oi": 25.2,
-   "percentile_3anni": 0.17,
-   "variazione_4sett_pct_oi": -0.7,
-   "flusso_z": -0.1,
-   "punteggio_flusso": -0.068
   },
   "banche_centrali": {
    "titoli_45g": [
@@ -695,7 +689,7 @@
   "agli_analisti": false
  },
  "news_giudicate": false,
- "fonti_mancanti_testo": "",
+ "fonti_mancanti_testo": "posizionamento COT",
  "extra_sintesi": "Terminale: oro rialzista 30/100, fondi leggeri (21/100) | tassi/dollaro ultime 4h contro oro (-0.21); tagli Fed prezzati in calo",
  "ultimo_dato": ""
 }
