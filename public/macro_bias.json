@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-11-30T21:46:36Z",
+ "timestamp_utc": "2026-11-30T22:02:17Z",
  "bias": -0.273,
  "confidence": 0.303,
  "regime": "moderatamente sfavorevole",
@@ -32,7 +32,6 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
-  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -42,42 +41,42 @@
   "intraday": {
    "tasso_reale_10y": {
     "ultimo": 2.802,
-    "ora": "2026-11-30T16:45:16.000-0500",
+    "ora": "2026-11-30T16:58:26.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 2.8,
-    "var_4h": 0.1,
+    "var_1h": 2.4,
+    "var_4h": 0.5,
     "var_24h": 1.9
    },
    "tasso_10y": {
-    "ultimo": 4.956,
-    "ora": "2026-11-30T16:45:41.000-0500",
+    "ultimo": 4.958,
+    "ora": "2026-11-30T17:01:02.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 2.8,
-    "var_4h": -0.8,
-    "var_24h": 2.2
+    "var_1h": 2.4,
+    "var_4h": -0.2,
+    "var_24h": 2.4
    },
    "tasso_2y": {
-    "ultimo": 4.758,
-    "ora": "2026-11-30T16:44:36.000-0500",
+    "ultimo": 4.764,
+    "ora": "2026-11-30T17:01:05.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 2.1,
-    "var_4h": -0.8,
-    "var_24h": 5.4
+    "var_1h": 2.3,
+    "var_4h": 0.4,
+    "var_24h": 6.0
    },
    "dollaro_dxy": {
-    "ultimo": 104.432,
-    "ora": "2026-11-30T16:45:51.000-0500",
+    "ultimo": 104.436,
+    "ora": "2026-11-30T17:01:19.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.025,
-    "var_4h": -0.092,
-    "var_24h": 0.402
+    "var_1h": 0.006,
+    "var_4h": -0.102,
+    "var_24h": 0.406
    },
    "vix": {
     "ultimo": 21.96,
     "ora": "2026-11-30T16:15:01.000-0500",
     "unita_variazioni": "punti",
-    "var_1h": -0.09,
-    "var_4h": -0.53,
+    "var_1h": 0.28,
+    "var_4h": -0.37,
     "var_24h": -1.85
    },
    "oro_futures": {
@@ -98,10 +97,10 @@
    },
    "petrolio_wti": {
     "ultimo": 82.57,
-    "ora": "2026-11-30T16:35:53.000-0500",
+    "ora": "2026-11-30T16:50:39.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.242,
-    "var_4h": -1.374,
+    "var_1h": -0.23,
+    "var_4h": -1.244,
     "var_24h": -0.614
    },
    "rame": {
@@ -116,8 +115,8 @@
     "ultimo": 332.15,
     "ora": "2026-11-30T16:10:00.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.045,
-    "var_4h": -0.174,
+    "var_1h": -0.138,
+    "var_4h": -0.24,
     "var_24h": -0.673
    },
    "usdcny": {
@@ -126,10 +125,10 @@
     "unita_variazioni": "%",
     "var_1h": 0.0,
     "var_4h": 0.0,
-    "var_24h": -0.03
+    "var_24h": 0.0
    },
-   "punteggio_4h": 0.017,
-   "punteggio_24h": -0.412,
+   "punteggio_4h": 0.001,
+   "punteggio_24h": -0.415,
    "rapporto_oro_argento": 85.01
   },
   "etf": {
@@ -253,6 +252,11 @@
    ],
    "testimonianze": [
     {
+     "titolo": "Bowman, Supervision and Regulation",
+     "link": "https://www.federalreserve.gov/newsevents/testimony/bowman20261201a.htm",
+     "data": "Mon, 30 Nov 2026 22:00:00 GMT"
+    },
+    {
      "titolo": "Warsh, Semiannual Monetary Policy Report to the Congress",
      "link": "https://www.federalreserve.gov/newsevents/testimony/warsh20260714a.htm",
      "data": "Tue, 14 Jul 2026 12:30:00 GMT"
@@ -271,11 +275,6 @@
      "titolo": "Bowman, Supervision and Regulation",
      "link": "https://www.federalreserve.gov/newsevents/testimony/bowman20260226a.htm",
      "data": "Wed, 25 Feb 2026 23:00:00 GMT"
-    },
-    {
-     "titolo": "Bowman, Supervision and Regulation",
-     "link": "https://www.federalreserve.gov/newsevents/testimony/bowman20251202a.htm",
-     "data": "Tue, 2 Dec 2025 15:00:00 GMT"
     }
    ],
    "agenda_7g": [
@@ -299,33 +298,48 @@
   "banche_centrali": {
    "titoli_45g": [
     {
-     "titolo": "Natixis Says Gold Could Hit $3,340. What the Data Shows - GoldSilver",
-     "data": "2026-11-24"
-    },
-    {
      "titolo": "Central Bank Gold Statistics: September 2026 | Post by Marissa Salim | Insights - World Gold Council",
      "data": "2026-11-04"
     },
     {
-     "titolo": "Gold faces renewed pressure from rising real yields: Wells Fargo - TradingView",
+     "titolo": "Algeria leads Africa’s central bank gold rankings as Tanzania claims fifth place - Yahoo Finance",
+     "data": "2026-11-20"
+    },
+    {
+     "titolo": "Natixis Says Gold Could Hit $3,340. What the Data Shows - GoldSilver",
      "data": "2026-11-24"
     },
     {
-     "titolo": "China’s Gold Buying Spree Crosses $209 Billion: Is Beijing Preparing for a World Beyond the US Dollar? - theopenpress.in",
-     "data": "2026-11-29"
+     "titolo": "Gold demand remains near record highs as central bank buying surges 42% – WGC - Kitco",
+     "data": "2026-11-03"
     },
     {
-     "titolo": "Gold Price Today: China Is Sending a Signal - CaptainAltcoin",
-     "data": "2026-11-30"
+     "titolo": "Central bank buying and ETF inflows support gold demand in Q3 - World Gold Council",
+     "data": "2026-11-03"
     },
     {
-     "titolo": "Your gold ETFs are falling, but central banks continue buying bullion. Is this a sign to invest in yellow - The Economic Times",
-     "data": "2026-11-24"
+     "titolo": "World Gold Council: Global central banks reported net gold purchases of 61 tonnes in September, marking the highest monthly total since 2026. - Moomoo",
+     "data": "2026-11-19"
+    },
+    {
+     "titolo": "Gold Buyers Split in Q3. Central Banks Bought 42% More - GoldSilver",
+     "data": "2026-11-03"
+    },
+    {
+     "titolo": "Poland central bank chief leaves door open to more gold buying after hitting 700-ton target - Mining.com",
+     "data": "2026-11-05"
     }
    ],
    "pboc_mesi_di_acquisti": null,
    "prossimo_dato_pboc_utc": "2026-12-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
+  },
+  "geopolitica": {
+   "intensita_24h": 2.9694,
+   "media_30g": 3.0076,
+   "z": -0.05,
+   "allarme": false,
+   "punteggio": 0.0
   },
   "sintesi": "tagli Fed prezzati in calo"
  },
