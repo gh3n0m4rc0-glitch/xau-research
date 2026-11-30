@@ -1,16 +1,16 @@
 {
- "timestamp_utc": "2026-11-30T05:02:11Z",
- "bias": -0.171,
+ "timestamp_utc": "2026-11-30T05:16:33Z",
+ "bias": -0.19,
  "confidence": 0.093,
  "regime": "moderatamente sfavorevole",
- "summary": "Macro ribassista (bias -0.17, conf 0.09): inflazione attesa contro oro (-0.94); VIX pro oro (+0.91); dollaro contro oro (-0.72); tasso 2y (Fed) pro oro (+0.55) | reale 10y 2.73%",
+ "summary": "Macro ribassista (bias -0.19, conf 0.09): inflazione attesa contro oro (-0.94); VIX pro oro (+0.91); dollaro contro oro (-0.72); tasso 2y (Fed) pro oro (+0.55) | reale 10y 2.73%",
  "components": {
   "real_yield_10y": -0.068,
   "dollar_broad": -0.724,
   "nominal_2y": 0.55,
   "breakeven_10y": -0.939,
   "vix": 0.912,
-  "cot": 0.0
+  "cot": null
  },
  "news": {},
  "risk_flags": [],
@@ -26,13 +26,14 @@
   "nominal_2y": "FRED",
   "breakeven_10y": "FRED",
   "vix": "FRED",
-  "cot": "CFTC",
+  "cot": "MANCA: 503 Server Error: Service Unavailable for url: https://publicreporting.cftc.gov/resource/72hh-3qpy.j",
   "calendario": "ForexFactory"
  },
- "fonti_mancanti": [],
+ "fonti_mancanti": [
+  "cot"
+ ],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
-  "notizie banche centrali: 429 Client Error: Too Many Requests for url: https://news.go",
   "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
@@ -50,28 +51,28 @@
     "var_24h": 0.2
    },
    "tasso_10y": {
-    "ultimo": 4.946,
-    "ora": "2026-11-30T00:00:07.000-0500",
+    "ultimo": 4.952,
+    "ora": "2026-11-30T00:13:11.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 0.2,
-    "var_4h": 0.2,
-    "var_24h": 1.2
+    "var_1h": 0.8,
+    "var_4h": 0.8,
+    "var_24h": 1.8
    },
    "tasso_2y": {
-    "ultimo": 4.72,
-    "ora": "2026-11-30T00:00:28.000-0500",
+    "ultimo": 4.726,
+    "ora": "2026-11-30T00:15:52.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 0.4,
-    "var_4h": 0.6,
-    "var_24h": 1.6
+    "var_1h": 1.0,
+    "var_4h": 1.2,
+    "var_24h": 2.2
    },
    "dollaro_dxy": {
-    "ultimo": 104.103,
-    "ora": "2026-11-30T00:01:18.000-0500",
+    "ultimo": 104.139,
+    "ora": "2026-11-30T00:15:52.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.044,
-    "var_4h": -0.03,
-    "var_24h": 0.086
+    "var_1h": -0.025,
+    "var_4h": -0.036,
+    "var_24h": 0.12
    },
    "vix": {
     "ultimo": 23.81,
@@ -94,16 +95,16 @@
     "ora": "2026-11-29",
     "unita_variazioni": "%",
     "var_1h": 0.0,
-    "var_4h": -0.194,
+    "var_4h": -2.085,
     "var_24h": 1.177
    },
    "petrolio_wti": {
-    "ultimo": 84.08,
-    "ora": "2026-11-29",
+    "ultimo": 84.17,
+    "ora": "2026-11-30T00:05:44.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.012,
-    "var_4h": 1.228,
-    "var_24h": 1.204
+    "var_1h": 0.25,
+    "var_4h": 1.507,
+    "var_24h": 1.312
    },
    "rame": {
     "ultimo": 5.55,
@@ -123,14 +124,14 @@
    },
    "usdcny": {
     "ultimo": 6.6533,
-    "ora": "2026-11-30T00:01:00.000-0500",
+    "ora": "2026-11-30T00:15:00.000-0500",
     "unita_variazioni": "%",
     "var_1h": 0.0,
     "var_4h": -0.014,
     "var_24h": -0.014
    },
-   "punteggio_4h": 0.091,
-   "punteggio_24h": -0.118,
+   "punteggio_4h": 0.097,
+   "punteggio_24h": -0.144,
    "rapporto_oro_argento": 84.11
   },
   "etf": {
@@ -289,13 +290,44 @@
     }
    ]
   },
-  "cot_flusso": {
-   "data": "2026-11-17",
-   "netto_fondi_pct_oi": 25.2,
-   "percentile_3anni": 0.17,
-   "variazione_4sett_pct_oi": -0.7,
-   "flusso_z": -0.1,
-   "punteggio_flusso": -0.068
+  "banche_centrali": {
+   "titoli_45g": [
+    {
+     "titolo": "Central Bank Gold Statistics: September 2026 | Post by Marissa Salim | Insights - World Gold Council",
+     "data": "2026-11-04"
+    },
+    {
+     "titolo": "Natixis Says Gold Could Hit $3,340. What the Data Shows - GoldSilver",
+     "data": "2026-11-24"
+    },
+    {
+     "titolo": "Algeria leads Africa’s central bank gold rankings as Tanzania claims fifth place - Yahoo Finance",
+     "data": "2026-11-20"
+    },
+    {
+     "titolo": "Gold demand remains near record highs as central bank buying surges 42% – WGC - Kitco",
+     "data": "2026-11-03"
+    },
+    {
+     "titolo": "Central Bank Gold Buying: Why 39 Tonnes Matters - GoldSilver",
+     "data": "2026-10-16"
+    },
+    {
+     "titolo": "China gold market update: Robust demand in October | Post by Ray Jia | Insights - World Gold Council",
+     "data": "2026-11-17"
+    },
+    {
+     "titolo": "Central bank buying and ETF inflows support gold demand in Q3 - World Gold Council",
+     "data": "2026-11-03"
+    },
+    {
+     "titolo": "World Gold Council: Global central banks reported net gold purchases of 61 tonnes in September, marking the highest monthly total since 2026. - Moomoo",
+     "data": "2026-11-19"
+    }
+   ],
+   "pboc_mesi_di_acquisti": null,
+   "prossimo_dato_pboc_utc": "2026-12-07T01:00:00Z",
+   "nota": "regime di fondo, mensile: informativo"
   },
   "sintesi": "tagli Fed prezzati in calo"
  },
@@ -657,7 +689,7 @@
   "agli_analisti": false
  },
  "news_giudicate": false,
- "fonti_mancanti_testo": "",
+ "fonti_mancanti_testo": "posizionamento COT",
  "extra_sintesi": "Terminale: oro rialzista 30/100, fondi leggeri (21/100) | tagli Fed prezzati in calo",
  "ultimo_dato": ""
 }
