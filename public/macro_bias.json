@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-01T03:46:31Z",
+ "timestamp_utc": "2026-12-01T04:02:25Z",
  "bias": -0.269,
  "confidence": 0.299,
  "regime": "moderatamente sfavorevole",
@@ -32,7 +32,6 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
-  "notizie banche centrali: 429 Client Error: Too Many Requests for url: https://news.go",
   "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
@@ -42,36 +41,36 @@
   "nota": "informazioni in prova: non cambiano il bias finche' non le confermi",
   "intraday": {
    "tasso_reale_10y": {
-    "ultimo": 2.813,
-    "ora": "2026-11-30T22:44:43.000-0500",
-    "unita_variazioni": "pb",
-    "var_1h": 0.3,
-    "var_4h": 1.8,
-    "var_24h": 1.0
-   },
-   "tasso_10y": {
-    "ultimo": 4.976,
-    "ora": "2026-11-30T22:42:08.000-0500",
+    "ultimo": 2.82,
+    "ora": "2026-11-30T23:00:07.000-0500",
     "unita_variazioni": "pb",
     "var_1h": 0.8,
     "var_4h": 2.5,
-    "var_24h": 5.0
+    "var_24h": 1.7
+   },
+   "tasso_10y": {
+    "ultimo": 4.978,
+    "ora": "2026-11-30T23:01:18.000-0500",
+    "unita_variazioni": "pb",
+    "var_1h": 0.8,
+    "var_4h": 2.7,
+    "var_24h": 5.2
    },
    "tasso_2y": {
-    "ultimo": 4.774,
-    "ora": "2026-11-30T22:45:38.000-0500",
+    "ultimo": 4.776,
+    "ora": "2026-11-30T23:01:18.000-0500",
     "unita_variazioni": "pb",
     "var_1h": 0.4,
-    "var_4h": 1.2,
-    "var_24h": 3.9
+    "var_4h": 1.4,
+    "var_24h": 4.1
    },
    "dollaro_dxy": {
-    "ultimo": 104.352,
-    "ora": "2026-11-30T22:45:50.000-0500",
+    "ultimo": 104.331,
+    "ora": "2026-11-30T23:01:25.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.015,
-    "var_4h": -0.034,
-    "var_24h": -0.034
+    "var_1h": -0.028,
+    "var_4h": -0.055,
+    "var_24h": -0.055
    },
    "vix": {
     "ultimo": 21.96,
@@ -93,17 +92,17 @@
     "ultimo": 43.065,
     "ora": "2026-11-30T21:50:25.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.843,
+    "var_1h": 0.0,
     "var_4h": 0.343,
     "var_24h": 0.343
    },
    "petrolio_wti": {
-    "ultimo": 83.65,
-    "ora": "2026-11-30T22:35:47.000-0500",
+    "ultimo": 83.76,
+    "ora": "2026-11-30T22:51:07.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.868,
-    "var_4h": 1.566,
-    "var_24h": 1.517
+    "var_1h": 0.831,
+    "var_4h": 1.7,
+    "var_24h": 1.65
    },
    "rame": {
     "ultimo": 5.445,
@@ -122,15 +121,15 @@
     "var_24h": -0.673
    },
    "usdcny": {
-    "ultimo": 6.6519,
-    "ora": "2026-11-30T22:45:00.000-0500",
+    "ultimo": 6.652,
+    "ora": "2026-11-30T23:01:00.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.005,
-    "var_4h": -0.005,
-    "var_24h": -0.005
+    "var_1h": 0.002,
+    "var_4h": -0.003,
+    "var_24h": -0.003
    },
-   "punteggio_4h": -0.055,
-   "punteggio_24h": -0.074,
+   "punteggio_4h": -0.072,
+   "punteggio_24h": -0.088,
    "rapporto_oro_argento": 83.51
   },
   "etf": {
@@ -297,6 +296,45 @@
    "flusso_z": 0.19,
    "punteggio_flusso": 0.125
   },
+  "banche_centrali": {
+   "titoli_45g": [
+    {
+     "titolo": "Algeria leads Africa’s central bank gold rankings as Tanzania claims fifth place - Yahoo Finance",
+     "data": "2026-11-20"
+    },
+    {
+     "titolo": "Gold demand remains near record highs as central bank buying surges 42% – WGC - Kitco",
+     "data": "2026-11-03"
+    },
+    {
+     "titolo": "Natixis Says Gold Could Hit $3,340. What the Data Shows - GoldSilver",
+     "data": "2026-11-24"
+    },
+    {
+     "titolo": "Central Bank Gold Statistics: September 2026 | Post by Marissa Salim | Insights - World Gold Council",
+     "data": "2026-11-04"
+    },
+    {
+     "titolo": "Central bank buying and ETF inflows support gold demand in Q3 - World Gold Council",
+     "data": "2026-11-03"
+    },
+    {
+     "titolo": "World Gold Council: Global central banks reported net gold purchases of 61 tonnes in September, marking the highest monthly total since 2026. - Moomoo",
+     "data": "2026-11-19"
+    },
+    {
+     "titolo": "Gold Buyers Split in Q3. Central Banks Bought 42% More - GoldSilver",
+     "data": "2026-11-03"
+    },
+    {
+     "titolo": "Poland central bank chief leaves door open to more gold buying after hitting 700-ton target - Mining.com",
+     "data": "2026-11-05"
+    }
+   ],
+   "pboc_mesi_di_acquisti": null,
+   "prossimo_dato_pboc_utc": "2026-12-07T01:00:00Z",
+   "nota": "regime di fondo, mensile: informativo"
+  },
   "sintesi": "tagli Fed prezzati in calo"
  },
  "terminale": {
@@ -311,9 +349,9 @@
     "convinzione": 30,
     "frase": "Le vendite forzate sono finite e i fondi hanno poco oro: il rimbalzo può continuare, ma Fed, dollaro ed ETF in uscita lo frenano.",
     "cosa_lo_smentisce": "chiusura settimanale sotto 3.580 $ oppure buste paga di venerdì sopra 150.000",
-    "ultimo_prezzo": 3603.0,
+    "ultimo_prezzo": 3596.3,
     "ultimo_prezzo_data": "2026-12-01",
-    "da_venerdi_pct": -1.29,
+    "da_venerdi_pct": -1.47,
     "cot": {
      "data": "2026-11-24",
      "netto": 101411,
@@ -366,9 +404,9 @@
     "convinzione": 35,
     "frase": "Fed che alza, Francia in recessione e un nuovo presidente BCE visto più morbido: l'euro più probabilmente scende ancora.",
     "cosa_lo_smentisce": "chiusura settimanale sopra 1,1020 oppure inflazione europea di martedì sopra il 4,2%",
-    "ultimo_prezzo": 1.0891,
+    "ultimo_prezzo": 1.0894,
     "ultimo_prezzo_data": "2026-12-01",
-    "da_venerdi_pct": -0.38,
+    "da_venerdi_pct": -0.36,
     "cot": {
      "data": "2026-11-24",
      "netto": -56223,
@@ -385,9 +423,9 @@
     "convinzione": 35,
     "frase": "BoE e Fed vanno tutte e due verso il rialzo a dicembre: la sterlina più probabilmente resta ferma intorno a 1,31.",
     "cosa_lo_smentisce": "chiusura settimanale sotto 1,3010 = ribassista; sopra 1,3215 = rialzista",
-    "ultimo_prezzo": 1.3046,
+    "ultimo_prezzo": 1.3052,
     "ultimo_prezzo_data": "2026-12-01",
-    "da_venerdi_pct": -0.36,
+    "da_venerdi_pct": -0.31,
     "cot": {
      "data": "2026-11-24",
      "netto": 26908,
@@ -404,9 +442,9 @@
     "convinzione": 35,
     "frase": "Il governo difende quota 160 e la BoJ va verso il rialzo, ma la Fed tiene alto il dollaro: più probabile fermo sotto 160.",
     "cosa_lo_smentisce": "chiusura settimanale sopra 160,40 = rialzista; sotto 158,00 = ribassista",
-    "ultimo_prezzo": 159.59,
+    "ultimo_prezzo": 159.65,
     "ultimo_prezzo_data": "2026-12-01",
-    "da_venerdi_pct": 0.02,
+    "da_venerdi_pct": 0.06,
     "cot": {
      "data": "2026-11-24",
      "netto": 7682,
@@ -485,7 +523,7 @@
     "atteso": "giu",
     "dal": "2026-09-11",
     "fino_a": "2026-12-01",
-    "da_allora_pct": -17.14,
+    "da_allora_pct": -17.3,
     "esito": "conferma"
    },
    {
@@ -512,7 +550,7 @@
     "atteso": "giu",
     "dal": "2026-09-11",
     "fino_a": "2026-12-01",
-    "da_allora_pct": -6.14,
+    "da_allora_pct": -6.12,
     "esito": "conferma"
    },
    {
@@ -521,7 +559,7 @@
     "atteso": "giu",
     "dal": "2026-09-11",
     "fino_a": "2026-12-01",
-    "da_allora_pct": -3.53,
+    "da_allora_pct": -3.49,
     "esito": "conferma"
    },
    {
@@ -530,7 +568,7 @@
     "atteso": "su",
     "dal": "2026-09-11",
     "fino_a": "2026-12-01",
-    "da_allora_pct": 3.83,
+    "da_allora_pct": 3.86,
     "esito": "conferma"
    },
    {
@@ -539,7 +577,7 @@
     "atteso": "su",
     "dal": "2026-09-04",
     "fino_a": "2026-12-01",
-    "da_allora_pct": -6.26,
+    "da_allora_pct": -6.23,
     "esito": "smentisce"
    },
    {
@@ -548,7 +586,7 @@
     "atteso": "su",
     "dal": "2026-10-30",
     "fino_a": "2026-12-01",
-    "da_allora_pct": -2.63,
+    "da_allora_pct": -2.58,
     "esito": "smentisce"
    },
    {
@@ -557,7 +595,7 @@
     "atteso": "giu",
     "dal": "2026-10-23",
     "fino_a": "2026-12-01",
-    "da_allora_pct": 1.73,
+    "da_allora_pct": 1.77,
     "esito": "smentisce"
    }
   ],
@@ -651,9 +689,9 @@
    "GBPUSD": "FRED+lettura+CNBC",
    "USDJPY": "FRED+lettura+CNBC"
   },
-  "dati_presi_utc": "2026-12-01T01:45:49Z",
+  "dati_presi_utc": "2026-12-01T04:01:17Z",
   "sintesi": "Terminale: oro rialzista 30/100, fondi leggeri (19/100)",
-  "testo_analisti": "Terminale settimanale 30 novembre - 4 dicembre 2026 (scritto il 2026-11-27, peso zero). XAUUSD: rialzista 30/100, da venerdi' -1.29%, COT fondi 19° pct. US100: rialzista 30/100, da venerdi' +1.27%, COT fondi 94° pct. US30: rialzista 35/100, da venerdi' +0.10%, COT fondi 76° pct. EURUSD: ribassista 35/100, da venerdi' -0.38%, COT fondi 7° pct. GBPUSD: neutro 35/100, da venerdi' -0.36%, COT fondi 32° pct. USDJPY: neutro 35/100, da venerdi' +0.02%, COT fondi 20° pct. Fed falco (ultima 2026-09-16, prossima 2026-12-09): grafico XAUUSD conferma, US100 conferma, US30 conferma, EURUSD conferma, GBPUSD conferma, USDJPY conferma. BCE falco (ultima 2026-09-10, prossima 2026-12-17): grafico EURUSD smentisce. BoE falco (ultima 2026-11-05, prossima 2027-02-04): grafico GBPUSD smentisce. BoJ falco (ultima 2026-10-30, prossima 2027-01-22): grafico USDJPY smentisce.",
+  "testo_analisti": "Terminale settimanale 30 novembre - 4 dicembre 2026 (scritto il 2026-11-27, peso zero). XAUUSD: rialzista 30/100, da venerdi' -1.47%, COT fondi 19° pct. US100: rialzista 30/100, da venerdi' +1.27%, COT fondi 94° pct. US30: rialzista 35/100, da venerdi' +0.10%, COT fondi 76° pct. EURUSD: ribassista 35/100, da venerdi' -0.36%, COT fondi 7° pct. GBPUSD: neutro 35/100, da venerdi' -0.31%, COT fondi 32° pct. USDJPY: neutro 35/100, da venerdi' +0.06%, COT fondi 20° pct. Fed falco (ultima 2026-09-16, prossima 2026-12-09): grafico XAUUSD conferma, US100 conferma, US30 conferma, EURUSD conferma, GBPUSD conferma, USDJPY conferma. BCE falco (ultima 2026-09-10, prossima 2026-12-17): grafico EURUSD smentisce. BoE falco (ultima 2026-11-05, prossima 2027-02-04): grafico GBPUSD smentisce. BoJ falco (ultima 2026-10-30, prossima 2027-01-22): grafico USDJPY smentisce.",
   "agli_analisti": false
  },
  "news_giudicate": false,
