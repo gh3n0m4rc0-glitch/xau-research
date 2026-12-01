@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-01T21:46:34Z",
+ "timestamp_utc": "2026-12-01T22:02:35Z",
  "bias": -0.392,
  "confidence": 0.783,
  "regime": "sfavorevole: reali e dollaro in salita",
@@ -32,7 +32,6 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
-  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -41,43 +40,43 @@
   "nota": "informazioni in prova: non cambiano il bias finche' non le confermi",
   "intraday": {
    "tasso_reale_10y": {
-    "ultimo": 2.89,
-    "ora": "2026-12-01T16:45:13.000-0500",
+    "ultimo": 2.888,
+    "ora": "2026-12-01T17:00:48.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 1.4,
-    "var_4h": 0.8,
-    "var_24h": 8.7
+    "var_1h": 0.4,
+    "var_4h": 1.1,
+    "var_24h": 8.5
    },
    "tasso_10y": {
-    "ultimo": 5.068,
-    "ora": "2026-12-01T16:45:17.000-0500",
-    "unita_variazioni": "pb",
-    "var_1h": 0.8,
-    "var_4h": 1.2,
-    "var_24h": 14.2
-   },
-   "tasso_2y": {
-    "ultimo": 4.851,
-    "ora": "2026-12-01T16:45:01.000-0500",
+    "ultimo": 5.066,
+    "ora": "2026-12-01T17:00:48.000-0500",
     "unita_variazioni": "pb",
     "var_1h": 0.6,
-    "var_4h": 1.0,
-    "var_24h": 11.6
+    "var_4h": 1.4,
+    "var_24h": 14.0
+   },
+   "tasso_2y": {
+    "ultimo": 4.853,
+    "ora": "2026-12-01T17:01:02.000-0500",
+    "unita_variazioni": "pb",
+    "var_1h": 0.8,
+    "var_4h": 1.6,
+    "var_24h": 11.8
    },
    "dollaro_dxy": {
-    "ultimo": 104.746,
-    "ora": "2026-12-01T16:45:48.000-0500",
+    "ultimo": 104.734,
+    "ora": "2026-12-01T17:01:36.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.036,
-    "var_4h": 0.053,
-    "var_24h": 0.343
+    "var_1h": -0.012,
+    "var_4h": 0.033,
+    "var_24h": 0.331
    },
    "vix": {
     "ultimo": 19.26,
     "ora": "2026-12-01T16:15:01.000-0500",
     "unita_variazioni": "punti",
-    "var_1h": 0.0,
-    "var_4h": -0.5,
+    "var_1h": 0.11,
+    "var_4h": -0.37,
     "var_24h": -2.7
    },
    "oro_futures": {
@@ -85,7 +84,7 @@
     "ora": "2026-12-01T16:17:21.000-0500",
     "unita_variazioni": "%",
     "var_1h": 0.053,
-    "var_4h": -0.139,
+    "var_4h": 0.053,
     "var_24h": -0.94
    },
    "argento": {
@@ -93,31 +92,31 @@
     "ora": "2026-12-01T14:58:20.000-0500",
     "unita_variazioni": "%",
     "var_1h": 0.0,
-    "var_4h": 0.431,
+    "var_4h": 0.572,
     "var_24h": 0.377
    },
    "petrolio_wti": {
-    "ultimo": 86.25,
-    "ora": "2026-12-01T16:35:47.000-0500",
+    "ultimo": 86.37,
+    "ora": "2026-12-01T16:51:25.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.081,
-    "var_4h": 0.291,
-    "var_24h": 4.672
+    "var_1h": 0.139,
+    "var_4h": 0.5,
+    "var_24h": 4.818
    },
    "rame": {
-    "ultimo": 5.5095,
-    "ora": "2026-12-01T15:09:49.000-0500",
+    "ultimo": 5.5075,
+    "ora": "2026-12-01T16:47:26.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.0,
-    "var_4h": 0.054,
-    "var_24h": 0.87
+    "var_1h": -0.036,
+    "var_4h": 0.009,
+    "var_24h": 0.833
    },
    "gld": {
     "ultimo": 330.62,
     "ora": "2026-12-01T16:10:00.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.281,
-    "var_4h": 0.115,
+    "var_1h": -0.012,
+    "var_4h": 0.255,
     "var_24h": -0.461
    },
    "usdcny": {
@@ -126,10 +125,10 @@
     "unita_variazioni": "%",
     "var_1h": 0.0,
     "var_4h": 0.0,
-    "var_24h": 0.167
+    "var_24h": 0.0
    },
-   "punteggio_4h": -0.15,
-   "punteggio_24h": -0.556,
+   "punteggio_4h": -0.133,
+   "punteggio_24h": -0.546,
    "rapporto_oro_argento": 83.65
   },
   "etf": {
@@ -292,12 +291,12 @@
      "data": "2026-11-20"
     },
     {
-     "titolo": "Gold demand remains near record highs as central bank buying surges 42% – WGC - Kitco",
-     "data": "2026-11-03"
-    },
-    {
      "titolo": "Central Bank Gold Statistics: September 2026 | Post by Marissa Salim | Insights - World Gold Council",
      "data": "2026-11-04"
+    },
+    {
+     "titolo": "Gold demand remains near record highs as central bank buying surges 42% – WGC - Kitco",
+     "data": "2026-11-03"
     },
     {
      "titolo": "Central bank buying and ETF inflows support gold demand in Q3 - World Gold Council",
@@ -319,6 +318,13 @@
    "pboc_mesi_di_acquisti": null,
    "prossimo_dato_pboc_utc": "2026-12-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
+  },
+  "geopolitica": {
+   "intensita_24h": 3.125,
+   "media_30g": 3.0048,
+   "z": 0.15,
+   "allarme": false,
+   "punteggio": 0.073
   },
   "sintesi": "nessun segnale extra forte"
  },
