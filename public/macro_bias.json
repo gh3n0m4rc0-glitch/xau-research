@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-01T00:31:33Z",
+ "timestamp_utc": "2026-12-01T00:46:26Z",
  "bias": -0.269,
  "confidence": 0.299,
  "regime": "moderatamente sfavorevole",
@@ -40,43 +40,43 @@
   "nota": "informazioni in prova: non cambiano il bias finche' non le confermi",
   "intraday": {
    "tasso_reale_10y": {
-    "ultimo": 2.807,
-    "ora": "2026-11-30T19:30:34.000-0500",
+    "ultimo": 2.804,
+    "ora": "2026-11-30T19:43:52.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 1.0,
-    "var_4h": 3.3,
-    "var_24h": 0.4
+    "var_1h": 0.9,
+    "var_4h": 2.6,
+    "var_24h": 0.1
    },
    "tasso_10y": {
-    "ultimo": 4.966,
-    "ora": "2026-11-30T19:30:39.000-0500",
+    "ultimo": 4.96,
+    "ora": "2026-11-30T19:46:02.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 1.1,
-    "var_4h": 3.8,
-    "var_24h": 4.0
+    "var_1h": 0.9,
+    "var_4h": 2.6,
+    "var_24h": 3.4
    },
    "tasso_2y": {
-    "ultimo": 4.766,
-    "ora": "2026-11-30T19:30:50.000-0500",
+    "ultimo": 4.76,
+    "ora": "2026-11-30T19:45:22.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 0.2,
-    "var_4h": 2.9,
-    "var_24h": 3.1
+    "var_1h": -0.2,
+    "var_4h": 1.9,
+    "var_24h": 2.5
    },
    "dollaro_dxy": {
-    "ultimo": 104.388,
-    "ora": "2026-11-30",
+    "ultimo": 104.39,
+    "ora": "2026-11-30T19:46:03.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.0,
-    "var_4h": -0.017,
-    "var_24h": 0.0
+    "var_1h": 0.002,
+    "var_4h": -0.038,
+    "var_24h": 0.002
    },
    "vix": {
     "ultimo": 21.96,
     "ora": "2026-11-30T16:15:01.000-0500",
     "unita_variazioni": "punti",
     "var_1h": 0.0,
-    "var_4h": -0.09,
+    "var_4h": 0.28,
     "var_24h": -1.85
    },
    "oro_futures": {
@@ -96,27 +96,27 @@
     "var_24h": 0.0
    },
    "petrolio_wti": {
-    "ultimo": 82.43,
-    "ora": "2026-11-30T19:20:58.000-0500",
+    "ultimo": 82.54,
+    "ora": "2026-11-30T19:36:01.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.012,
-    "var_4h": -0.411,
-    "var_24h": 0.036
+    "var_1h": 0.219,
+    "var_4h": -0.266,
+    "var_24h": 0.17
    },
    "rame": {
-    "ultimo": 5.462,
-    "ora": "2026-12-01T18:20:47.000-0500",
+    "ultimo": 5.472,
+    "ora": "2026-11-30T19:25:24.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.0,
-    "var_4h": -0.174,
-    "var_24h": 0.0
+    "var_1h": 0.183,
+    "var_4h": 0.009,
+    "var_24h": 0.183
    },
    "gld": {
     "ultimo": 332.15,
     "ora": "2026-11-30T16:10:00.000-0500",
     "unita_variazioni": "%",
     "var_1h": 0.0,
-    "var_4h": -0.045,
+    "var_4h": -0.138,
     "var_24h": -0.673
    },
    "usdcny": {
@@ -127,8 +127,8 @@
     "var_4h": 0.0,
     "var_24h": 0.0
    },
-   "punteggio_4h": -0.272,
-   "punteggio_24h": -0.109,
+   "punteggio_4h": -0.169,
+   "punteggio_24h": -0.088,
    "rapporto_oro_argento": 84.12
   },
   "etf": {
@@ -337,7 +337,7 @@
    "allarme": false,
    "punteggio": 0.0
   },
-  "sintesi": "tassi/dollaro ultime 4h contro oro (-0.27); tagli Fed prezzati in calo"
+  "sintesi": "tagli Fed prezzati in calo"
  },
  "terminale": {
   "peso_nel_bias": 0,
@@ -698,6 +698,6 @@
  },
  "news_giudicate": false,
  "fonti_mancanti_testo": "",
- "extra_sintesi": "Terminale: oro rialzista 30/100, fondi leggeri (19/100) | tassi/dollaro ultime 4h contro oro (-0.27); tagli Fed prezzati in calo",
+ "extra_sintesi": "Terminale: oro rialzista 30/100, fondi leggeri (19/100) | tagli Fed prezzati in calo",
  "ultimo_dato": ""
 }
