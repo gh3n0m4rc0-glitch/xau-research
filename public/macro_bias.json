@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-01T09:31:31Z",
+ "timestamp_utc": "2026-12-01T09:46:26Z",
  "bias": -0.269,
  "confidence": 0.299,
  "regime": "moderatamente sfavorevole",
@@ -32,6 +32,7 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
+  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -40,52 +41,52 @@
   "nota": "informazioni in prova: non cambiano il bias finche' non le confermi",
   "intraday": {
    "tasso_reale_10y": {
-    "ultimo": 2.828,
-    "ora": "2026-12-01T04:31:04.000-0500",
+    "ultimo": 2.826,
+    "ora": "2026-12-01T04:44:20.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 0.1,
-    "var_4h": 0.8,
-    "var_24h": 2.5
+    "var_1h": -0.1,
+    "var_4h": 0.6,
+    "var_24h": 2.3
    },
    "tasso_10y": {
-    "ultimo": 4.982,
-    "ora": "2026-12-01T04:31:06.000-0500",
-    "unita_variazioni": "pb",
-    "var_1h": 0.0,
-    "var_4h": 0.2,
-    "var_24h": 5.6
-   },
-   "tasso_2y": {
-    "ultimo": 4.772,
-    "ora": "2026-12-01T04:31:05.000-0500",
+    "ultimo": 4.98,
+    "ora": "2026-12-01T04:45:25.000-0500",
     "unita_variazioni": "pb",
     "var_1h": -0.2,
-    "var_4h": -0.4,
-    "var_24h": 3.7
+    "var_4h": 0.0,
+    "var_24h": 5.4
+   },
+   "tasso_2y": {
+    "ultimo": 4.77,
+    "ora": "2026-12-01T04:45:50.000-0500",
+    "unita_variazioni": "pb",
+    "var_1h": -0.4,
+    "var_4h": -0.6,
+    "var_24h": 3.5
    },
    "dollaro_dxy": {
-    "ultimo": 104.184,
-    "ora": "2026-12-01T04:31:06.000-0500",
+    "ultimo": 104.191,
+    "ora": "2026-12-01T04:45:50.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.016,
-    "var_4h": -0.193,
-    "var_24h": -0.195
+    "var_1h": -0.01,
+    "var_4h": -0.186,
+    "var_24h": -0.189
    },
    "vix": {
-    "ultimo": 21.19,
-    "ora": "2026-12-01T04:31:01.000-0500",
+    "ultimo": 21.26,
+    "ora": "2026-12-01T04:45:46.000-0500",
     "unita_variazioni": "punti",
-    "var_1h": -0.15,
-    "var_4h": -0.77,
-    "var_24h": -0.77
+    "var_1h": -0.08,
+    "var_4h": -0.7,
+    "var_24h": -0.7
    },
    "oro_futures": {
-    "ultimo": 3644.2,
-    "ora": "2026-12-01T04:00:05.000-0500",
+    "ultimo": 3657.0,
+    "ora": "2026-12-01T04:32:43.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.115,
-    "var_4h": 0.427,
-    "var_24h": 0.179
+    "var_1h": 0.467,
+    "var_4h": 0.78,
+    "var_24h": 0.531
    },
    "argento": {
     "ultimo": 43.41,
@@ -96,12 +97,12 @@
     "var_24h": 1.146
    },
    "petrolio_wti": {
-    "ultimo": 82.93,
-    "ora": "2026-12-01T04:21:04.000-0500",
+    "ultimo": 83.25,
+    "ora": "2026-12-01T04:35:44.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -1.168,
-    "var_4h": -0.991,
-    "var_24h": 0.643
+    "var_1h": -0.787,
+    "var_4h": -0.609,
+    "var_24h": 1.032
    },
    "rame": {
     "ultimo": 5.5365,
@@ -120,23 +121,23 @@
     "var_24h": 0.0
    },
    "usdcny": {
-    "ultimo": 6.6571,
-    "ora": "2026-12-01T04:31:00.000-0500",
+    "ultimo": 6.6602,
+    "ora": "2026-12-01T04:45:00.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.047,
-    "var_4h": 0.075,
-    "var_24h": 0.074
+    "var_1h": 0.093,
+    "var_4h": 0.122,
+    "var_24h": 0.12
    },
-   "punteggio_4h": 0.047,
-   "punteggio_24h": -0.031,
-   "rapporto_oro_argento": 83.95
+   "punteggio_4h": 0.08,
+   "punteggio_24h": -0.011,
+   "rapporto_oro_argento": 84.24
   },
   "etf": {
-   "gld_tonnellate_stimate": 1022.3,
+   "gld_tonnellate_stimate": 1018.7,
    "data": "2026-12-01",
    "giorni_di_storico": 23,
    "nota": "stima: azioni in circolazione x prezzo GLD / prezzo oro",
-   "flusso_5g_t": -8.7,
+   "flusso_5g_t": -12.3,
    "flusso_20g_t": null,
    "punteggio": null
   },
@@ -302,44 +303,29 @@
      "data": "2026-11-04"
     },
     {
-     "titolo": "Algeria leads Africa’s central bank gold rankings as Tanzania claims fifth place - Yahoo Finance",
-     "data": "2026-11-20"
+     "titolo": "Gold faces renewed pressure from rising real yields: Wells Fargo - TradingView",
+     "data": "2026-11-24"
     },
     {
-     "titolo": "Gold demand remains near record highs as central bank buying surges 42% – WGC - Kitco",
-     "data": "2026-11-03"
+     "titolo": "China’s Gold Buying Spree Crosses $209 Billion: Is Beijing Preparing for a World Beyond the US Dollar? - theopenpress.in",
+     "data": "2026-11-29"
     },
     {
-     "titolo": "Central bank buying and ETF inflows support gold demand in Q3 - World Gold Council",
-     "data": "2026-11-03"
+     "titolo": "Gold Price Today: China Is Sending a Signal - CaptainAltcoin",
+     "data": "2026-11-30"
     },
     {
-     "titolo": "World Gold Council: Global central banks reported net gold purchases of 61 tonnes in September, marking the highest monthly total since 2026. - Moomoo",
-     "data": "2026-11-19"
+     "titolo": "Explained: Why did central banks just buy 320 tonnes of gold this quarter and can this last amid uncertain - The Economic Times",
+     "data": "2026-11-18"
     },
     {
-     "titolo": "Gold Buyers Split in Q3. Central Banks Bought 42% More - GoldSilver",
-     "data": "2026-11-03"
-    },
-    {
-     "titolo": "Poland central bank chief leaves door open to more gold buying after hitting 700-ton target - Mining.com",
-     "data": "2026-11-05"
-    },
-    {
-     "titolo": "China's central bank adds 830,000 ounces of gold in October, biggest monthly increase since resuming purchases - BigGo Finance",
-     "data": "2026-11-06"
+     "titolo": "Your gold ETFs are falling, but central banks continue buying bullion. Is this a sign to invest in yellow - The Economic Times",
+     "data": "2026-11-24"
     }
    ],
    "pboc_mesi_di_acquisti": null,
    "prossimo_dato_pboc_utc": "2026-12-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
-  },
-  "geopolitica": {
-   "intensita_24h": 3.3082,
-   "media_30g": 3.0048,
-   "z": 0.37,
-   "allarme": false,
-   "punteggio": 0.182
   },
   "sintesi": "tagli Fed prezzati in calo"
  },
