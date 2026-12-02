@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-02T05:31:57Z",
+ "timestamp_utc": "2026-12-02T05:46:39Z",
  "bias": -0.392,
  "confidence": 0.783,
  "regime": "sfavorevole: reali e dollaro in salita",
@@ -32,7 +32,6 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
-  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -41,36 +40,36 @@
   "nota": "informazioni in prova: non cambiano il bias finche' non le confermi",
   "intraday": {
    "tasso_reale_10y": {
-    "ultimo": 2.897,
-    "ora": "2026-12-02T00:30:22.000-0500",
+    "ultimo": 2.896,
+    "ora": "2026-12-02T00:45:45.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 0.6,
+    "var_1h": 0.4,
     "var_4h": 0.4,
-    "var_24h": 0.8
+    "var_24h": 0.7
    },
    "tasso_10y": {
-    "ultimo": 5.076,
-    "ora": "2026-12-02T00:29:54.000-0500",
+    "ultimo": 5.074,
+    "ora": "2026-12-02T00:45:32.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 0.6,
-    "var_4h": 0.4,
-    "var_24h": 2.2
+    "var_1h": 0.4,
+    "var_4h": 0.2,
+    "var_24h": 2.0
    },
    "tasso_2y": {
     "ultimo": 4.852,
-    "ora": "2026-12-02T00:30:45.000-0500",
+    "ora": "2026-12-02T00:45:49.000-0500",
     "unita_variazioni": "pb",
     "var_1h": 0.5,
-    "var_4h": -0.2,
+    "var_4h": 0.0,
     "var_24h": 1.9
    },
    "dollaro_dxy": {
-    "ultimo": 104.687,
-    "ora": "2026-12-02T00:31:07.000-0500",
+    "ultimo": 104.705,
+    "ora": "2026-12-02T00:45:51.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.028,
-    "var_4h": -0.062,
-    "var_24h": -0.032
+    "var_1h": 0.018,
+    "var_4h": -0.033,
+    "var_24h": -0.015
    },
    "vix": {
     "ultimo": 19.26,
@@ -89,20 +88,20 @@
     "var_24h": -0.214
    },
    "argento": {
-    "ultimo": 42.0,
-    "ora": "2026-12-01",
+    "ultimo": 43.215,
+    "ora": "2026-12-02T00:30:01.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.0,
-    "var_4h": -1.865,
-    "var_24h": -1.865
+    "var_1h": 2.893,
+    "var_4h": 0.974,
+    "var_24h": 0.974
    },
    "petrolio_wti": {
-    "ultimo": 86.79,
-    "ora": "2026-12-02T00:20:55.000-0500",
+    "ultimo": 86.96,
+    "ora": "2026-12-02T00:35:50.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.092,
-    "var_4h": 0.312,
-    "var_24h": 0.44
+    "var_1h": 0.323,
+    "var_4h": 0.416,
+    "var_24h": 0.637
    },
    "rame": {
     "ultimo": 5.5015,
@@ -121,16 +120,16 @@
     "var_24h": 0.0
    },
    "usdcny": {
-    "ultimo": 6.661,
-    "ora": "2026-12-02T00:31:00.000-0500",
+    "ultimo": 6.6605,
+    "ora": "2026-12-02T00:45:00.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.003,
-    "var_4h": -0.035,
-    "var_24h": -0.035
+    "var_1h": -0.009,
+    "var_4h": -0.041,
+    "var_24h": -0.042
    },
-   "punteggio_4h": 0.053,
-   "punteggio_24h": -0.091,
-   "rapporto_oro_argento": 85.54
+   "punteggio_4h": 0.029,
+   "punteggio_24h": -0.09,
+   "rapporto_oro_argento": 83.14
   },
   "etf": {
    "gld_tonnellate_stimate": 1032.2,
@@ -292,12 +291,12 @@
      "data": "2026-11-20"
     },
     {
-     "titolo": "Gold demand remains near record highs as central bank buying surges 42% – WGC - Kitco",
-     "data": "2026-11-03"
-    },
-    {
      "titolo": "Central Bank Gold Statistics: September 2026 | Post by Marissa Salim | Insights - World Gold Council",
      "data": "2026-11-04"
+    },
+    {
+     "titolo": "Gold demand remains near record highs as central bank buying surges 42% – WGC - Kitco",
+     "data": "2026-11-03"
     },
     {
      "titolo": "China gold market update: Robust demand in October | Post by Ray Jia | Insights - World Gold Council",
@@ -319,6 +318,13 @@
    "pboc_mesi_di_acquisti": null,
    "prossimo_dato_pboc_utc": "2026-12-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
+  },
+  "geopolitica": {
+   "intensita_24h": 3.0288,
+   "media_30g": 3.0175,
+   "z": 0.01,
+   "allarme": false,
+   "punteggio": 0.007
   },
   "sintesi": "nessun segnale extra forte"
  },
