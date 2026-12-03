@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-03T05:02:09Z",
+ "timestamp_utc": "2026-12-03T05:16:28Z",
  "bias": -0.592,
  "confidence": 1.0,
  "regime": "sfavorevole: reali e dollaro in salita",
@@ -69,36 +69,36 @@
   "nota": "informazioni in prova: non cambiano il bias finche' non le confermi",
   "intraday": {
    "tasso_reale_10y": {
-    "ultimo": 2.917,
-    "ora": "2026-12-02T23:59:55.000-0500",
+    "ultimo": 2.915,
+    "ora": "2026-12-03T00:15:16.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": -0.6,
-    "var_4h": 2.3,
-    "var_24h": 0.5
+    "var_1h": -0.7,
+    "var_4h": 1.7,
+    "var_24h": 0.3
    },
    "tasso_10y": {
-    "ultimo": 5.084,
-    "ora": "2026-12-03T00:00:43.000-0500",
-    "unita_variazioni": "pb",
-    "var_1h": 0.0,
-    "var_4h": 3.2,
-    "var_24h": 0.8
-   },
-   "tasso_2y": {
-    "ultimo": 4.873,
-    "ora": "2026-12-03T00:00:49.000-0500",
+    "ultimo": 5.082,
+    "ora": "2026-12-03T00:15:24.000-0500",
     "unita_variazioni": "pb",
     "var_1h": -0.2,
-    "var_4h": 2.3,
-    "var_24h": 0.7
+    "var_4h": 2.6,
+    "var_24h": 0.6
+   },
+   "tasso_2y": {
+    "ultimo": 4.869,
+    "ora": "2026-12-03T00:09:59.000-0500",
+    "unita_variazioni": "pb",
+    "var_1h": -0.2,
+    "var_4h": 1.5,
+    "var_24h": 0.3
    },
    "dollaro_dxy": {
-    "ultimo": 105.06,
-    "ora": "2026-12-03T00:01:15.000-0500",
+    "ultimo": 105.069,
+    "ora": "2026-12-03T00:15:46.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.035,
-    "var_4h": 0.204,
-    "var_24h": 0.214
+    "var_1h": 0.047,
+    "var_4h": 0.172,
+    "var_24h": 0.222
    },
    "vix": {
     "ultimo": 18.38,
@@ -109,36 +109,36 @@
     "var_24h": -0.88
    },
    "oro_futures": {
-    "ultimo": 3681.7,
-    "ora": "2026-12-02",
+    "ultimo": 3676.7,
+    "ora": "2026-12-03T00:05:44.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.398,
-    "var_4h": 0.253,
-    "var_24h": 0.06
+    "var_1h": -0.554,
+    "var_4h": 0.131,
+    "var_24h": -0.076
    },
    "argento": {
-    "ultimo": 45.72,
-    "ora": "2026-12-02",
+    "ultimo": 45.555,
+    "ora": "2026-12-03T00:05:36.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.717,
-    "var_4h": 2.707,
-    "var_24h": 2.225
+    "var_1h": -0.978,
+    "var_4h": 2.474,
+    "var_24h": 1.856
    },
    "petrolio_wti": {
-    "ultimo": 86.92,
-    "ora": "2026-12-02",
+    "ultimo": 86.8,
+    "ora": "2026-12-03T00:05:37.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.172,
-    "var_4h": -0.252,
-    "var_24h": -0.08
+    "var_1h": -0.264,
+    "var_4h": -0.447,
+    "var_24h": -0.218
    },
    "rame": {
-    "ultimo": 5.688,
-    "ora": "2026-12-02",
+    "ultimo": 5.678,
+    "ora": "2026-12-03T00:05:18.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.281,
-    "var_4h": 0.914,
-    "var_24h": 0.309
+    "var_1h": -0.263,
+    "var_4h": 0.718,
+    "var_24h": 0.132
    },
    "gld": {
     "ultimo": 335.41,
@@ -150,22 +150,22 @@
    },
    "usdcny": {
     "ultimo": 6.661,
-    "ora": "2026-12-03T00:01:00.000-0500",
+    "ora": "2026-12-03T00:15:00.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.006,
+    "var_1h": 0.002,
     "var_4h": 0.0,
     "var_24h": 0.006
    },
-   "punteggio_4h": -0.426,
-   "punteggio_24h": -0.202,
-   "rapporto_oro_argento": 80.53
+   "punteggio_4h": -0.365,
+   "punteggio_24h": -0.201,
+   "rapporto_oro_argento": 80.71
   },
   "etf": {
-   "gld_tonnellate_stimate": 1021.8,
+   "gld_tonnellate_stimate": 1023.2,
    "data": "2026-12-03",
    "giorni_di_storico": 25,
    "nota": "stima: azioni in circolazione x prezzo GLD / prezzo oro",
-   "flusso_5g_t": -8.7,
+   "flusso_5g_t": -7.3,
    "flusso_20g_t": null,
    "punteggio": null
   },
@@ -331,6 +331,14 @@
      "data": "2026-12-01"
     },
     {
+     "titolo": "Algeria leads Africa’s central bank gold rankings as Tanzania claims fifth place - Yahoo Finance",
+     "data": "2026-11-20"
+    },
+    {
+     "titolo": "Gold demand remains near record highs as central bank buying surges 42% – WGC - Kitco",
+     "data": "2026-11-03"
+    },
+    {
      "titolo": "Central Bank Gold Statistics: September 2026 | Post by Marissa Salim | Insights - World Gold Council",
      "data": "2026-11-04"
     },
@@ -339,19 +347,23 @@
      "data": "2026-11-17"
     },
     {
+     "titolo": "Central bank buying and ETF inflows support gold demand in Q3 - World Gold Council",
+     "data": "2026-11-03"
+    },
+    {
      "titolo": "Geopolitical Risk and Gold: Why Sanctions Are Reshaping Central Bank Reserves - economy.ac",
      "data": "2026-11-27"
     },
     {
-     "titolo": "Why RBI is bringing its gold reserves back to India - The Indian Express",
-     "data": "2026-11-26"
+     "titolo": "World Gold Council: Global central banks reported net gold purchases of 61 tonnes in September, marking the highest monthly total since 2026. - Moomoo",
+     "data": "2026-11-19"
     }
    ],
    "pboc_mesi_di_acquisti": null,
    "prossimo_dato_pboc_utc": "2026-12-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
   },
-  "sintesi": "tassi/dollaro ultime 4h contro oro (-0.43)"
+  "sintesi": "tassi/dollaro ultime 4h contro oro (-0.36)"
  },
  "terminale": {
   "peso_nel_bias": 0,
@@ -676,6 +688,6 @@
  },
  "news_giudicate": false,
  "fonti_mancanti_testo": "",
- "extra_sintesi": "Terminale: oro rialzista 30/100, fondi leggeri (19/100) | tassi/dollaro ultime 4h contro oro (-0.43)",
+ "extra_sintesi": "Terminale: oro rialzista 30/100, fondi leggeri (19/100) | tassi/dollaro ultime 4h contro oro (-0.36)",
  "ultimo_dato": ""
 }
