@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-03T23:46:37Z",
+ "timestamp_utc": "2026-12-04T00:02:20Z",
  "bias": -0.578,
  "confidence": 0.889,
  "regime": "sfavorevole: reali e dollaro in salita",
@@ -17,7 +17,7 @@
  "risk_multiplier": 1.0,
  "halt_trading": false,
  "halt_reason": "",
- "data_age_days": 0,
+ "data_age_days": 1,
  "pre_news": [],
  "upcoming_events": [
   {
@@ -69,28 +69,28 @@
   "nota": "informazioni in prova: non cambiano il bias finche' non le confermi",
   "intraday": {
    "tasso_reale_10y": {
-    "ultimo": 2.956,
-    "ora": "2026-12-03T18:45:19.000-0500",
+    "ultimo": 2.965,
+    "ora": "2026-12-03T19:01:26.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": -0.1,
-    "var_4h": 2.3,
-    "var_24h": -0.1
+    "var_1h": 0.8,
+    "var_4h": 3.2,
+    "var_24h": 0.8
    },
    "tasso_10y": {
-    "ultimo": 5.095,
-    "ora": "2026-12-03T18:45:07.000-0500",
+    "ultimo": 5.099,
+    "ora": "2026-12-03T19:01:23.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 0.2,
-    "var_4h": 2.5,
-    "var_24h": 1.9
+    "var_1h": 0.6,
+    "var_4h": 2.9,
+    "var_24h": 2.3
    },
    "tasso_2y": {
-    "ultimo": 4.884,
-    "ora": "2026-12-03T18:45:02.000-0500",
+    "ultimo": 4.882,
+    "ora": "2026-12-03T19:00:18.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 0.3,
-    "var_4h": 3.6,
-    "var_24h": 2.2
+    "var_1h": 0.1,
+    "var_4h": 3.4,
+    "var_24h": 2.0
    },
    "dollaro_dxy": {
     "ultimo": 105.039,
@@ -109,36 +109,36 @@
     "var_24h": 0.08
    },
    "oro_futures": {
-    "ultimo": 3751.9,
-    "ora": "2026-12-03T18:35:59.000-0500",
+    "ultimo": 3758.8,
+    "ora": "2026-12-03T18:51:26.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.184,
-    "var_4h": -0.733,
-    "var_24h": -0.504
+    "var_1h": 0.0,
+    "var_4h": -0.55,
+    "var_24h": -0.321
    },
    "argento": {
-    "ultimo": 45.84,
-    "ora": "2026-12-03T18:36:00.000-0500",
+    "ultimo": 45.995,
+    "ora": "2026-12-03T18:50:52.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.596,
-    "var_4h": -1.536,
-    "var_24h": -1.171
+    "var_1h": -0.26,
+    "var_4h": -1.203,
+    "var_24h": -0.837
    },
    "petrolio_wti": {
-    "ultimo": 84.39,
-    "ora": "2026-12-03T18:35:49.000-0500",
+    "ultimo": 84.37,
+    "ora": "2026-12-03T18:48:15.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.036,
-    "var_4h": 0.154,
-    "var_24h": 0.036
+    "var_1h": 0.012,
+    "var_4h": 0.131,
+    "var_24h": 0.012
    },
    "rame": {
-    "ultimo": 5.6745,
-    "ora": "2026-12-03T18:34:31.000-0500",
+    "ultimo": 5.677,
+    "ora": "2026-12-03T18:49:02.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.15,
-    "var_4h": -0.508,
-    "var_24h": -0.369
+    "var_1h": -0.106,
+    "var_4h": -0.465,
+    "var_24h": -0.325
    },
    "gld": {
     "ultimo": 342.82,
@@ -156,16 +156,16 @@
     "var_4h": 0.0,
     "var_24h": 0.0
    },
-   "punteggio_4h": -0.245,
-   "punteggio_24h": -0.011,
-   "rapporto_oro_argento": 81.85
+   "punteggio_4h": -0.299,
+   "punteggio_24h": -0.054,
+   "rapporto_oro_argento": 81.72
   },
   "etf": {
-   "gld_tonnellate_stimate": 1024.8,
-   "data": "2026-12-03",
-   "giorni_di_storico": 25,
+   "gld_tonnellate_stimate": 1022.9,
+   "data": "2026-12-04",
+   "giorni_di_storico": 26,
    "nota": "stima: azioni in circolazione x prezzo GLD / prezzo oro",
-   "flusso_5g_t": -5.7,
+   "flusso_5g_t": -4.6,
    "flusso_20g_t": null,
    "punteggio": null
   },
@@ -363,13 +363,13 @@
    "prossimo_dato_pboc_utc": "2026-12-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
   },
-  "sintesi": "tassi/dollaro ultime 4h contro oro (-0.24)"
+  "sintesi": "tassi/dollaro ultime 4h contro oro (-0.30)"
  },
  "terminale": {
   "peso_nel_bias": 0,
   "settimana": "30 novembre - 4 dicembre 2026",
   "scritto_il": "2026-11-27",
-  "eta_giorni": 6,
+  "eta_giorni": 7,
   "vecchio": false,
   "mercati": {
    "XAUUSD": {
@@ -661,6 +661,6 @@
  },
  "news_giudicate": false,
  "fonti_mancanti_testo": "",
- "extra_sintesi": "Terminale: oro rialzista 30/100, fondi leggeri (19/100) | tassi/dollaro ultime 4h contro oro (-0.24)",
+ "extra_sintesi": "Terminale: oro rialzista 30/100, fondi leggeri (19/100) | tassi/dollaro ultime 4h contro oro (-0.30)",
  "ultimo_dato": ""
 }
