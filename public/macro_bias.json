@@ -1,12 +1,12 @@
 {
- "timestamp_utc": "2026-12-04T22:16:40Z",
- "bias": -0.621,
+ "timestamp_utc": "2026-12-04T22:32:42Z",
+ "bias": -0.659,
  "confidence": 1.0,
  "regime": "sfavorevole: reali e dollaro in salita",
- "summary": "Macro ribassista (bias -0.62, conf 1.00): VIX contro oro (-0.81); inflazione attesa contro oro (-0.79); rendimenti reali 10y contro oro (-0.73); dollaro contro oro (-0.69) | reale 10y 2.95%",
+ "summary": "Macro ribassista (bias -0.66, conf 1.00): dollaro contro oro (-0.84); VIX contro oro (-0.81); inflazione attesa contro oro (-0.79); rendimenti reali 10y contro oro (-0.73) | reale 10y 2.95%",
  "components": {
   "real_yield_10y": -0.726,
-  "dollar_broad": -0.688,
+  "dollar_broad": -0.838,
   "nominal_2y": -0.501,
   "breakeven_10y": -0.79,
   "vix": -0.814,
@@ -22,7 +22,7 @@
  "upcoming_events": [],
  "fonti": {
   "real_yield_10y": "FRED",
-  "dollar_broad": "FRED",
+  "dollar_broad": "BCE (dollaro sintetico)",
   "nominal_2y": "FRED",
   "breakeven_10y": "FRED",
   "vix": "FRED",
@@ -32,6 +32,7 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
+  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -67,7 +68,7 @@
     "ultimo": 104.945,
     "ora": "2026-12-04T16:59:59.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.029,
+    "var_1h": 0.018,
     "var_4h": 0.028,
     "var_24h": -0.089
    },
@@ -75,7 +76,7 @@
     "ultimo": 21.67,
     "ora": "2026-12-04T16:15:01.000-0500",
     "unita_variazioni": "punti",
-    "var_1h": -0.18,
+    "var_1h": 0.0,
     "var_4h": 0.47,
     "var_24h": 3.21
    },
@@ -83,7 +84,7 @@
     "ultimo": 3820.1,
     "ora": "2026-12-04T16:59:58.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.239,
+    "var_1h": 0.289,
     "var_4h": 0.957,
     "var_24h": 1.305
    },
@@ -91,7 +92,7 @@
     "ultimo": 46.5,
     "ora": "2026-12-04T16:59:58.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.291,
+    "var_1h": 0.421,
     "var_4h": 0.758,
     "var_24h": 0.252
    },
@@ -107,7 +108,7 @@
     "ultimo": 5.6765,
     "ora": "2026-12-04T16:59:41.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.398,
+    "var_1h": 0.496,
     "var_4h": 0.416,
     "var_24h": -0.334
    },
@@ -395,13 +396,6 @@
    "pboc_mesi_di_acquisti": null,
    "prossimo_dato_pboc_utc": "2026-12-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
-  },
-  "geopolitica": {
-   "intensita_24h": 3.4977,
-   "media_30g": 2.9892,
-   "z": 0.66,
-   "allarme": false,
-   "punteggio": 0.317
   },
   "sintesi": "Non-Farm Employment Change -6.0 vs 92K: oro su; tagli Fed prezzati in calo"
  },
