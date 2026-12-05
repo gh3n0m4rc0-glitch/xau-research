@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-05T00:16:35Z",
+ "timestamp_utc": "2026-12-05T00:31:40Z",
  "bias": -0.621,
  "confidence": 1.0,
  "regime": "sfavorevole: reali e dollaro in salita",
@@ -32,7 +32,7 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
-  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
+  "notizie banche centrali: 429 Client Error: Too Many Requests for url: https://news.go",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -45,7 +45,7 @@
     "ora": "2026-12-04T17:05:00.000-0500",
     "unita_variazioni": "pb",
     "var_1h": 0.0,
-    "var_4h": 0.4,
+    "var_4h": 1.1,
     "var_24h": 0.0
    },
    "tasso_10y": {
@@ -53,7 +53,7 @@
     "ora": "2026-12-04T17:05:00.000-0500",
     "unita_variazioni": "pb",
     "var_1h": 0.0,
-    "var_4h": 0.0,
+    "var_4h": 0.4,
     "var_24h": -6.0
    },
    "tasso_2y": {
@@ -61,7 +61,7 @@
     "ora": "2026-12-04T17:05:00.000-0500",
     "unita_variazioni": "pb",
     "var_1h": 0.0,
-    "var_4h": 0.4,
+    "var_4h": 1.0,
     "var_24h": -5.6
    },
    "dollaro_dxy": {
@@ -69,7 +69,7 @@
     "ora": "2026-12-04T16:59:59.000-0500",
     "unita_variazioni": "%",
     "var_1h": 0.0,
-    "var_4h": 0.043,
+    "var_4h": 0.046,
     "var_24h": -0.089
    },
    "vix": {
@@ -77,7 +77,7 @@
     "ora": "2026-12-04T16:15:01.000-0500",
     "unita_variazioni": "punti",
     "var_1h": 0.0,
-    "var_4h": 0.82,
+    "var_4h": -0.37,
     "var_24h": 3.21
    },
    "oro_futures": {
@@ -85,7 +85,7 @@
     "ora": "2026-12-04T18:49:10.000-0500",
     "unita_variazioni": "%",
     "var_1h": 0.0,
-    "var_4h": 0.386,
+    "var_4h": 0.226,
     "var_24h": 1.305
    },
    "argento": {
@@ -93,7 +93,7 @@
     "ora": "2026-12-04T18:49:10.000-0500",
     "unita_variazioni": "%",
     "var_1h": 0.0,
-    "var_4h": 0.162,
+    "var_4h": 0.194,
     "var_24h": 0.252
    },
    "petrolio_wti": {
@@ -101,7 +101,7 @@
     "ora": "2026-12-04T18:49:10.000-0500",
     "unita_variazioni": "%",
     "var_1h": 0.0,
-    "var_4h": -0.18,
+    "var_4h": 0.072,
     "var_24h": -1.529
    },
    "rame": {
@@ -109,7 +109,7 @@
     "ora": "2026-12-04T18:49:10.000-0500",
     "unita_variazioni": "%",
     "var_1h": 0.0,
-    "var_4h": 0.265,
+    "var_4h": 0.318,
     "var_24h": -0.334
    },
    "gld": {
@@ -117,7 +117,7 @@
     "ora": "2026-12-04T16:10:00.000-0500",
     "unita_variazioni": "%",
     "var_1h": 0.0,
-    "var_4h": 0.049,
+    "var_4h": 0.075,
     "var_24h": 1.193
    },
    "usdcny": {
@@ -128,7 +128,7 @@
     "var_4h": 0.0,
     "var_24h": 0.0
    },
-   "punteggio_4h": -0.046,
+   "punteggio_4h": -0.155,
    "punteggio_24h": 0.147,
    "rapporto_oro_argento": 82.15
   },
@@ -358,44 +358,12 @@
    "flusso_z": 0.16,
    "punteggio_flusso": 0.106
   },
-  "banche_centrali": {
-   "titoli_45g": [
-    {
-     "titolo": "Central bank gold buying marches on in October | Post by Marissa Salim | Insights - World Gold Council",
-     "data": "2026-12-03"
-    },
-    {
-     "titolo": "Central Bank Gold Buying Marches On In October - Seeking Alpha",
-     "data": "2026-12-04"
-    },
-    {
-     "titolo": "Central banks buy net 40t of gold in October led by China and Poland, Russia and Kazakhstan top sellers - Kitco",
-     "data": "2026-12-03"
-    },
-    {
-     "titolo": "Central Banks Added 40 Tonnes of Gold in October, Even as Some Sold - GoldSilver",
-     "data": "2026-12-03"
-    },
-    {
-     "titolo": "Central banks piled in more Gold in October - FXStreet",
-     "data": "2026-12-03"
-    },
-    {
-     "titolo": "World Gold Council: Central Bank Buying Hits 321t in Q3 2026 - The Fintech Times",
-     "data": "2026-12-01"
-    },
-    {
-     "titolo": "Algeria leads Africa’s central bank gold rankings as Tanzania claims fifth place - Yahoo Finance",
-     "data": "2026-11-20"
-    },
-    {
-     "titolo": "Kazakhstan sells 6 tons of gold, ranks second among central bank sellers - Kursiv Media",
-     "data": "2026-12-04"
-    }
-   ],
-   "pboc_mesi_di_acquisti": null,
-   "prossimo_dato_pboc_utc": "2026-12-07T01:00:00Z",
-   "nota": "regime di fondo, mensile: informativo"
+  "geopolitica": {
+   "intensita_24h": 3.4977,
+   "media_30g": 2.9662,
+   "z": 0.68,
+   "allarme": false,
+   "punteggio": 0.328
   },
   "sintesi": "Non-Farm Employment Change -6.0 vs 92K: oro su; tagli Fed prezzati in calo"
  },
