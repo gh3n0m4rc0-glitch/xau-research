@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-05T14:31:48Z",
+ "timestamp_utc": "2026-12-05T14:46:34Z",
  "bias": -0.621,
  "confidence": 1.0,
  "regime": "sfavorevole: reali e dollaro in salita",
@@ -32,7 +32,6 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
-  "notizie banche centrali: 429 Client Error: Too Many Requests for url: https://news.go",
   "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
@@ -358,6 +357,45 @@
    "variazione_4sett_pct_oi": 0.4,
    "flusso_z": 0.16,
    "punteggio_flusso": 0.106
+  },
+  "banche_centrali": {
+   "titoli_45g": [
+    {
+     "titolo": "Central bank gold buying marches on in October | Post by Marissa Salim | Insights - World Gold Council",
+     "data": "2026-12-03"
+    },
+    {
+     "titolo": "Central banks buy net 40t of gold in October led by China and Poland, Russia and Kazakhstan top sellers - Kitco",
+     "data": "2026-12-03"
+    },
+    {
+     "titolo": "Central Bank Gold Buying Marches On In October - Seeking Alpha",
+     "data": "2026-12-04"
+    },
+    {
+     "titolo": "Central Banks Added 40 Tonnes of Gold in October, Even as Some Sold - GoldSilver",
+     "data": "2026-12-03"
+    },
+    {
+     "titolo": "Central banks piled in more Gold in October - FXStreet",
+     "data": "2026-12-03"
+    },
+    {
+     "titolo": "Algeria leads Africa’s central bank gold rankings as Tanzania claims fifth place - Yahoo Finance",
+     "data": "2026-11-20"
+    },
+    {
+     "titolo": "Gold demand remains near record highs as central bank buying surges 42% – WGC - Kitco",
+     "data": "2026-11-03"
+    },
+    {
+     "titolo": "China gold market update: Robust demand in October | Post by Ray Jia | Insights - World Gold Council",
+     "data": "2026-11-17"
+    }
+   ],
+   "pboc_mesi_di_acquisti": null,
+   "prossimo_dato_pboc_utc": "2026-12-07T01:00:00Z",
+   "nota": "regime di fondo, mensile: informativo"
   },
   "sintesi": "Non-Farm Employment Change -6.0 vs 92K: oro su; tagli Fed prezzati in calo"
  },
@@ -713,7 +751,7 @@
    "GBPUSD": "FRED+lettura",
    "USDJPY": "FRED+lettura"
   },
-  "dati_presi_utc": "2026-12-05T12:45:43Z",
+  "dati_presi_utc": "2026-12-05T14:45:47Z",
   "sintesi": "Terminale: oro rialzista 30/100, fondi leggeri (10/100)",
   "testo_analisti": "Terminale settimanale 7-11 dicembre 2026 (scritto il 2026-12-04, peso zero). XAUUSD: rialzista 30/100, da venerdi' +0.29%, COT fondi 10° pct. US100: ribassista 30/100, COT fondi 82° pct. US30: ribassista 25/100, COT fondi 60° pct. EURUSD: ribassista 30/100, COT fondi 5° pct. GBPUSD: ribassista 30/100, COT fondi 21° pct. USDJPY: ribassista 25/100, COT fondi 34° pct. Fed falco (ultima 2026-09-16, prossima 2026-12-09): grafico XAUUSD conferma, US100 conferma, US30 conferma, EURUSD conferma, GBPUSD conferma, USDJPY conferma. BCE falco (ultima 2026-09-10, prossima 2026-12-17): grafico EURUSD smentisce. BoE falco (ultima 2026-11-05, prossima 2027-02-04): grafico GBPUSD smentisce. BoJ falco (ultima 2026-10-30, prossima 2027-01-22): grafico USDJPY smentisce.",
   "agli_analisti": false
