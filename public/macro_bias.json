@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-05T01:31:54Z",
+ "timestamp_utc": "2026-12-05T01:46:32Z",
  "bias": -0.621,
  "confidence": 1.0,
  "regime": "sfavorevole: reali e dollaro in salita",
@@ -32,7 +32,6 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
-  "notizie banche centrali: 429 Client Error: Too Many Requests for url: https://news.go",
   "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
@@ -46,7 +45,7 @@
     "ora": "2026-12-04T17:05:00.000-0500",
     "unita_variazioni": "pb",
     "var_1h": 0.0,
-    "var_4h": 0.2,
+    "var_4h": 0.0,
     "var_24h": 0.0
    },
    "tasso_10y": {
@@ -62,7 +61,7 @@
     "ora": "2026-12-04T17:05:00.000-0500",
     "unita_variazioni": "pb",
     "var_1h": 0.0,
-    "var_4h": 0.4,
+    "var_4h": 0.0,
     "var_24h": -5.6
    },
    "dollaro_dxy": {
@@ -86,7 +85,7 @@
     "ora": "2026-12-04T18:49:10.000-0500",
     "unita_variazioni": "%",
     "var_1h": 0.0,
-    "var_4h": 0.289,
+    "var_4h": 0.262,
     "var_24h": 1.305
    },
    "argento": {
@@ -94,7 +93,7 @@
     "ora": "2026-12-04T18:49:10.000-0500",
     "unita_variazioni": "%",
     "var_1h": 0.0,
-    "var_4h": 0.421,
+    "var_4h": 0.389,
     "var_24h": 0.252
    },
    "petrolio_wti": {
@@ -102,7 +101,7 @@
     "ora": "2026-12-04T18:49:10.000-0500",
     "unita_variazioni": "%",
     "var_1h": 0.0,
-    "var_4h": -0.108,
+    "var_4h": 0.084,
     "var_24h": -1.529
    },
    "rame": {
@@ -110,7 +109,7 @@
     "ora": "2026-12-04T18:49:10.000-0500",
     "unita_variazioni": "%",
     "var_1h": 0.0,
-    "var_4h": 0.496,
+    "var_4h": 0.425,
     "var_24h": -0.334
    },
    "gld": {
@@ -129,7 +128,7 @@
     "var_4h": 0.0,
     "var_24h": 0.0
    },
-   "punteggio_4h": -0.042,
+   "punteggio_4h": -0.016,
    "punteggio_24h": 0.147,
    "rapporto_oro_argento": 82.15
   },
@@ -358,6 +357,45 @@
    "variazione_4sett_pct_oi": 0.4,
    "flusso_z": 0.16,
    "punteggio_flusso": 0.106
+  },
+  "banche_centrali": {
+   "titoli_45g": [
+    {
+     "titolo": "Central bank gold buying marches on in October | Post by Marissa Salim | Insights - World Gold Council",
+     "data": "2026-12-03"
+    },
+    {
+     "titolo": "Central Bank Gold Buying Marches On In October - Seeking Alpha",
+     "data": "2026-12-04"
+    },
+    {
+     "titolo": "Central banks buy net 40t of gold in October led by China and Poland, Russia and Kazakhstan top sellers - Kitco",
+     "data": "2026-12-03"
+    },
+    {
+     "titolo": "Central Banks Added 40 Tonnes of Gold in October, Even as Some Sold - GoldSilver",
+     "data": "2026-12-03"
+    },
+    {
+     "titolo": "Central banks piled in more Gold in October - FXStreet",
+     "data": "2026-12-03"
+    },
+    {
+     "titolo": "World Gold Council: Central Bank Buying Hits 321t in Q3 2026 - The Fintech Times",
+     "data": "2026-12-01"
+    },
+    {
+     "titolo": "Algeria leads Africa’s central bank gold rankings as Tanzania claims fifth place - Yahoo Finance",
+     "data": "2026-11-20"
+    },
+    {
+     "titolo": "Gold demand remains near record highs as central bank buying surges 42% – WGC - Kitco",
+     "data": "2026-11-03"
+    }
+   ],
+   "pboc_mesi_di_acquisti": null,
+   "prossimo_dato_pboc_utc": "2026-12-07T01:00:00Z",
+   "nota": "regime di fondo, mensile: informativo"
   },
   "sintesi": "Non-Farm Employment Change -6.0 vs 92K: oro su; tagli Fed prezzati in calo"
  },
