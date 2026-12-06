@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-06T23:02:17Z",
+ "timestamp_utc": "2026-12-06T23:16:32Z",
  "bias": -0.621,
  "confidence": 1.0,
  "regime": "sfavorevole: reali e dollaro in salita",
@@ -32,7 +32,7 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
-  "notizie banche centrali: 429 Client Error: Too Many Requests for url: https://news.go",
+  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -65,12 +65,12 @@
     "var_24h": 0.0
    },
    "dollaro_dxy": {
-    "ultimo": 104.968,
-    "ora": "2026-12-06T18:01:26.000-0500",
+    "ultimo": 104.964,
+    "ora": "2026-12-06T18:15:52.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.067,
-    "var_4h": 0.022,
-    "var_24h": 0.067
+    "var_1h": 0.063,
+    "var_4h": 0.018,
+    "var_24h": 0.063
    },
    "vix": {
     "ultimo": 21.67,
@@ -81,36 +81,36 @@
     "var_24h": 3.21
    },
    "oro_futures": {
-    "ultimo": 3783.3,
-    "ora": "2026-12-05",
+    "ultimo": 3814.5,
+    "ora": "2026-12-06T18:05:46.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.0,
-    "var_4h": 0.0,
-    "var_24h": 0.0
+    "var_1h": 0.825,
+    "var_4h": 0.825,
+    "var_24h": 0.825
    },
    "argento": {
-    "ultimo": 46.123,
-    "ora": "2026-12-05",
+    "ultimo": 46.48,
+    "ora": "2026-12-06T18:05:51.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.0,
-    "var_4h": 0.0,
-    "var_24h": 0.0
+    "var_1h": 0.774,
+    "var_4h": 0.774,
+    "var_24h": 0.774
    },
    "petrolio_wti": {
-    "ultimo": 83.15,
-    "ora": "2026-12-05",
+    "ultimo": 83.08,
+    "ora": "2026-12-06T18:05:43.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.0,
-    "var_4h": 0.0,
-    "var_24h": 0.0
+    "var_1h": -0.084,
+    "var_4h": -0.084,
+    "var_24h": -0.084
    },
    "rame": {
-    "ultimo": 5.6555,
-    "ora": "2026-12-05",
+    "ultimo": 5.653,
+    "ora": "2026-12-06T18:05:46.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.0,
-    "var_4h": 0.0,
-    "var_24h": 0.0
+    "var_1h": -0.044,
+    "var_4h": -0.044,
+    "var_24h": -0.044
    },
    "gld": {
     "ultimo": 346.91,
@@ -130,14 +130,14 @@
    },
    "punteggio_4h": -0.026,
    "punteggio_24h": 0.038,
-   "rapporto_oro_argento": 82.03
+   "rapporto_oro_argento": 82.07
   },
   "etf": {
-   "gld_tonnellate_stimate": 1030.4,
+   "gld_tonnellate_stimate": 1022.0,
    "data": "2026-12-06",
    "giorni_di_storico": 28,
    "nota": "stima: azioni in circolazione x prezzo GLD / prezzo oro",
-   "flusso_5g_t": 11.0,
+   "flusso_5g_t": 2.5,
    "flusso_20g_t": null,
    "punteggio": null
   },
@@ -337,14 +337,46 @@
    "flusso_z": 0.15,
    "punteggio_flusso": 0.101
   },
-  "geopolitica": {
-   "intensita_24h": 6.9702,
-   "media_30g": 2.9626,
-   "z": 5.08,
-   "allarme": true,
-   "punteggio": 0.988
+  "banche_centrali": {
+   "titoli_45g": [
+    {
+     "titolo": "Central bank gold buying marches on in October | Post by Marissa Salim | Insights - World Gold Council",
+     "data": "2026-12-03"
+    },
+    {
+     "titolo": "Central banks buy net 40t of gold in October led by China and Poland, Russia and Kazakhstan top sellers - Kitco",
+     "data": "2026-12-03"
+    },
+    {
+     "titolo": "Central Bank Gold Buying Marches On In October - Seeking Alpha",
+     "data": "2026-12-04"
+    },
+    {
+     "titolo": "Central banks piled in more Gold in October - FXStreet",
+     "data": "2026-12-03"
+    },
+    {
+     "titolo": "World Gold Council: Central Bank Buying Hits 321t in Q3 2026 - The Fintech Times",
+     "data": "2026-12-01"
+    },
+    {
+     "titolo": "Gold demand remains near record highs as central bank buying surges 42% – WGC - Kitco",
+     "data": "2026-11-03"
+    },
+    {
+     "titolo": "China gold market update: Robust demand in October | Post by Ray Jia | Insights - World Gold Council",
+     "data": "2026-11-17"
+    },
+    {
+     "titolo": "Central Bank Gold Statistics: September 2026 | Post by Marissa Salim | Insights - World Gold Council",
+     "data": "2026-11-04"
+    }
+   ],
+   "pboc_mesi_di_acquisti": null,
+   "prossimo_dato_pboc_utc": "2026-12-07T01:00:00Z",
+   "nota": "regime di fondo, mensile: informativo"
   },
-  "sintesi": "tagli Fed prezzati in calo; picco di notizie di conflitto"
+  "sintesi": "tagli Fed prezzati in calo"
  },
  "terminale": {
   "peso_nel_bias": 0,
@@ -705,6 +737,6 @@
  },
  "news_giudicate": false,
  "fonti_mancanti_testo": "",
- "extra_sintesi": "Terminale: oro rialzista 30/100, fondi leggeri (10/100) | tagli Fed prezzati in calo; picco di notizie di conflitto",
+ "extra_sintesi": "Terminale: oro rialzista 30/100, fondi leggeri (10/100) | tagli Fed prezzati in calo",
  "ultimo_dato": ""
 }
