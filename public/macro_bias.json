@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-06T05:16:13Z",
+ "timestamp_utc": "2026-12-06T05:31:50Z",
  "bias": -0.621,
  "confidence": 1.0,
  "regime": "sfavorevole: reali e dollaro in salita",
@@ -32,6 +32,7 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
+  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -396,13 +397,6 @@
    "prossimo_dato_pboc_utc": "2026-12-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
   },
-  "geopolitica": {
-   "intensita_24h": 4.4445,
-   "media_30g": 2.9626,
-   "z": 1.88,
-   "allarme": false,
-   "punteggio": 0.735
-  },
   "sintesi": "Non-Farm Employment Change -6.0 vs 92K: oro su; tagli Fed prezzati in calo"
  },
  "terminale": {
@@ -418,7 +412,7 @@
     "frase": "L'oro sale anche con tassi reali e dollaro in salita: lo spingono la paura sull'IA e gli acquisti delle banche centrali. La Fed del 9 è già nei prezzi.",
     "cosa_lo_smentisce": "chiusura settimanale sotto 3.700 $ oppure inflazione USA di giovedì molto sopra le attese",
     "ultimo_prezzo": 3820.1,
-    "ultimo_prezzo_data": "2026-12-06",
+    "ultimo_prezzo_data": "2026-12-05",
     "da_venerdi_pct": 0.29,
     "cot": {
      "data": "2026-12-01",
@@ -590,7 +584,7 @@
     "mercato": "XAUUSD",
     "atteso": "giu",
     "dal": "2026-09-11",
-    "fino_a": "2026-12-06",
+    "fino_a": "2026-12-05",
     "da_allora_pct": -12.15,
     "esito": "conferma"
    },
@@ -757,7 +751,7 @@
    "GBPUSD": "FRED+lettura",
    "USDJPY": "FRED+lettura"
   },
-  "dati_presi_utc": "2026-12-06T03:15:49Z",
+  "dati_presi_utc": "2026-12-06T05:30:56Z",
   "sintesi": "Terminale: oro rialzista 30/100, fondi leggeri (10/100)",
   "testo_analisti": "Terminale settimanale 7-11 dicembre 2026 (scritto il 2026-12-04, peso zero). XAUUSD: rialzista 30/100, da venerdi' +0.29%, COT fondi 10° pct. US100: ribassista 30/100, COT fondi 82° pct. US30: ribassista 25/100, COT fondi 60° pct. EURUSD: ribassista 30/100, COT fondi 5° pct. GBPUSD: ribassista 30/100, COT fondi 21° pct. USDJPY: ribassista 25/100, COT fondi 34° pct. Fed falco (ultima 2026-09-16, prossima 2026-12-09): grafico XAUUSD conferma, US100 conferma, US30 conferma, EURUSD conferma, GBPUSD conferma, USDJPY conferma. BCE falco (ultima 2026-09-10, prossima 2026-12-17): grafico EURUSD smentisce. BoE falco (ultima 2026-11-05, prossima 2027-02-04): grafico GBPUSD smentisce. BoJ falco (ultima 2026-10-30, prossima 2027-01-22): grafico USDJPY smentisce.",
   "agli_analisti": false
