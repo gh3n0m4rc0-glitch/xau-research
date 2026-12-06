@@ -4,7 +4,7 @@
  "scritto_il": "2026-12-04",
  "venerdi": "2026-12-04",
  "peso_nel_bot": 0,
- "nota": "Lettura settimanale del terminale macro. Solo informazione: il bot la mostra e la registra, non la usa per decidere.",
+ "nota": "Lettura settimanale del terminale macro. Bot dell'oro e IndiciEA: solo informazione (la mostrano e la registrano, peso zero). ForexEA dalla 1.01 (6 dic 2026, scelta dell'utente): verso e convinzione dei tre cambi pesano sul rischio dei trade, vedi peso_forex.",
  "resoconto": [
   "Settimana divisa: oro +4,4% (3.809 $), Nasdaq 100 +0,6% ma -2,6% venerdì, Dow piatto. Venerdì sono tornati i dubbi sull'IA: ricavi di OpenAI sotto le attese e Nvidia -4% dopo l'audizione di Huang.",
   "Buste paga USA di novembre -6.000 (attese +90.000), disoccupazione 4,0%. Il rialzo della Fed di mercoledì 9 resta quasi certo (96%); dollaro ai massimi da 20 mesi, 10 anni sopra il 5%.",
@@ -1186,5 +1186,17 @@
    "perche": "fiducia delle grandi aziende: l'ultimo grande dato prima della BoJ del 18",
    "mercati": "USDJPY"
   }
- ]
+ ],
+ "peso_forex": {
+  "bot": "ForexEA 1.01 e successivi",
+  "dal": "2026-12-06",
+  "scelta": "dell'utente, anche con la pagella dei cambi ancora corta",
+  "cambi": "EURUSD, GBPUSD e USDJPY: ogni grafico legge solo il verso e la convinzione del suo cambio",
+  "formula": "rischio x (1 + 0,5 x convinzione/100) se il trade va nel verso della lettura, x (1 - 0,5 x convinzione/100) se va contro; limiti 0,5-1,5",
+  "esempio": "convinzione 30: x1,15 d'accordo, x0,85 contro; convinzione 60: x1,30 e x0,70",
+  "quando": "solo se la lettura (campo venerdi) ha al massimo 10 giorni; verso neutro o convinzione 0 = nessun peso; GOTOBI escluso",
+  "regole": "BANCA, FED, DATO, TREND e PARTENZA; il peso si somma a quello della volatilita' compressa (x0,5 sulle regole di slancio)",
+  "lotto_minimo": "con 3000 EUR e lotto minimo 0,10 il peso spesso non cambia il lotto: conta di piu' col saldo che cresce",
+  "dopo_le_banche": "dopo Fed, BCE, BoE e BoJ verso e convinzione restano quelli del venerdi' fino alla lettura nuova"
+ }
 }
