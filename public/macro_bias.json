@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-06T09:31:31Z",
+ "timestamp_utc": "2026-12-06T09:46:36Z",
  "bias": -0.621,
  "confidence": 1.0,
  "regime": "sfavorevole: reali e dollaro in salita",
@@ -32,9 +32,14 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
+  "CNBC @SI.1: assente",
+  "CNBC @CL.1: assente",
+  "CNBC @HG.1: assente",
+  "CNBC CNY=: assente",
   "notizie banche centrali: 429 Client Error: Too Many Requests for url: https://news.go",
+  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
-  "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
+  "premio Shanghai: manca il cambio USDCNY"
  ],
  "extra": {
   "peso_nel_bias": 0,
@@ -88,30 +93,6 @@
     "var_4h": 0.0,
     "var_24h": 1.305
    },
-   "argento": {
-    "ultimo": 46.5,
-    "ora": "2026-12-05",
-    "unita_variazioni": "%",
-    "var_1h": 0.0,
-    "var_4h": 0.0,
-    "var_24h": 0.252
-   },
-   "petrolio_wti": {
-    "ultimo": 83.07,
-    "ora": "2026-12-05",
-    "unita_variazioni": "%",
-    "var_1h": 0.0,
-    "var_4h": 0.0,
-    "var_24h": -1.529
-   },
-   "rame": {
-    "ultimo": 5.6765,
-    "ora": "2026-12-05",
-    "unita_variazioni": "%",
-    "var_1h": 0.0,
-    "var_4h": 0.0,
-    "var_24h": -0.334
-   },
    "gld": {
     "ultimo": 346.91,
     "ora": "2026-12-04",
@@ -120,17 +101,8 @@
     "var_4h": 0.0,
     "var_24h": 1.193
    },
-   "usdcny": {
-    "ultimo": 6.6701,
-    "ora": "2026-12-04T04:37:00.000-0500",
-    "unita_variazioni": "%",
-    "var_1h": 0.0,
-    "var_4h": 0.0,
-    "var_24h": 0.0
-   },
    "punteggio_4h": 0.0,
-   "punteggio_24h": 0.147,
-   "rapporto_oro_argento": 82.15
+   "punteggio_24h": 0.216
   },
   "etf": {
    "gld_tonnellate_stimate": 1020.5,
@@ -337,14 +309,7 @@
    "flusso_z": 0.15,
    "punteggio_flusso": 0.101
   },
-  "geopolitica": {
-   "intensita_24h": 4.8298,
-   "media_30g": 2.9626,
-   "z": 2.37,
-   "allarme": true,
-   "punteggio": 0.829
-  },
-  "sintesi": "tagli Fed prezzati in calo; picco di notizie di conflitto"
+  "sintesi": "tagli Fed prezzati in calo"
  },
  "terminale": {
   "peso_nel_bias": 0,
@@ -698,13 +663,13 @@
    "GBPUSD": "FRED+lettura",
    "USDJPY": "FRED+lettura"
   },
-  "dati_presi_utc": "2026-12-06T07:31:02Z",
+  "dati_presi_utc": "2026-12-06T09:45:50Z",
   "sintesi": "Terminale: oro rialzista 30/100, fondi leggeri (10/100)",
   "testo_analisti": "Terminale settimanale 7-11 dicembre 2026 (scritto il 2026-12-04, peso zero). XAUUSD: rialzista 30/100, da venerdi' +0.29%, COT fondi 10° pct. US100: ribassista 30/100, COT fondi 82° pct. US30: ribassista 25/100, COT fondi 60° pct. EURUSD: ribassista 30/100, COT fondi 5° pct. GBPUSD: ribassista 30/100, COT fondi 21° pct. USDJPY: ribassista 25/100, COT fondi 34° pct. Fed falco (ultima 2026-09-16, prossima 2026-12-09): grafico XAUUSD conferma, US100 conferma, US30 conferma, EURUSD conferma, GBPUSD conferma, USDJPY conferma. BCE falco (ultima 2026-09-10, prossima 2026-12-17): grafico EURUSD smentisce. BoE falco (ultima 2026-11-05, prossima 2027-02-04): grafico GBPUSD smentisce. BoJ falco (ultima 2026-10-30, prossima 2027-01-22): grafico USDJPY smentisce.",
   "agli_analisti": false
  },
  "news_giudicate": false,
  "fonti_mancanti_testo": "",
- "extra_sintesi": "Terminale: oro rialzista 30/100, fondi leggeri (10/100) | tagli Fed prezzati in calo; picco di notizie di conflitto",
+ "extra_sintesi": "Terminale: oro rialzista 30/100, fondi leggeri (10/100) | tagli Fed prezzati in calo",
  "ultimo_dato": ""
 }
