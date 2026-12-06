@@ -1,14 +1,14 @@
 {
- "timestamp_utc": "2026-12-06T14:32:53Z",
- "bias": -0.626,
+ "timestamp_utc": "2026-12-06T14:47:50Z",
+ "bias": -0.659,
  "confidence": 1.0,
  "regime": "sfavorevole: reali e dollaro in salita",
- "summary": "Macro ribassista (bias -0.63, conf 1.00): inflazione attesa contro oro (-0.84); VIX contro oro (-0.81); rendimenti reali 10y contro oro (-0.73); dollaro contro oro (-0.69) | reale 10y 2.95%",
+ "summary": "Macro ribassista (bias -0.66, conf 1.00): dollaro contro oro (-0.84); VIX contro oro (-0.81); inflazione attesa contro oro (-0.79); rendimenti reali 10y contro oro (-0.73) | reale 10y 2.95%",
  "components": {
   "real_yield_10y": -0.726,
-  "dollar_broad": -0.688,
+  "dollar_broad": -0.838,
   "nominal_2y": -0.501,
-  "breakeven_10y": -0.842,
+  "breakeven_10y": -0.79,
   "vix": -0.814,
   "cot": 0.0
  },
@@ -17,14 +17,14 @@
  "risk_multiplier": 1.0,
  "halt_trading": false,
  "halt_reason": "",
- "data_age_days": 3,
+ "data_age_days": 2,
  "pre_news": [],
  "upcoming_events": [],
  "fonti": {
   "real_yield_10y": "FRED",
-  "dollar_broad": "FRED",
+  "dollar_broad": "BCE (dollaro sintetico)",
   "nominal_2y": "FRED",
-  "breakeven_10y": "Tesoro USA (10y nominale - reale)",
+  "breakeven_10y": "FRED",
   "vix": "FRED",
   "cot": "CFTC",
   "calendario": "ForexFactory"
@@ -32,7 +32,6 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
-  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -376,7 +375,14 @@
    "prossimo_dato_pboc_utc": "2026-12-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
   },
-  "sintesi": "tagli Fed prezzati in calo"
+  "geopolitica": {
+   "intensita_24h": 4.8298,
+   "media_30g": 2.9626,
+   "z": 2.37,
+   "allarme": true,
+   "punteggio": 0.829
+  },
+  "sintesi": "tagli Fed prezzati in calo; picco di notizie di conflitto"
  },
  "terminale": {
   "peso_nel_bias": 0,
@@ -737,6 +743,6 @@
  },
  "news_giudicate": false,
  "fonti_mancanti_testo": "",
- "extra_sintesi": "Terminale: oro rialzista 30/100, fondi leggeri (10/100) | tagli Fed prezzati in calo",
+ "extra_sintesi": "Terminale: oro rialzista 30/100, fondi leggeri (10/100) | tagli Fed prezzati in calo; picco di notizie di conflitto",
  "ultimo_dato": ""
 }
