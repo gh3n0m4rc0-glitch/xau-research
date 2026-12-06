@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-06T16:02:08Z",
+ "timestamp_utc": "2026-12-06T16:16:24Z",
  "bias": -0.621,
  "confidence": 1.0,
  "regime": "sfavorevole: reali e dollaro in salita",
@@ -32,7 +32,6 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
-  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -376,7 +375,14 @@
    "prossimo_dato_pboc_utc": "2026-12-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
   },
-  "sintesi": "tagli Fed prezzati in calo"
+  "geopolitica": {
+   "intensita_24h": 4.8298,
+   "media_30g": 2.9626,
+   "z": 2.37,
+   "allarme": true,
+   "punteggio": 0.829
+  },
+  "sintesi": "tagli Fed prezzati in calo; picco di notizie di conflitto"
  },
  "terminale": {
   "peso_nel_bias": 0,
@@ -730,13 +736,13 @@
    "GBPUSD": "FRED+lettura",
    "USDJPY": "FRED+lettura"
   },
-  "dati_presi_utc": "2026-12-06T14:15:43Z",
+  "dati_presi_utc": "2026-12-06T16:15:50Z",
   "sintesi": "Terminale: oro rialzista 30/100, fondi leggeri (10/100)",
   "testo_analisti": "Terminale settimanale 7-11 dicembre 2026 (scritto il 2026-12-04, peso zero). XAUUSD: rialzista 30/100, da venerdi' +0.29%, COT fondi 10° pct. US100: ribassista 30/100, COT fondi 82° pct. US30: ribassista 25/100, COT fondi 60° pct. EURUSD: ribassista 30/100, COT fondi 5° pct. GBPUSD: ribassista 30/100, COT fondi 21° pct. USDJPY: ribassista 25/100, COT fondi 34° pct. Fed falco (ultima 2026-09-16, prossima 2026-12-09): grafico XAUUSD conferma, US100 conferma, US30 conferma, EURUSD conferma, GBPUSD conferma, USDJPY conferma. BCE falco (ultima 2026-09-10, prossima 2026-12-17): grafico EURUSD smentisce. BoE falco (ultima 2026-11-05, prossima 2027-02-04): grafico GBPUSD smentisce. BoJ falco (ultima 2026-10-30, prossima 2027-01-22): grafico USDJPY smentisce.",
   "agli_analisti": false
  },
  "news_giudicate": false,
  "fonti_mancanti_testo": "",
- "extra_sintesi": "Terminale: oro rialzista 30/100, fondi leggeri (10/100) | tagli Fed prezzati in calo",
+ "extra_sintesi": "Terminale: oro rialzista 30/100, fondi leggeri (10/100) | tagli Fed prezzati in calo; picco di notizie di conflitto",
  "ultimo_dato": ""
 }
