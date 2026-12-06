@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-06T22:46:10Z",
+ "timestamp_utc": "2026-12-06T22:57:00Z",
  "bias": -0.621,
  "confidence": 1.0,
  "regime": "sfavorevole: reali e dollaro in salita",
@@ -32,6 +32,7 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
+  "notizie banche centrali: 429 Client Error: Too Many Requests for url: https://news.go",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -336,45 +337,6 @@
    "flusso_z": 0.15,
    "punteggio_flusso": 0.101
   },
-  "banche_centrali": {
-   "titoli_45g": [
-    {
-     "titolo": "Central bank gold buying marches on in October | Post by Marissa Salim | Insights - World Gold Council",
-     "data": "2026-12-03"
-    },
-    {
-     "titolo": "Central banks buy net 40t of gold in October led by China and Poland, Russia and Kazakhstan top sellers - Kitco",
-     "data": "2026-12-03"
-    },
-    {
-     "titolo": "Central Bank Gold Buying Marches On In October - Seeking Alpha",
-     "data": "2026-12-04"
-    },
-    {
-     "titolo": "Central banks piled in more Gold in October - FXStreet",
-     "data": "2026-12-03"
-    },
-    {
-     "titolo": "World Gold Council: Central Bank Buying Hits 321t in Q3 2026 - The Fintech Times",
-     "data": "2026-12-01"
-    },
-    {
-     "titolo": "Gold demand remains near record highs as central bank buying surges 42% – WGC - Kitco",
-     "data": "2026-11-03"
-    },
-    {
-     "titolo": "China gold market update: Robust demand in October | Post by Ray Jia | Insights - World Gold Council",
-     "data": "2026-11-17"
-    },
-    {
-     "titolo": "Central Bank Gold Statistics: September 2026 | Post by Marissa Salim | Insights - World Gold Council",
-     "data": "2026-11-04"
-    }
-   ],
-   "pboc_mesi_di_acquisti": null,
-   "prossimo_dato_pboc_utc": "2026-12-07T01:00:00Z",
-   "nota": "regime di fondo, mensile: informativo"
-  },
   "geopolitica": {
    "intensita_24h": 6.9702,
    "media_30g": 2.9626,
@@ -451,9 +413,9 @@
     "convinzione": 30,
     "frase": "Il rialzo BCE del 17 è già nei prezzi ed è visto come l'ultimo, la Fed alza il 9: l'euro più probabilmente scende ancora.",
     "cosa_lo_smentisce": "chiusura settimanale sopra 1,0930",
-    "ultimo_prezzo": 1.0815,
+    "ultimo_prezzo": 1.082,
     "ultimo_prezzo_data": "2026-12-06",
-    "da_venerdi_pct": -0.12,
+    "da_venerdi_pct": -0.07,
     "cot": {
      "data": "2026-12-01",
      "netto": -62701,
@@ -470,9 +432,9 @@
     "convinzione": 30,
     "frase": "La sterlina è sotto 1,30 per la prima volta da 20 mesi: con la Fed che alza e la BoE solo il 17, più probabile ancora giù.",
     "cosa_lo_smentisce": "chiusura settimanale sopra 1,3090",
-    "ultimo_prezzo": 1.2987,
+    "ultimo_prezzo": 1.2979,
     "ultimo_prezzo_data": "2026-12-06",
-    "da_venerdi_pct": 0.0,
+    "da_venerdi_pct": -0.06,
     "cot": {
      "data": "2026-12-01",
      "netto": 20693,
@@ -597,7 +559,7 @@
     "atteso": "giu",
     "dal": "2026-09-11",
     "fino_a": "2026-12-06",
-    "da_allora_pct": -6.8,
+    "da_allora_pct": -6.76,
     "esito": "conferma"
    },
    {
@@ -606,7 +568,7 @@
     "atteso": "giu",
     "dal": "2026-09-11",
     "fino_a": "2026-12-06",
-    "da_allora_pct": -3.97,
+    "da_allora_pct": -4.03,
     "esito": "conferma"
    },
    {
@@ -624,7 +586,7 @@
     "atteso": "su",
     "dal": "2026-09-04",
     "fino_a": "2026-12-06",
-    "da_allora_pct": -6.91,
+    "da_allora_pct": -6.87,
     "esito": "smentisce"
    },
    {
@@ -633,7 +595,7 @@
     "atteso": "su",
     "dal": "2026-10-30",
     "fino_a": "2026-12-06",
-    "da_allora_pct": -3.07,
+    "da_allora_pct": -3.13,
     "esito": "smentisce"
    },
    {
@@ -736,9 +698,9 @@
    "GBPUSD": "FRED+lettura+CNBC",
    "USDJPY": "FRED+lettura+CNBC"
   },
-  "dati_presi_utc": "2026-12-06T20:45:48Z",
+  "dati_presi_utc": "2026-12-06T22:56:18Z",
   "sintesi": "Terminale: oro rialzista 30/100, fondi leggeri (10/100)",
-  "testo_analisti": "Terminale settimanale 7-11 dicembre 2026 (scritto il 2026-12-04, peso zero). XAUUSD: rialzista 30/100, da venerdi' -0.67%, COT fondi 10° pct. US100: ribassista 30/100, COT fondi 82° pct. US30: ribassista 25/100, COT fondi 60° pct. EURUSD: ribassista 30/100, da venerdi' -0.12%, COT fondi 5° pct. GBPUSD: ribassista 30/100, da venerdi' +0.00%, COT fondi 21° pct. USDJPY: ribassista 25/100, da venerdi' +0.01%, COT fondi 34° pct. Fed falco (ultima 2026-09-16, prossima 2026-12-09): grafico XAUUSD conferma, US100 conferma, US30 conferma, EURUSD conferma, GBPUSD conferma, USDJPY conferma. BCE falco (ultima 2026-09-10, prossima 2026-12-17): grafico EURUSD smentisce. BoE falco (ultima 2026-11-05, prossima 2027-02-04): grafico GBPUSD smentisce. BoJ falco (ultima 2026-10-30, prossima 2027-01-22): grafico USDJPY smentisce.",
+  "testo_analisti": "Terminale settimanale 7-11 dicembre 2026 (scritto il 2026-12-04, peso zero). XAUUSD: rialzista 30/100, da venerdi' -0.67%, COT fondi 10° pct. US100: ribassista 30/100, COT fondi 82° pct. US30: ribassista 25/100, COT fondi 60° pct. EURUSD: ribassista 30/100, da venerdi' -0.07%, COT fondi 5° pct. GBPUSD: ribassista 30/100, da venerdi' -0.06%, COT fondi 21° pct. USDJPY: ribassista 25/100, da venerdi' +0.01%, COT fondi 34° pct. Fed falco (ultima 2026-09-16, prossima 2026-12-09): grafico XAUUSD conferma, US100 conferma, US30 conferma, EURUSD conferma, GBPUSD conferma, USDJPY conferma. BCE falco (ultima 2026-09-10, prossima 2026-12-17): grafico EURUSD smentisce. BoE falco (ultima 2026-11-05, prossima 2027-02-04): grafico GBPUSD smentisce. BoJ falco (ultima 2026-10-30, prossima 2027-01-22): grafico USDJPY smentisce.",
   "agli_analisti": false
  },
  "news_giudicate": false,
