@@ -1,14 +1,14 @@
 {
- "timestamp_utc": "2026-12-06T14:16:29Z",
- "bias": -0.621,
+ "timestamp_utc": "2026-12-06T14:32:53Z",
+ "bias": -0.626,
  "confidence": 1.0,
  "regime": "sfavorevole: reali e dollaro in salita",
- "summary": "Macro ribassista (bias -0.62, conf 1.00): VIX contro oro (-0.81); inflazione attesa contro oro (-0.79); rendimenti reali 10y contro oro (-0.73); dollaro contro oro (-0.69) | reale 10y 2.95%",
+ "summary": "Macro ribassista (bias -0.63, conf 1.00): inflazione attesa contro oro (-0.84); VIX contro oro (-0.81); rendimenti reali 10y contro oro (-0.73); dollaro contro oro (-0.69) | reale 10y 2.95%",
  "components": {
   "real_yield_10y": -0.726,
   "dollar_broad": -0.688,
   "nominal_2y": -0.501,
-  "breakeven_10y": -0.79,
+  "breakeven_10y": -0.842,
   "vix": -0.814,
   "cot": 0.0
  },
@@ -17,14 +17,14 @@
  "risk_multiplier": 1.0,
  "halt_trading": false,
  "halt_reason": "",
- "data_age_days": 2,
+ "data_age_days": 3,
  "pre_news": [],
  "upcoming_events": [],
  "fonti": {
   "real_yield_10y": "FRED",
   "dollar_broad": "FRED",
   "nominal_2y": "FRED",
-  "breakeven_10y": "FRED",
+  "breakeven_10y": "Tesoro USA (10y nominale - reale)",
   "vix": "FRED",
   "cot": "CFTC",
   "calendario": "ForexFactory"
