@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-08T22:31:36Z",
+ "timestamp_utc": "2026-12-08T22:46:34Z",
  "bias": -0.599,
  "confidence": 0.889,
  "regime": "sfavorevole: reali e dollaro in salita",
@@ -105,6 +105,7 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
+  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -116,16 +117,16 @@
     "ultimo": 2.881,
     "ora": "2026-12-08T17:05:00.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": -0.2,
-    "var_4h": 3.3,
+    "var_1h": 0.0,
+    "var_4h": 3.4,
     "var_24h": 0.1
    },
    "tasso_10y": {
     "ultimo": 5.022,
     "ora": "2026-12-08T17:05:00.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 0.0,
-    "var_4h": 3.5,
+    "var_1h": 0.2,
+    "var_4h": 3.9,
     "var_24h": 1.8
    },
    "tasso_2y": {
@@ -133,55 +134,55 @@
     "ora": "2026-12-08T17:05:00.000-0500",
     "unita_variazioni": "pb",
     "var_1h": 0.0,
-    "var_4h": 1.5,
+    "var_4h": 1.9,
     "var_24h": 3.2
    },
    "dollaro_dxy": {
-    "ultimo": 104.728,
-    "ora": "2026-12-08T17:31:05.000-0500",
+    "ultimo": 104.731,
+    "ora": "2026-12-08T17:45:56.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.015,
-    "var_4h": 0.01,
-    "var_24h": 0.08
+    "var_1h": -0.005,
+    "var_4h": -0.032,
+    "var_24h": 0.083
    },
    "vix": {
     "ultimo": 21.83,
     "ora": "2026-12-08T16:15:01.000-0500",
     "unita_variazioni": "punti",
     "var_1h": 0.0,
-    "var_4h": 0.0,
+    "var_4h": -0.05,
     "var_24h": -1.43
    },
    "oro_futures": {
     "ultimo": 3783.6,
     "ora": "2026-12-08T16:59:58.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.005,
-    "var_4h": -0.311,
+    "var_1h": 0.114,
+    "var_4h": -0.479,
     "var_24h": -0.032
    },
    "argento": {
     "ultimo": 45.215,
     "ora": "2026-12-08T16:59:52.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.033,
-    "var_4h": -0.033,
+    "var_1h": 0.1,
+    "var_4h": -0.364,
     "var_24h": 0.34
    },
    "petrolio_wti": {
     "ultimo": 82.28,
     "ora": "2026-12-08T16:59:59.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.097,
-    "var_4h": 0.624,
+    "var_1h": -0.024,
+    "var_4h": 0.55,
     "var_24h": 0.846
    },
    "rame": {
     "ultimo": 5.581,
     "ora": "2026-12-08T16:59:55.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.063,
-    "var_4h": 0.09,
+    "var_1h": -0.09,
+    "var_4h": 0.117,
     "var_24h": 0.622
    },
    "gld": {
@@ -189,7 +190,7 @@
     "ora": "2026-12-08T16:10:00.000-0500",
     "unita_variazioni": "%",
     "var_1h": 0.0,
-    "var_4h": -0.284,
+    "var_4h": -0.185,
     "var_24h": -0.511
    },
    "usdcny": {
@@ -200,8 +201,8 @@
     "var_4h": 0.0,
     "var_24h": 0.0
    },
-   "punteggio_4h": -0.24,
-   "punteggio_24h": -0.095,
+   "punteggio_4h": -0.206,
+   "punteggio_24h": -0.097,
    "rapporto_oro_argento": 83.68
   },
   "etf": {
@@ -432,12 +433,12 @@
      "data": "2026-12-07"
     },
     {
-     "titolo": "China’s Central Bank Buys Gold for 25th Straight Month in November - Yicai Global",
-     "data": "2026-12-08"
-    },
-    {
      "titolo": "China Buys the Dips in Gold to Overtake France and Italy in Central Bank Reserves - BullionVault",
      "data": "2026-12-07"
+    },
+    {
+     "titolo": "China’s Central Bank Buys Gold for 25th Straight Month in November - Yicai Global",
+     "data": "2026-12-08"
     },
     {
      "titolo": "China Nears Historic Gold Milestone Amid Price Slump - TradingView",
@@ -448,14 +449,7 @@
    "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
   },
-  "geopolitica": {
-   "intensita_24h": 2.4809,
-   "media_30g": 2.9305,
-   "z": -0.57,
-   "allarme": false,
-   "punteggio": 0.0
-  },
-  "sintesi": "tassi/dollaro ultime 4h contro oro (-0.24); tagli Fed prezzati in calo"
+  "sintesi": "tassi/dollaro ultime 4h contro oro (-0.21); tagli Fed prezzati in calo"
  },
  "terminale": {
   "peso_nel_bias": 0,
@@ -816,6 +810,6 @@
  },
  "news_giudicate": false,
  "fonti_mancanti_testo": "",
- "extra_sintesi": "Terminale: oro rialzista 30/100, fondi leggeri (10/100) | tassi/dollaro ultime 4h contro oro (-0.24); tagli Fed prezzati in calo",
+ "extra_sintesi": "Terminale: oro rialzista 30/100, fondi leggeri (10/100) | tassi/dollaro ultime 4h contro oro (-0.21); tagli Fed prezzati in calo",
  "ultimo_dato": ""
 }
