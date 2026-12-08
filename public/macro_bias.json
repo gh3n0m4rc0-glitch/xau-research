@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-08T05:31:55Z",
+ "timestamp_utc": "2026-12-08T05:46:44Z",
  "bias": -0.586,
  "confidence": 1.0,
  "regime": "sfavorevole: reali e dollaro in salita",
@@ -69,115 +69,15 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
+  "CNBC quotazioni: HTTPSConnectionPool(host='quote.cnbc.com', port=443): Max retries exceeded with ",
+  "ETF GLD: niente quotazioni CNBC",
   "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
-  "SGE: en.sge.com.cn: ('Connection aborted.', ConnectionResetE; www.sge.com.cn: ('Connection aborted.', ConnectionResetE"
+  "premio Shanghai: manca il prezzo oro in dollari"
  ],
  "extra": {
   "peso_nel_bias": 0,
   "nota": "informazioni in prova: non cambiano il bias finche' non le confermi",
-  "intraday": {
-   "tasso_reale_10y": {
-    "ultimo": 2.877,
-    "ora": "2026-12-08T00:30:31.000-0500",
-    "unita_variazioni": "pb",
-    "var_1h": 0.6,
-    "var_4h": 1.1,
-    "var_24h": -0.3
-   },
-   "tasso_10y": {
-    "ultimo": 4.998,
-    "ora": "2026-12-08T00:31:00.000-0500",
-    "unita_variazioni": "pb",
-    "var_1h": 0.7,
-    "var_4h": 1.7,
-    "var_24h": -0.6
-   },
-   "tasso_2y": {
-    "ultimo": 4.794,
-    "ora": "2026-12-08T00:30:03.000-0500",
-    "unita_variazioni": "pb",
-    "var_1h": 0.6,
-    "var_4h": 1.2,
-    "var_24h": -0.2
-   },
-   "dollaro_dxy": {
-    "ultimo": 104.744,
-    "ora": "2026-12-08T00:31:06.000-0500",
-    "unita_variazioni": "%",
-    "var_1h": 0.018,
-    "var_4h": 0.066,
-    "var_24h": 0.096
-   },
-   "vix": {
-    "ultimo": 23.26,
-    "ora": "2026-12-07",
-    "unita_variazioni": "punti",
-    "var_1h": 0.0,
-    "var_4h": 0.0,
-    "var_24h": 1.59
-   },
-   "oro_futures": {
-    "ultimo": 3798.9,
-    "ora": "2026-12-08T00:21:00.000-0500",
-    "unita_variazioni": "%",
-    "var_1h": -0.095,
-    "var_4h": 0.137,
-    "var_24h": 0.373
-   },
-   "argento": {
-    "ultimo": 45.945,
-    "ora": "2026-12-08T00:20:16.000-0500",
-    "unita_variazioni": "%",
-    "var_1h": 0.131,
-    "var_4h": 1.323,
-    "var_24h": 1.96
-   },
-   "petrolio_wti": {
-    "ultimo": 81.3,
-    "ora": "2026-12-08T00:21:01.000-0500",
-    "unita_variazioni": "%",
-    "var_1h": 0.148,
-    "var_4h": 0.432,
-    "var_24h": -0.355
-   },
-   "rame": {
-    "ultimo": 5.624,
-    "ora": "2026-12-08T00:21:02.000-0500",
-    "unita_variazioni": "%",
-    "var_1h": 0.053,
-    "var_4h": 0.716,
-    "var_24h": 1.397
-   },
-   "gld": {
-    "ultimo": 346.38,
-    "ora": "2026-12-07",
-    "unita_variazioni": "%",
-    "var_1h": 0.0,
-    "var_4h": 0.0,
-    "var_24h": 0.0
-   },
-   "usdcny": {
-    "ultimo": 6.6742,
-    "ora": "2026-12-08T00:30:00.000-0500",
-    "unita_variazioni": "%",
-    "var_1h": 0.007,
-    "var_4h": 0.122,
-    "var_24h": 0.122
-   },
-   "punteggio_4h": -0.159,
-   "punteggio_24h": -0.011,
-   "rapporto_oro_argento": 82.68
-  },
-  "etf": {
-   "gld_tonnellate_stimate": 1027.5,
-   "data": "2026-12-08",
-   "giorni_di_storico": 30,
-   "nota": "stima: azioni in circolazione x prezzo GLD / prezzo oro",
-   "flusso_5g_t": -2.5,
-   "flusso_20g_t": -10.1,
-   "punteggio": -0.383
-  },
   "nowcast_inflazione": {
    "fonte": "Cleveland Fed",
    "mese_corrente": "2026-12",
@@ -381,15 +281,15 @@
      "data": "2026-12-07"
     },
     {
+     "titolo": "China set to become third-largest country holder of official gold reserves - Reuters",
+     "data": "2026-12-07"
+    },
+    {
      "titolo": "Central bank gold buying marches on in October | Post by Marissa Salim | Insights - World Gold Council",
      "data": "2026-12-03"
     },
     {
      "titolo": "China Buys the Dips in Gold to Overtake France and Italy in Central Bank Reserves - BullionVault",
-     "data": "2026-12-07"
-    },
-    {
-     "titolo": "China set to become third-largest country holder of official gold reserves - Reuters",
      "data": "2026-12-07"
     },
     {
@@ -401,7 +301,7 @@
      "data": "2026-12-07"
     },
     {
-     "titolo": "China's 25-Month Gold Buying Streak: PBOC Adds 20 Tonnes, Reserves Hit 2,455 Tonnes - News and Statistics - IndexBox",
+     "titolo": "China’s PBOC Keeps Buying Gold for 25 Straight Months Amid Price Pullback - NAI500",
      "data": "2026-12-07"
     },
     {
@@ -413,7 +313,7 @@
    "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
   },
-  "sintesi": "tagli Fed prezzati in calo; ETF GLD -10 t in 20 giorni"
+  "sintesi": "tagli Fed prezzati in calo"
  },
  "terminale": {
   "peso_nel_bias": 0,
@@ -774,6 +674,6 @@
  },
  "news_giudicate": false,
  "fonti_mancanti_testo": "",
- "extra_sintesi": "Terminale: oro rialzista 30/100, fondi leggeri (10/100) | tagli Fed prezzati in calo; ETF GLD -10 t in 20 giorni",
+ "extra_sintesi": "Terminale: oro rialzista 30/100, fondi leggeri (10/100) | tagli Fed prezzati in calo",
  "ultimo_dato": ""
 }
