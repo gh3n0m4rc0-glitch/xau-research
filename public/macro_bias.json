@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-09T23:02:46Z",
+ "timestamp_utc": "2026-12-09T23:16:31Z",
  "bias": -0.572,
  "confidence": 0.889,
  "regime": "sfavorevole: reali e dollaro in salita",
@@ -69,6 +69,8 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
+  "CNBC US10YTIP: assente",
+  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -76,14 +78,6 @@
   "peso_nel_bias": 0,
   "nota": "informazioni in prova: non cambiano il bias finche' non le confermi",
   "intraday": {
-   "tasso_reale_10y": {
-    "ultimo": 2.821,
-    "ora": "2026-12-09T17:05:00.000-0500",
-    "unita_variazioni": "pb",
-    "var_1h": 0.9,
-    "var_4h": -1.7,
-    "var_24h": 0.0
-   },
    "tasso_10y": {
     "ultimo": 4.963,
     "ora": "2026-12-09T17:05:00.000-0500",
@@ -101,12 +95,12 @@
     "var_24h": 2.3
    },
    "dollaro_dxy": {
-    "ultimo": 104.576,
-    "ora": "2026-12-09T18:01:42.000-0500",
+    "ultimo": 104.583,
+    "ora": "2026-12-09T18:04:59.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.009,
-    "var_4h": -0.36,
-    "var_24h": -0.16
+    "var_1h": -0.002,
+    "var_4h": -0.353,
+    "var_24h": -0.154
    },
    "vix": {
     "ultimo": 20.73,
@@ -117,36 +111,36 @@
     "var_24h": -1.1
    },
    "oro_futures": {
-    "ultimo": 3801.8,
-    "ora": "2026-12-09T00:00:00.000-0500",
+    "ultimo": 3848.7,
+    "ora": "2026-12-09T18:05:43.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -1.602,
-    "var_4h": -0.081,
-    "var_24h": 0.0
+    "var_1h": -0.388,
+    "var_4h": 1.151,
+    "var_24h": 1.234
    },
    "argento": {
-    "ultimo": 45.892,
-    "ora": "2026-12-09T00:00:00.000-0500",
+    "ultimo": 47.0,
+    "ora": "2026-12-09T18:05:43.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -2.771,
-    "var_4h": -0.256,
-    "var_24h": 0.0
+    "var_1h": -0.424,
+    "var_4h": 2.152,
+    "var_24h": 2.414
    },
    "petrolio_wti": {
-    "ultimo": 82.01,
-    "ora": "2026-12-09T00:00:00.000-0500",
+    "ultimo": 82.25,
+    "ora": "2026-12-09T18:05:45.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.352,
-    "var_4h": -0.268,
-    "var_24h": 0.0
+    "var_1h": -0.061,
+    "var_4h": 0.024,
+    "var_24h": 0.293
    },
    "rame": {
-    "ultimo": 5.6575,
-    "ora": "2026-12-09T00:00:00.000-0500",
+    "ultimo": 5.682,
+    "ora": "2026-12-09T18:05:44.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.545,
-    "var_4h": 0.133,
-    "var_24h": 0.0
+    "var_1h": -0.114,
+    "var_4h": 0.566,
+    "var_24h": 0.433
    },
    "gld": {
     "ultimo": 352.71,
@@ -164,18 +158,18 @@
     "var_4h": 0.0,
     "var_24h": 0.0
    },
-   "punteggio_4h": 0.373,
-   "punteggio_24h": 0.048,
-   "rapporto_oro_argento": 82.84
+   "punteggio_4h": 0.411,
+   "punteggio_24h": 0.083,
+   "rapporto_oro_argento": 81.89
   },
   "etf": {
-   "gld_tonnellate_stimate": 1047.2,
+   "gld_tonnellate_stimate": 1034.4,
    "data": "2026-12-09",
    "giorni_di_storico": 31,
    "nota": "stima: azioni in circolazione x prezzo GLD / prezzo oro",
-   "flusso_5g_t": 23.3,
-   "flusso_20g_t": 5.8,
-   "punteggio": 0.228
+   "flusso_5g_t": 10.5,
+   "flusso_20g_t": -7.0,
+   "punteggio": -0.273
   },
   "nowcast_inflazione": {
    "fonte": "Cleveland Fed",
@@ -366,12 +360,12 @@
      "data": "2026-12-07"
     },
     {
-     "titolo": "People’s Bank of China Adds 640,000 Ounces, Extending Gold-Buying Streak to 25 Months: how 17 outlets framed it - NewsCord",
-     "data": "2026-12-09"
-    },
-    {
      "titolo": "China set to become third-largest country holder of official gold reserves - Reuters",
      "data": "2026-12-07"
+    },
+    {
+     "titolo": "People’s Bank of China Adds 640,000 Ounces, Extending Gold-Buying Streak to 25 Months: how 17 outlets framed it - NewsCord",
+     "data": "2026-12-09"
     },
     {
      "titolo": "Central bank gold buying marches on in October | Post by Marissa Salim | Insights - World Gold Council",
@@ -398,14 +392,7 @@
    "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
   },
-  "geopolitica": {
-   "intensita_24h": 2.6774,
-   "media_30g": 2.9253,
-   "z": -0.31,
-   "allarme": false,
-   "punteggio": 0.0
-  },
-  "sintesi": "tassi/dollaro ultime 4h pro oro (+0.37); tagli Fed prezzati in calo"
+  "sintesi": "tassi/dollaro ultime 4h pro oro (+0.41); tagli Fed prezzati in calo"
  },
  "terminale": {
   "peso_nel_bias": 0,
@@ -778,6 +765,6 @@
  },
  "news_giudicate": false,
  "fonti_mancanti_testo": "",
- "extra_sintesi": "NUOVO Fed taglia a 4.0 | Terminale: oro rialzista 30/100, fondi leggeri (10/100) | tassi/dollaro ultime 4h pro oro (+0.37); tagli Fed prezzati in calo",
+ "extra_sintesi": "NUOVO Fed taglia a 4.0 | Terminale: oro rialzista 30/100, fondi leggeri (10/100) | tassi/dollaro ultime 4h pro oro (+0.41); tagli Fed prezzati in calo",
  "ultimo_dato": ""
 }
