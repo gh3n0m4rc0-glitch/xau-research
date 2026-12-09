@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-09T15:16:37Z",
+ "timestamp_utc": "2026-12-09T15:32:18Z",
  "bias": -0.605,
  "confidence": 0.889,
  "regime": "sfavorevole: reali e dollaro in salita",
@@ -105,6 +105,7 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
+  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -113,105 +114,105 @@
   "nota": "informazioni in prova: non cambiano il bias finche' non le confermi",
   "intraday": {
    "tasso_reale_10y": {
-    "ultimo": 2.815,
-    "ora": "2026-12-09T10:15:58.000-0500",
+    "ultimo": 2.811,
+    "ora": "2026-12-09T10:31:08.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": -1.6,
-    "var_4h": -2.6,
-    "var_24h": -6.6
+    "var_1h": -2.0,
+    "var_4h": -3.0,
+    "var_24h": -7.0
    },
    "tasso_10y": {
-    "ultimo": 4.973,
-    "ora": "2026-12-09T10:15:56.000-0500",
+    "ultimo": 4.967,
+    "ora": "2026-12-09T10:31:08.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": -0.4,
-    "var_4h": -0.6,
-    "var_24h": -3.5
+    "var_1h": -1.0,
+    "var_4h": -1.2,
+    "var_24h": -4.1
    },
    "tasso_2y": {
-    "ultimo": 4.792,
-    "ora": "2026-12-09T10:16:01.000-0500",
+    "ultimo": 4.78,
+    "ora": "2026-12-09T10:31:08.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 0.4,
-    "var_4h": -0.2,
-    "var_24h": -3.2
+    "var_1h": -0.8,
+    "var_4h": -1.4,
+    "var_24h": -4.4
    },
    "dollaro_dxy": {
-    "ultimo": 104.569,
-    "ora": "2026-12-09T10:16:02.000-0500",
+    "ultimo": 104.598,
+    "ora": "2026-12-09T10:31:10.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.072,
-    "var_4h": -0.231,
-    "var_24h": -0.167
+    "var_1h": -0.044,
+    "var_4h": -0.203,
+    "var_24h": -0.139
    },
    "vix": {
-    "ultimo": 20.85,
-    "ora": "2026-12-09T10:16:01.000-0500",
+    "ultimo": 21.5,
+    "ora": "2026-12-09T10:31:01.000-0500",
     "unita_variazioni": "punti",
-    "var_1h": -0.97,
-    "var_4h": -1.81,
-    "var_24h": -0.98
+    "var_1h": -0.32,
+    "var_4h": -1.16,
+    "var_24h": -0.33
    },
    "oro_futures": {
-    "ultimo": 3818.9,
-    "ora": "2026-12-09T10:06:02.000-0500",
+    "ultimo": 3834.0,
+    "ora": "2026-12-09T10:21:08.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.355,
-    "var_4h": 0.423,
-    "var_24h": 0.574
+    "var_1h": 0.752,
+    "var_4h": 0.82,
+    "var_24h": 0.972
    },
    "argento": {
-    "ultimo": 46.165,
-    "ora": "2026-12-09T10:06:02.000-0500",
+    "ultimo": 46.41,
+    "ora": "2026-12-09T10:21:06.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.709,
-    "var_4h": 1.808,
-    "var_24h": 1.793
+    "var_1h": 1.243,
+    "var_4h": 2.349,
+    "var_24h": 2.333
    },
    "petrolio_wti": {
-    "ultimo": 83.15,
-    "ora": "2026-12-09T10:06:01.000-0500",
+    "ultimo": 82.94,
+    "ora": "2026-12-09T10:21:10.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.205,
-    "var_4h": 1.316,
-    "var_24h": 1.045
+    "var_1h": -0.048,
+    "var_4h": 1.06,
+    "var_24h": 0.79
    },
    "rame": {
-    "ultimo": 5.669,
-    "ora": "2026-12-09T10:06:01.000-0500",
+    "ultimo": 5.6735,
+    "ora": "2026-12-09T10:21:10.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.283,
-    "var_4h": 0.854,
-    "var_24h": 1.586
+    "var_1h": 0.363,
+    "var_4h": 0.934,
+    "var_24h": 1.667
    },
    "gld": {
-    "ultimo": 349.05,
-    "ora": "2026-12-09T10:16:02.832-0500",
+    "ultimo": 347.83,
+    "ora": "2026-12-09T10:31:10.848-0500",
     "unita_variazioni": "%",
-    "var_1h": 1.288,
-    "var_4h": 1.288,
-    "var_24h": 1.288
+    "var_1h": 0.934,
+    "var_4h": 0.934,
+    "var_24h": 0.934
    },
    "usdcny": {
-    "ultimo": 6.6738,
-    "ora": "2026-12-09T10:15:00.000-0500",
+    "ultimo": 6.6739,
+    "ora": "2026-12-09T10:24:00.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.007,
-    "var_4h": -0.004,
-    "var_24h": -0.007
+    "var_1h": 0.009,
+    "var_4h": -0.003,
+    "var_24h": -0.006
    },
-   "punteggio_4h": 0.395,
-   "punteggio_24h": 0.386,
-   "rapporto_oro_argento": 82.72
+   "punteggio_4h": 0.416,
+   "punteggio_24h": 0.395,
+   "rapporto_oro_argento": 82.61
   },
   "etf": {
-   "gld_tonnellate_stimate": 1031.7,
+   "gld_tonnellate_stimate": 1024.0,
    "data": "2026-12-09",
    "giorni_di_storico": 31,
    "nota": "stima: azioni in circolazione x prezzo GLD / prezzo oro",
-   "flusso_5g_t": 7.8,
-   "flusso_20g_t": -9.7,
-   "punteggio": -0.37
+   "flusso_5g_t": 0.1,
+   "flusso_20g_t": -17.4,
+   "punteggio": -0.602
   },
   "nowcast_inflazione": {
    "fonte": "Cleveland Fed",
@@ -432,15 +433,15 @@
      "data": "2026-12-09"
     },
     {
-     "titolo": "China Keeps Buying Gold – Could Its Reserves Eventually Rival America’s? - CoinWeek",
-     "data": "2026-12-08"
-    },
-    {
      "titolo": "China Buys the Dips in Gold to Overtake France and Italy in Central Bank Reserves - BullionVault",
      "data": "2026-12-07"
     },
     {
      "titolo": "People's Bank of China extends gold buying streak to 25 months - Mugglehead Investment Magazine",
+     "data": "2026-12-08"
+    },
+    {
+     "titolo": "China Keeps Buying Gold – Could Its Reserves Eventually Rival America’s? - CoinWeek",
      "data": "2026-12-08"
     }
    ],
@@ -448,14 +449,7 @@
    "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
   },
-  "geopolitica": {
-   "intensita_24h": 2.515,
-   "media_30g": 2.9253,
-   "z": -0.52,
-   "allarme": false,
-   "punteggio": 0.0
-  },
-  "sintesi": "tassi/dollaro ultime 4h pro oro (+0.40); tagli Fed prezzati in calo"
+  "sintesi": "tassi/dollaro ultime 4h pro oro (+0.42); tagli Fed prezzati in calo; ETF GLD -17 t in 20 giorni"
  },
  "terminale": {
   "peso_nel_bias": 0,
@@ -469,9 +463,9 @@
     "convinzione": 30,
     "frase": "L'oro sale anche con tassi reali e dollaro in salita: lo spingono la paura sull'IA e gli acquisti delle banche centrali. La Fed del 9 è già nei prezzi.",
     "cosa_lo_smentisce": "chiusura settimanale sotto 3.700 $ oppure inflazione USA di giovedì molto sopra le attese",
-    "ultimo_prezzo": 3801.2,
+    "ultimo_prezzo": 3830.8,
     "ultimo_prezzo_data": "2026-12-09",
-    "da_venerdi_pct": -0.2,
+    "da_venerdi_pct": 0.57,
     "cot": {
      "data": "2026-12-01",
      "netto": 92294,
@@ -486,9 +480,9 @@
     "convinzione": 30,
     "frase": "Tornano i dubbi sull'IA (OpenAI, Nvidia) proprio prima della Fed e dell'inflazione USA: più probabile ancora giù, di poco.",
     "cosa_lo_smentisce": "chiusura settimanale sopra 27.300",
-    "ultimo_prezzo": 26691.377,
-    "ultimo_prezzo_data": "2026-12-08",
-    "da_venerdi_pct": -0.76,
+    "ultimo_prezzo": 26759.386,
+    "ultimo_prezzo_data": "2026-12-09",
+    "da_venerdi_pct": -0.51,
     "cot": {
      "data": "2026-12-01",
      "netto": -15249,
@@ -505,9 +499,9 @@
     "convinzione": 25,
     "frase": "Il Dow ha restituito venerdì tutto il guadagno della settimana: con Fed e inflazione davanti, più probabile un'altra settimana debole.",
     "cosa_lo_smentisce": "chiusura settimanale sopra 51.300",
-    "ultimo_prezzo": 50738.8,
-    "ultimo_prezzo_data": "2026-12-08",
-    "da_venerdi_pct": -0.04,
+    "ultimo_prezzo": 50722.87,
+    "ultimo_prezzo_data": "2026-12-09",
+    "da_venerdi_pct": -0.07,
     "cot": {
      "data": "2026-12-01",
      "netto": 1750,
@@ -524,9 +518,9 @@
     "convinzione": 30,
     "frase": "Il rialzo BCE del 17 è già nei prezzi ed è visto come l'ultimo, la Fed alza il 9: l'euro più probabilmente scende ancora.",
     "cosa_lo_smentisce": "chiusura settimanale sopra 1,0930",
-    "ultimo_prezzo": 1.0882,
+    "ultimo_prezzo": 1.0886,
     "ultimo_prezzo_data": "2026-12-09",
-    "da_venerdi_pct": 0.5,
+    "da_venerdi_pct": 0.54,
     "cot": {
      "data": "2026-12-01",
      "netto": -62701,
@@ -543,9 +537,9 @@
     "convinzione": 30,
     "frase": "La sterlina è sotto 1,30 per la prima volta da 20 mesi: con la Fed che alza e la BoE solo il 17, più probabile ancora giù.",
     "cosa_lo_smentisce": "chiusura settimanale sopra 1,3090",
-    "ultimo_prezzo": 1.3041,
+    "ultimo_prezzo": 1.305,
     "ultimo_prezzo_data": "2026-12-09",
-    "da_venerdi_pct": 0.42,
+    "da_venerdi_pct": 0.49,
     "cot": {
      "data": "2026-12-01",
      "netto": 20693,
@@ -562,9 +556,9 @@
     "convinzione": 25,
     "frase": "Sopra 160 il Giappone può intervenire e la BoJ va verso il rialzo del 18: con le borse nervose, più probabile un ritorno sotto 160.",
     "cosa_lo_smentisce": "chiusura settimanale sopra 161,50",
-    "ultimo_prezzo": 161.21,
+    "ultimo_prezzo": 161.1,
     "ultimo_prezzo_data": "2026-12-09",
-    "da_venerdi_pct": 0.34,
+    "da_venerdi_pct": 0.27,
     "cot": {
      "data": "2026-12-01",
      "netto": 25512,
@@ -643,7 +637,7 @@
     "atteso": "giu",
     "dal": "2026-09-11",
     "fino_a": "2026-12-09",
-    "da_allora_pct": -12.59,
+    "da_allora_pct": -11.9,
     "esito": "conferma"
    },
    {
@@ -651,8 +645,8 @@
     "mercato": "US100",
     "atteso": "giu",
     "dal": "2026-09-11",
-    "fino_a": "2026-12-08",
-    "da_allora_pct": -9.12,
+    "fino_a": "2026-12-09",
+    "da_allora_pct": -8.88,
     "esito": "conferma"
    },
    {
@@ -660,8 +654,8 @@
     "mercato": "US30",
     "atteso": "giu",
     "dal": "2026-09-11",
-    "fino_a": "2026-12-08",
-    "da_allora_pct": -3.49,
+    "fino_a": "2026-12-09",
+    "da_allora_pct": -3.52,
     "esito": "conferma"
    },
    {
@@ -670,7 +664,7 @@
     "atteso": "giu",
     "dal": "2026-09-11",
     "fino_a": "2026-12-09",
-    "da_allora_pct": -6.22,
+    "da_allora_pct": -6.19,
     "esito": "conferma"
    },
    {
@@ -679,7 +673,7 @@
     "atteso": "giu",
     "dal": "2026-09-11",
     "fino_a": "2026-12-09",
-    "da_allora_pct": -3.57,
+    "da_allora_pct": -3.5,
     "esito": "conferma"
    },
    {
@@ -688,7 +682,7 @@
     "atteso": "su",
     "dal": "2026-09-11",
     "fino_a": "2026-12-09",
-    "da_allora_pct": 4.88,
+    "da_allora_pct": 4.81,
     "esito": "conferma"
    },
    {
@@ -697,7 +691,7 @@
     "atteso": "su",
     "dal": "2026-09-04",
     "fino_a": "2026-12-09",
-    "da_allora_pct": -6.33,
+    "da_allora_pct": -6.3,
     "esito": "smentisce"
    },
    {
@@ -706,7 +700,7 @@
     "atteso": "su",
     "dal": "2026-10-30",
     "fino_a": "2026-12-09",
-    "da_allora_pct": -2.66,
+    "da_allora_pct": -2.6,
     "esito": "smentisce"
    },
    {
@@ -715,7 +709,7 @@
     "atteso": "giu",
     "dal": "2026-10-23",
     "fino_a": "2026-12-09",
-    "da_allora_pct": 2.77,
+    "da_allora_pct": 2.7,
     "esito": "smentisce"
    }
   ],
@@ -809,13 +803,13 @@
    "GBPUSD": "FRED+CNBC",
    "USDJPY": "FRED+CNBC"
   },
-  "dati_presi_utc": "2026-12-09T13:31:04Z",
+  "dati_presi_utc": "2026-12-09T15:31:04Z",
   "sintesi": "Terminale: oro rialzista 30/100, fondi leggeri (10/100)",
-  "testo_analisti": "Terminale settimanale 7-11 dicembre 2026 (scritto il 2026-12-04, peso zero). XAUUSD: rialzista 30/100, da venerdi' -0.20%, COT fondi 10° pct. US100: ribassista 30/100, da venerdi' -0.76%, COT fondi 82° pct. US30: ribassista 25/100, da venerdi' -0.04%, COT fondi 60° pct. EURUSD: ribassista 30/100, da venerdi' +0.50%, COT fondi 5° pct. GBPUSD: ribassista 30/100, da venerdi' +0.42%, COT fondi 21° pct. USDJPY: ribassista 25/100, da venerdi' +0.34%, COT fondi 34° pct. Fed falco (ultima 2026-09-16, prossima 2026-12-09): grafico XAUUSD conferma, US100 conferma, US30 conferma, EURUSD conferma, GBPUSD conferma, USDJPY conferma. BCE falco (ultima 2026-09-10, prossima 2026-12-17): grafico EURUSD smentisce. BoE falco (ultima 2026-11-05, prossima 2027-02-04): grafico GBPUSD smentisce. BoJ falco (ultima 2026-10-30, prossima 2027-01-22): grafico USDJPY smentisce.",
+  "testo_analisti": "Terminale settimanale 7-11 dicembre 2026 (scritto il 2026-12-04, peso zero). XAUUSD: rialzista 30/100, da venerdi' +0.57%, COT fondi 10° pct. US100: ribassista 30/100, da venerdi' -0.51%, COT fondi 82° pct. US30: ribassista 25/100, da venerdi' -0.07%, COT fondi 60° pct. EURUSD: ribassista 30/100, da venerdi' +0.54%, COT fondi 5° pct. GBPUSD: ribassista 30/100, da venerdi' +0.49%, COT fondi 21° pct. USDJPY: ribassista 25/100, da venerdi' +0.27%, COT fondi 34° pct. Fed falco (ultima 2026-09-16, prossima 2026-12-09): grafico XAUUSD conferma, US100 conferma, US30 conferma, EURUSD conferma, GBPUSD conferma, USDJPY conferma. BCE falco (ultima 2026-09-10, prossima 2026-12-17): grafico EURUSD smentisce. BoE falco (ultima 2026-11-05, prossima 2027-02-04): grafico GBPUSD smentisce. BoJ falco (ultima 2026-10-30, prossima 2027-01-22): grafico USDJPY smentisce.",
   "agli_analisti": false
  },
  "news_giudicate": false,
  "fonti_mancanti_testo": "",
- "extra_sintesi": "Terminale: oro rialzista 30/100, fondi leggeri (10/100) | tassi/dollaro ultime 4h pro oro (+0.40); tagli Fed prezzati in calo",
+ "extra_sintesi": "Terminale: oro rialzista 30/100, fondi leggeri (10/100) | tassi/dollaro ultime 4h pro oro (+0.42); tagli Fed prezzati in calo; ETF GLD -17 t in 20 giorni",
  "ultimo_dato": ""
 }
