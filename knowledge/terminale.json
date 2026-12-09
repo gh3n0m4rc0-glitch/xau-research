@@ -7,10 +7,10 @@
  "nota": "Lettura settimanale del terminale macro. Bot dell'oro e IndiciEA: solo informazione (la mostrano e la registrano, peso zero). ForexEA dalla 1.01 (6 dic 2026, scelta dell'utente): verso e convinzione dei tre cambi pesano sul rischio dei trade, vedi peso_forex.",
  "resoconto": [
   "Settimana divisa: oro +4,4% (3.809 $), Nasdaq 100 +0,6% ma -2,6% venerdì, Dow piatto. Venerdì sono tornati i dubbi sull'IA: ricavi di OpenAI sotto le attese e Nvidia -4% dopo l'audizione di Huang.",
-  "Buste paga USA di novembre -6.000 (attese +90.000), disoccupazione 4,0%. Il rialzo della Fed di mercoledì 9 resta quasi certo (96%); dollaro ai massimi da 20 mesi, 10 anni sopra il 5%.",
+  "Fed del 9 dicembre: rialzo di 0,25 a 4,00-4,25% (12 a 0) e dot plot più duro, con altri due rialzi nel 2027 (tasso al 4,6%, a settembre 4,1%). Dopo la conferenza di Warsh i mercati hanno girato: oro +2% a 3.874 $, dollaro e rendimenti giù, Nasdaq +0,6%.",
   "Lettura per questa settimana: oro più probabilmente ancora su; Nasdaq e Dow giù; euro e sterlina giù; dollaro/yen giù per il rischio di intervento. Tutte letture deboli (25-30 su 100).",
-  "Banche: la Fed decide mercoledì con il dot plot; la BCE alzerà il 17 ma l'inflazione è scesa al 3,7% (forse l'ultimo rialzo); Ueda ha quasi annunciato il rialzo BoJ del 18; sterlina sotto 1,30 prima della BoE del 17.",
-  "Date da segnare (ora italiana): mercoledì Fed alle 20 e conferenza alle 20:30, giovedì inflazione USA alle 14:30, venerdì Waller e Cook alle 20. Martedì all'alba il PIL del Giappone, domenica notte il Tankan."
+  "Banche: la Fed ha alzato il 9 e vede due rialzi nel 2027 (prossima decisione il 27 gennaio); la BCE alzerà il 17 ma l'inflazione è scesa al 3,7% (forse l'ultimo rialzo); Ueda ha quasi annunciato il rialzo BoJ del 18; sterlina intorno a 1,30 prima della BoE del 17.",
+  "Date da segnare (ora italiana): giovedì inflazione USA alle 14:30, venerdì Waller e Cook alle 20, domenica notte il Tankan. Poi giovedì 17 BoE alle 13 e BCE alle 14:15, venerdì 18 la BoJ."
  ],
  "mercati": [
   {
@@ -78,16 +78,16 @@
   {
    "banca": "Fed",
    "report": "Proiezioni economiche (dot plot)",
-   "ultima": "2026-09-16",
-   "prossima": "2026-12-09",
-   "tasso": "3,75-4,00%",
+   "ultima": "2026-12-09",
+   "prossima": "2027-01-27",
+   "tasso": "4,00-4,25%",
    "tono": "falco",
-   "in_parole_semplici": "A settembre la Fed ha detto che i tassi saliranno ancora e resteranno alti fino al 2028. Mercoledì 9 alza quasi di sicuro e pubblica le nuove proiezioni.",
-   "cosa_cambia": "I membri vedono i tassi al 4,1% a fine 2026 e a fine 2027 (a giugno 3,8% e 3,6%): più rialzi e più a lungo. Inflazione core 3,4%, disoccupazione 4,1%.",
-   "nota_prossima": "Il 9 dicembre decisione e nuove proiezioni: rialzo di 0,25 al 96,4% (Polymarket), 50 pb al 2%. Buste paga -6.000 (attese +90.000), ma disoccupazione 4,0% e ISM servizi 55,8 con prezzi a 68,5: il rialzo non è in dubbio. Il consenso vede altri due rialzi entro giugno 2027: conta quanti ne mette il dot plot. Silenzio dei membri fino al 10.",
-   "prossima_ora_utc": "2026-12-09T19:00:00Z",
-   "tasso_num": 4.0,
-   "prossima_decisione_utc": "2026-12-09T19:00:00Z"
+   "in_parole_semplici": "La Fed ha alzato ancora e dice che nel 2027 alzerà altre due volte: più dura di settembre. In conferenza Warsh ha però detto che il dollaro forte frena già l'inflazione e che il dot plot potrebbe cambiare nel 2027: i mercati hanno chiuso con oro su e dollaro giù.",
+   "cosa_cambia": "Rialzo di 0,25 a 4,00-4,25% (12 voti a 0). Il dot plot vede il tasso al 4,6% a fine 2027 (a settembre 4,1%): altri due rialzi, e 8 membri su 18 ne vedono tre. 2028 al 4,1% (3,9%), lungo periodo 3,4% (3,2%). Inflazione core 2027 alzata al 2,7% (2,5%), crescita 2026 al 2,9% (2,3%).",
+   "nota_prossima": "Prossima decisione il 27 gennaio 2027, senza proiezioni (le prossime a marzo). Warsh non ha messo un suo punto nel dot plot e si aspetta «una pratica diversa» nel nuovo anno; ha detto che il dollaro è salito di quasi il 5% da settembre e che le attese di inflazione dei mercati vanno nella direzione giusta. Giovedì 10 l'inflazione USA di novembre.",
+   "prossima_ora_utc": "2027-01-27T19:00:00Z",
+   "tasso_num": 4.25,
+   "prossima_decisione_utc": "2027-01-27T19:00:00Z"
   },
   {
    "banca": "BCE",
@@ -133,13 +133,13 @@
   }
  ],
  "fed_proiezioni": {
-  "data_sep": "2026-09-16",
+  "data_sep": "2026-12-09",
   "mediana": {
    "2026": 4.1,
-   "2027": 4.1,
-   "2028": 3.9,
+   "2027": 4.6,
+   "2028": 4.1,
    "2029": 3.6,
-   "lungo": 3.2
+   "lungo": 3.4
   }
  },
  "cot": [
@@ -209,55 +209,55 @@
    "banca": "Fed",
    "mercato": "XAUUSD",
    "atteso": "giù",
-   "prima_settimana_pct": 0.64,
-   "da_allora_pct": -12.41,
-   "dal": "2026-09-11",
-   "esito": "conferma"
+   "prima_settimana_pct": null,
+   "da_allora_pct": 0.0,
+   "dal": "2026-12-04",
+   "esito": "neutro"
   },
   {
    "banca": "Fed",
    "mercato": "US100",
    "atteso": "giù",
-   "prima_settimana_pct": 0.94,
-   "da_allora_pct": -8.42,
-   "dal": "2026-09-11",
-   "esito": "conferma"
+   "prima_settimana_pct": null,
+   "da_allora_pct": 0.0,
+   "dal": "2026-12-04",
+   "esito": "neutro"
   },
   {
    "banca": "Fed",
    "mercato": "US30",
    "atteso": "giù",
-   "prima_settimana_pct": -1.69,
-   "da_allora_pct": -3.45,
-   "dal": "2026-09-11",
-   "esito": "conferma"
+   "prima_settimana_pct": null,
+   "da_allora_pct": 0.0,
+   "dal": "2026-12-04",
+   "esito": "neutro"
   },
   {
    "banca": "Fed",
    "mercato": "EURUSD",
    "atteso": "giù",
-   "prima_settimana_pct": -1.21,
-   "da_allora_pct": -6.69,
-   "dal": "2026-09-11",
-   "esito": "conferma"
+   "prima_settimana_pct": null,
+   "da_allora_pct": 0.0,
+   "dal": "2026-12-04",
+   "esito": "neutro"
   },
   {
    "banca": "Fed",
    "mercato": "GBPUSD",
    "atteso": "giù",
-   "prima_settimana_pct": -1.12,
-   "da_allora_pct": -3.97,
-   "dal": "2026-09-11",
-   "esito": "conferma"
+   "prima_settimana_pct": null,
+   "da_allora_pct": 0.0,
+   "dal": "2026-12-04",
+   "esito": "neutro"
   },
   {
    "banca": "Fed",
    "mercato": "USDJPY",
    "atteso": "su",
-   "prima_settimana_pct": 2.06,
-   "da_allora_pct": 4.52,
-   "dal": "2026-09-11",
-   "esito": "conferma"
+   "prima_settimana_pct": null,
+   "da_allora_pct": 0.0,
+   "dal": "2026-12-04",
+   "esito": "neutro"
   },
   {
    "banca": "BCE",
@@ -1102,7 +1102,7 @@
    "impatto": "alto",
    "previsione": "+0,25 a 4,00-4,25%",
    "precedente": "3,75-4,00%",
-   "perche": "il rialzo è già nei prezzi (96%): conta quanti rialzi il dot plot mette nel 2027 (a settembre mediana 4,1%)",
+   "perche": "fatto: +0,25 (12 a 0); il dot plot mette due rialzi nel 2027 (mediana 4,6%, a settembre 4,1%)",
    "mercati": "XAUUSD US100 US30 EURUSD GBPUSD USDJPY"
   },
   {
@@ -1111,7 +1111,7 @@
    "impatto": "alto",
    "previsione": "",
    "precedente": "",
-   "perche": "tono sui rialzi del 2027: duro = dollaro su, oro e borse giù",
+   "perche": "Warsh: inflazione ancora alta, dollaro forte che aiuta, dot plot da cambiare nel 2027; dopo la conferenza oro su e dollaro giù",
    "mercati": "XAUUSD US100 US30 EURUSD GBPUSD USDJPY"
   },
   {
