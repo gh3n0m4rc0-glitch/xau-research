@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-10T00:16:53Z",
+ "timestamp_utc": "2026-12-10T00:31:52Z",
  "bias": -0.572,
  "confidence": 0.889,
  "regime": "sfavorevole: reali e dollaro in salita",
@@ -69,6 +69,7 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
+  "notizie banche centrali: 503 Server Error: Service Unavailable for url: https://news.",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -77,35 +78,35 @@
   "nota": "informazioni in prova: non cambiano il bias finche' non le confermi",
   "intraday": {
    "tasso_reale_10y": {
-    "ultimo": 2.824,
-    "ora": "2026-12-09T19:15:16.000-0500",
+    "ultimo": 2.829,
+    "ora": "2026-12-09T19:31:03.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 0.3,
+    "var_1h": 0.8,
     "var_4h": 2.3,
-    "var_24h": 0.3
+    "var_24h": 0.8
    },
    "tasso_10y": {
-    "ultimo": 4.963,
-    "ora": "2026-12-09T19:15:41.000-0500",
+    "ultimo": 4.967,
+    "ora": "2026-12-09T19:30:49.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 0.0,
-    "var_4h": 2.6,
-    "var_24h": 2.6
+    "var_1h": 0.4,
+    "var_4h": 2.4,
+    "var_24h": 3.0
    },
    "tasso_2y": {
-    "ultimo": 4.803,
-    "ora": "2026-12-09T19:15:11.000-0500",
+    "ultimo": 4.809,
+    "ora": "2026-12-09T19:30:01.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 0.0,
-    "var_4h": 2.6,
-    "var_24h": 2.3
+    "var_1h": 0.6,
+    "var_4h": 2.3,
+    "var_24h": 2.9
    },
    "dollaro_dxy": {
     "ultimo": 104.653,
     "ora": "2026-12-09",
     "unita_variazioni": "%",
-    "var_1h": 0.074,
-    "var_4h": -0.039,
+    "var_1h": 0.067,
+    "var_4h": -0.135,
     "var_24h": 0.0
    },
    "vix": {
@@ -113,47 +114,47 @@
     "ora": "2026-12-09T16:15:01.000-0500",
     "unita_variazioni": "punti",
     "var_1h": 0.0,
-    "var_4h": -1.04,
+    "var_4h": -1.2,
     "var_24h": -1.1
    },
    "oro_futures": {
-    "ultimo": 3846.0,
-    "ora": "2026-12-09T19:05:39.000-0500",
+    "ultimo": 3836.9,
+    "ora": "2026-12-09T19:20:56.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 1.163,
-    "var_4h": 1.411,
-    "var_24h": 1.163
+    "var_1h": -0.307,
+    "var_4h": 0.324,
+    "var_24h": 0.923
    },
    "argento": {
-    "ultimo": 46.965,
-    "ora": "2026-12-09T19:05:22.000-0500",
+    "ultimo": 46.845,
+    "ora": "2026-12-09T19:20:55.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 2.338,
-    "var_4h": 2.768,
-    "var_24h": 2.338
+    "var_1h": -0.33,
+    "var_4h": 0.97,
+    "var_24h": 2.077
    },
    "petrolio_wti": {
-    "ultimo": 82.31,
-    "ora": "2026-12-09T19:05:42.000-0500",
+    "ultimo": 82.16,
+    "ora": "2026-12-09T19:21:02.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.366,
-    "var_4h": 0.244,
-    "var_24h": 0.366
+    "var_1h": -0.109,
+    "var_4h": 0.134,
+    "var_24h": 0.183
    },
    "rame": {
-    "ultimo": 5.6755,
-    "ora": "2026-12-09T19:05:20.000-0500",
+    "ultimo": 5.667,
+    "ora": "2026-12-09T19:21:02.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.318,
-    "var_4h": 1.059,
-    "var_24h": 0.318
+    "var_1h": -0.264,
+    "var_4h": 0.177,
+    "var_24h": 0.168
    },
    "gld": {
     "ultimo": 352.71,
     "ora": "2026-12-09T16:10:00.000-0500",
     "unita_variazioni": "%",
     "var_1h": 0.0,
-    "var_4h": 1.631,
+    "var_4h": 2.17,
     "var_24h": 2.35
    },
    "usdcny": {
@@ -164,18 +165,18 @@
     "var_4h": 0.0,
     "var_24h": 0.0
    },
-   "punteggio_4h": -0.19,
-   "punteggio_24h": -0.062,
-   "rapporto_oro_argento": 81.89
+   "punteggio_4h": -0.097,
+   "punteggio_24h": -0.093,
+   "rapporto_oro_argento": 81.91
   },
   "etf": {
-   "gld_tonnellate_stimate": 1035.2,
+   "gld_tonnellate_stimate": 1037.6,
    "data": "2026-12-10",
    "giorni_di_storico": 32,
    "nota": "stima: azioni in circolazione x prezzo GLD / prezzo oro",
-   "flusso_5g_t": 10.3,
-   "flusso_20g_t": -4.3,
-   "punteggio": -0.17
+   "flusso_5g_t": 12.8,
+   "flusso_20g_t": -1.8,
+   "punteggio": -0.072
   },
   "nowcast_inflazione": {
    "fonte": "Cleveland Fed",
@@ -358,45 +359,6 @@
    "variazione_4sett_pct_oi": 0.4,
    "flusso_z": 0.15,
    "punteggio_flusso": 0.101
-  },
-  "banche_centrali": {
-   "titoli_45g": [
-    {
-     "titolo": "The missing tonnes: how the World Gold Council estimates central-bank gold nobody reported - Kitco",
-     "data": "2026-12-07"
-    },
-    {
-     "titolo": "China set to become third-largest country holder of official gold reserves - Reuters",
-     "data": "2026-12-07"
-    },
-    {
-     "titolo": "People’s Bank of China Adds 640,000 Ounces, Extending Gold-Buying Streak to 25 Months: how 17 outlets framed it - NewsCord",
-     "data": "2026-12-09"
-    },
-    {
-     "titolo": "Central bank gold buying marches on in October | Post by Marissa Salim | Insights - World Gold Council",
-     "data": "2026-12-03"
-    },
-    {
-     "titolo": "China Buys the Dips in Gold to Overtake France and Italy in Central Bank Reserves - BullionVault",
-     "data": "2026-12-07"
-    },
-    {
-     "titolo": "China Keeps Buying Gold – Could Its Reserves Eventually Rival America’s? - CoinWeek",
-     "data": "2026-12-08"
-    },
-    {
-     "titolo": "China seen to keep adding gold after likely rising to No 3 country holder - chinadailyhk",
-     "data": "2026-12-09"
-    },
-    {
-     "titolo": "People's Bank of China extends gold buying streak to 25 months - Mugglehead Investment Magazine",
-     "data": "2026-12-08"
-    }
-   ],
-   "pboc_mesi_di_acquisti": 25,
-   "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
-   "nota": "regime di fondo, mensile: informativo"
   },
   "geopolitica": {
    "intensita_24h": 2.8106,
@@ -719,9 +681,9 @@
     "quando": "2026-12-10T13:30:00Z",
     "evento": "Inflazione USA (CPI novembre) e sussidi di disoccupazione",
     "impatto": "alto",
-    "previsione": "",
-    "precedente": "",
-    "perche": "primo dato dopo la Fed: alto = più rialzi nel 2027, dollaro su, oro e borse giù",
+    "previsione": "-0,1% sul mese (3,7% annuo); core +0,2% (2,9%)",
+    "precedente": "ottobre +0,4%, core +0,3%",
+    "perche": "primo dato dopo la Fed: core a 0,3% o più = rialzo a gennaio quasi certo, dollaro su, oro e borse giù; core a 0,2% o meno = ragione a Warsh",
     "mercati": "XAUUSD US100 US30 EURUSD GBPUSD USDJPY"
    },
    {
