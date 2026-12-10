@@ -97,6 +97,26 @@ def test_changes_decision_without_report_projections_and_rates():
                              {"Fed": {"valore": 4.0, "data": "2026-11-17"}}) == []
 
 
+def test_rate_series_late_after_terminal_update_is_not_a_cut():
+    # 9 dic 2026: il terminale ha gia' il rialzo (4,25, ultima 9 dic), FRED mostra ancora 4,00 fino al giorno dopo
+    r = json.loads(json.dumps(READING))
+    fed = next(b for b in r["banche"] if b["banca"] == "Fed")
+    fed.update({"ultima": "2026-12-09", "prossima": "2027-01-27", "prossima_decisione_utc": "2027-01-27T19:00:00Z",
+                "prossima_ora_utc": "2027-01-27T19:00:00Z", "tasso_num": 4.25})
+    obs = [("2026-09-16", 3.75), ("2026-09-17", 4.0), ("2026-12-08", 4.0), ("2026-12-09", 4.0)]
+    tassi = terminale.official_rates(lambda sid, start: obs if sid == "DFEDTARU" else [], "2025-11-01")
+    assert tassi["Fed"] == {"valore": 4.0, "data": "2026-12-09", "cambiato_il": "2026-09-17"}
+    now = datetime(2026, 12, 10, 0, 15, tzinfo=timezone.utc)
+    assert not [c for c in terminale.changes(r, now, {}, None, tassi) if c["tipo"] == "tasso"]
+    # il giorno dopo FRED si allinea: ancora nessun avviso
+    tassi = terminale.official_rates(lambda sid, start: obs + [("2026-12-10", 4.25)] if sid == "DFEDTARU" else [], "2025-11-01")
+    assert tassi["Fed"]["cambiato_il"] == "2026-12-10"
+    assert not [c for c in terminale.changes(r, now, {}, None, tassi) if c["tipo"] == "tasso"]
+    # terminale NON aggiornato (ultima di settembre, 4,00) e FRED con il rialzo: l'avviso resta
+    t = next(c for c in terminale.changes(READING, now, {}, None, tassi) if c["tipo"] == "tasso")
+    assert t["banca"] == "Fed" and t["prima"] == 4.0 and t["ora"] == 4.25 and "alza" in t["breve"]
+
+
 def test_run_uses_cache_and_never_leaks_errors(tmp_path):
     kdir, out = tmp_path / "knowledge", tmp_path / "public"
     kdir.mkdir()

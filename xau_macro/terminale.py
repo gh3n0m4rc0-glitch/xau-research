@@ -283,11 +283,15 @@ def fed_projections(fred_obs: Callable) -> dict:
 
 
 def official_rates(fred_obs: Callable, start: str) -> dict:
+    """Ultimo tasso ufficiale per banca, con il giorno in cui la serie ha preso quel valore (cambiato_il)."""
     out = {}
     for banca, sid in FRED_TASSI.items():
         obs = fred_obs(sid, start)
         if obs:
-            out[banca] = {"valore": obs[-1][1], "data": obs[-1][0]}
+            v, i = obs[-1][1], len(obs) - 1
+            while i > 0 and abs(obs[i - 1][1] - v) < 0.005:
+                i -= 1
+            out[banca] = {"valore": v, "data": obs[-1][0], "cambiato_il": obs[i][0]}
     return out
 
 
@@ -356,6 +360,11 @@ def changes(reading: dict, now: datetime, prezzi: dict, fed_now: dict | None, ta
     for b in reading.get("banche") or []:
         tn, base_t = (tassi_now or {}).get(b["banca"]), b.get("tasso_num")
         if tn and base_t is not None and abs(tn["valore"] - base_t) >= 0.01:
+            # La serie ufficiale arriva dopo il terminale: FRED mette il tasso nuovo dal giorno in cui vale
+            # (Fed il giorno dopo, BCE la settimana dopo). Se la serie non cambia da prima della decisione
+            # gia' scritta nel terminale, e' il terminale a essere piu' nuovo: niente falso "taglia"/"alza".
+            if tn.get("cambiato_il") and b.get("ultima") and tn["cambiato_il"] <= b["ultima"]:
+                continue
             su = tn["valore"] > base_t
             out.append({"tipo": "tasso", "banca": b["banca"], "data": tn["data"], "prima": base_t, "ora": tn["valore"],
                         "testo": f"{b['banca']}: tasso {'alzato' if su else 'tagliato'} da {base_t} a {tn['valore']}",
@@ -487,7 +496,7 @@ def run(knowledge_dir, out_dir, now: datetime, yahoo_fetch: Callable | None = No
         except Exception as e:
             missing.append(f"terminale proiezioni Fed: {str(e)[:60]}")
         try:
-            new["tassi"] = official_rates(fred_obs, (now - timedelta(days=60)).strftime("%Y-%m-%d"))
+            new["tassi"] = official_rates(fred_obs, (now - timedelta(days=400)).strftime("%Y-%m-%d"))
         except Exception as e:
             missing.append(f"terminale tassi ufficiali: {str(e)[:60]}")
         new["preso_utc"] = now.strftime("%Y-%m-%dT%H:%M:%SZ")
