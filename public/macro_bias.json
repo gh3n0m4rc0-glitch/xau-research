@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-12T05:31:46Z",
+ "timestamp_utc": "2026-12-12T05:46:33Z",
  "bias": -0.14,
  "confidence": 0.062,
  "regime": "moderatamente sfavorevole",
@@ -32,7 +32,6 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
-  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -403,6 +402,13 @@
    "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
   },
+  "geopolitica": {
+   "intensita_24h": 2.6012,
+   "media_30g": 2.759,
+   "z": -0.26,
+   "allarme": false,
+   "punteggio": 0.0
+  },
   "sintesi": "ETF GLD -13 t in 20 giorni"
  },
  "terminale": {
@@ -418,7 +424,7 @@
     "frase": "Trend giornaliero in giù, dollaro forte e Fed che vuole alzare ancora a gennaio: più probabile un'altra settimana debole. Il rimbalzo di venerdì e i fondi leggeri tengono la lettura bassa.",
     "cosa_lo_smentisce": "chiusura settimanale sopra 3.880 $ oppure prezzi alla produzione e vendite al dettaglio USA molto sotto le attese",
     "ultimo_prezzo": 3753.4,
-    "ultimo_prezzo_data": "2026-12-12",
+    "ultimo_prezzo_data": "2026-12-13",
     "da_venerdi_pct": 0.25,
     "cot": {
      "data": "2026-12-08",
@@ -590,7 +596,7 @@
     "mercato": "XAUUSD",
     "atteso": "giu",
     "dal": "2026-12-04",
-    "fino_a": "2026-12-12",
+    "fino_a": "2026-12-13",
     "da_allora_pct": -1.46,
     "esito": "conferma"
    },
@@ -751,13 +757,13 @@
   ],
   "fonti_prezzi": {
    "XAUUSD": "Yahoo+lettura+CNBC",
-   "US100": "FRED+lettura",
+   "US100": "FRED",
    "US30": "FRED",
    "EURUSD": "FRED+lettura",
    "GBPUSD": "FRED+lettura",
    "USDJPY": "FRED+lettura"
   },
-  "dati_presi_utc": "2026-12-12T03:31:00Z",
+  "dati_presi_utc": "2026-12-12T05:45:40Z",
   "sintesi": "Terminale: oro ribassista 20/100, fondi leggeri (18/100)",
   "testo_analisti": "Terminale settimanale 14-18 dicembre 2026 (scritto il 2026-12-11, peso zero). XAUUSD: ribassista 20/100, da venerdi' +0.25%, COT fondi 18° pct. US100: ribassista 25/100, COT fondi 95° pct. US30: ribassista 25/100, COT fondi 78° pct. EURUSD: ribassista 15/100, COT fondi 1° pct. GBPUSD: ribassista 20/100, COT fondi 7° pct. USDJPY: rialzista 10/100, COT fondi 16° pct. Fed falco (ultima 2026-12-09, prossima 2027-01-27): grafico XAUUSD conferma, US100 conferma, US30 conferma, EURUSD neutro, GBPUSD conferma, USDJPY neutro. BCE falco (ultima 2026-09-10, prossima 2026-12-17): grafico EURUSD smentisce. BoE falco (ultima 2026-11-05, prossima 2027-02-04): grafico GBPUSD smentisce. BoJ falco (ultima 2026-10-30, prossima 2027-01-22): grafico USDJPY smentisce.",
   "agli_analisti": false
