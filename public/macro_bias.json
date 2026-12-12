@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-12T05:02:04Z",
+ "timestamp_utc": "2026-12-12T05:16:22Z",
  "bias": -0.14,
  "confidence": 0.062,
  "regime": "moderatamente sfavorevole",
@@ -32,8 +32,6 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
-  "notizie banche centrali: 429 Client Error: Too Many Requests for url: https://news.go",
-  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -364,6 +362,52 @@
    "variazione_4sett_pct_oi": 0.3,
    "flusso_z": 0.12,
    "punteggio_flusso": 0.077
+  },
+  "banche_centrali": {
+   "titoli_45g": [
+    {
+     "titolo": "China extends gold-buying streak to 25 months as central bank demand remains strong - Kitco",
+     "data": "2026-12-07"
+    },
+    {
+     "titolo": "China set to become third-largest country holder of official gold reserves - Reuters",
+     "data": "2026-12-07"
+    },
+    {
+     "titolo": "Central bank gold buying marches on in October | Post by Marissa Salim | Insights - World Gold Council",
+     "data": "2026-12-03"
+    },
+    {
+     "titolo": "China Buys the Dips in Gold to Overtake France and Italy in Central Bank Reserves - BullionVault",
+     "data": "2026-12-07"
+    },
+    {
+     "titolo": "China Keeps Buying Gold – Could Its Reserves Eventually Rival America’s? - CoinWeek",
+     "data": "2026-12-08"
+    },
+    {
+     "titolo": "People’s Bank of China Adds 640,000 Ounces, Extending Gold-Buying Streak to 25 Months: how 17 outlets framed it - NewsCord",
+     "data": "2026-12-09"
+    },
+    {
+     "titolo": "China’s Central Bank Buys Gold for 25th Straight Month in November - Yicai Global",
+     "data": "2026-12-08"
+    },
+    {
+     "titolo": "China’s Gold Holdings Rose as Their Dollar Value Fell - GoldSilver",
+     "data": "2026-12-09"
+    }
+   ],
+   "pboc_mesi_di_acquisti": 25,
+   "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
+   "nota": "regime di fondo, mensile: informativo"
+  },
+  "geopolitica": {
+   "intensita_24h": 2.6012,
+   "media_30g": 2.759,
+   "z": -0.26,
+   "allarme": false,
+   "punteggio": 0.0
   },
   "sintesi": "ETF GLD -13 t in 20 giorni"
  },
