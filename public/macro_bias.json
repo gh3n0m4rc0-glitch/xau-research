@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-13T19:16:35Z",
+ "timestamp_utc": "2026-12-13T19:31:52Z",
  "bias": -0.14,
  "confidence": 0.062,
  "regime": "moderatamente sfavorevole",
@@ -51,7 +51,6 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
-  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -368,7 +367,14 @@
    "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
   },
-  "sintesi": "nessun segnale extra forte"
+  "geopolitica": {
+   "intensita_24h": 4.0075,
+   "media_30g": 2.7,
+   "z": 2.19,
+   "allarme": true,
+   "punteggio": 0.799
+  },
+  "sintesi": "picco di notizie di conflitto"
  },
  "terminale": {
   "peso_nel_bias": 0,
@@ -456,9 +462,9 @@
     "convinzione": 20,
     "frase": "PIL fermo e salari in rallentamento: anche con il rialzo BoE di giovedì, già nei prezzi, la sterlina più probabilmente resta debole contro un dollaro forte.",
     "cosa_lo_smentisce": "chiusura settimanale sopra 1,3030",
-    "ultimo_prezzo": 1.2916,
-    "ultimo_prezzo_data": "2026-12-11",
-    "da_venerdi_pct": null,
+    "ultimo_prezzo": 1.2925,
+    "ultimo_prezzo_data": "2026-12-13",
+    "da_venerdi_pct": 0.07,
     "cot": {
      "data": "2026-12-08",
      "netto": 7144,
@@ -476,8 +482,8 @@
     "frase": "Il rialzo BoJ all'1,5% è già sui giornali e lo yen è sceso lo stesso: più probabile un cambio ancora alto, ma oltre 161 il Giappone può intervenire.",
     "cosa_lo_smentisce": "chiusura settimanale sotto 159,80 (intervento o BoJ più dura del previsto)",
     "ultimo_prezzo": 161.36,
-    "ultimo_prezzo_data": "2026-12-11",
-    "da_venerdi_pct": null,
+    "ultimo_prezzo_data": "2026-12-13",
+    "da_venerdi_pct": 0.0,
     "cot": {
      "data": "2026-12-08",
      "netto": 644,
@@ -504,7 +510,7 @@
      "US100": "conferma",
      "US30": "conferma",
      "EURUSD": "neutro",
-     "GBPUSD": "conferma",
+     "GBPUSD": "neutro",
      "USDJPY": "neutro"
     },
     "da_rileggere": false
@@ -591,16 +597,16 @@
     "mercato": "GBPUSD",
     "atteso": "giu",
     "dal": "2026-12-04",
-    "fino_a": "2026-12-11",
-    "da_allora_pct": -0.55,
-    "esito": "conferma"
+    "fino_a": "2026-12-13",
+    "da_allora_pct": -0.48,
+    "esito": "neutro"
    },
    {
     "banca": "Fed",
     "mercato": "USDJPY",
     "atteso": "su",
     "dal": "2026-12-04",
-    "fino_a": "2026-12-11",
+    "fino_a": "2026-12-13",
     "da_allora_pct": 0.44,
     "esito": "neutro"
    },
@@ -618,8 +624,8 @@
     "mercato": "GBPUSD",
     "atteso": "su",
     "dal": "2026-10-30",
-    "fino_a": "2026-12-11",
-    "da_allora_pct": -3.6,
+    "fino_a": "2026-12-13",
+    "da_allora_pct": -3.53,
     "esito": "smentisce"
    },
    {
@@ -627,7 +633,7 @@
     "mercato": "USDJPY",
     "atteso": "giu",
     "dal": "2026-10-23",
-    "fino_a": "2026-12-11",
+    "fino_a": "2026-12-13",
     "da_allora_pct": 2.86,
     "esito": "smentisce"
    }
@@ -719,16 +725,16 @@
    "US100": "FRED",
    "US30": "FRED",
    "EURUSD": "FRED+lettura",
-   "GBPUSD": "FRED+lettura",
-   "USDJPY": "FRED+lettura"
+   "GBPUSD": "FRED+lettura+CNBC",
+   "USDJPY": "FRED+lettura+CNBC"
   },
-  "dati_presi_utc": "2026-12-13T17:31:01Z",
+  "dati_presi_utc": "2026-12-13T19:31:01Z",
   "sintesi": "Terminale: oro ribassista 20/100, fondi leggeri (18/100)",
-  "testo_analisti": "Terminale settimanale 14-18 dicembre 2026 (scritto il 2026-12-11, peso zero). XAUUSD: ribassista 20/100, da venerdi' -0.01%, COT fondi 18° pct. US100: ribassista 25/100, COT fondi 95° pct. US30: ribassista 25/100, COT fondi 78° pct. EURUSD: ribassista 15/100, COT fondi 1° pct. GBPUSD: ribassista 20/100, COT fondi 7° pct. USDJPY: rialzista 10/100, COT fondi 16° pct. Fed falco (ultima 2026-12-09, prossima 2027-01-27): grafico XAUUSD conferma, US100 conferma, US30 conferma, EURUSD neutro, GBPUSD conferma, USDJPY neutro. BCE falco (ultima 2026-09-10, prossima 2026-12-17): grafico EURUSD smentisce. BoE falco (ultima 2026-11-05, prossima 2027-02-04): grafico GBPUSD smentisce. BoJ falco (ultima 2026-10-30, prossima 2027-01-22): grafico USDJPY smentisce.",
+  "testo_analisti": "Terminale settimanale 14-18 dicembre 2026 (scritto il 2026-12-11, peso zero). XAUUSD: ribassista 20/100, da venerdi' -0.01%, COT fondi 18° pct. US100: ribassista 25/100, COT fondi 95° pct. US30: ribassista 25/100, COT fondi 78° pct. EURUSD: ribassista 15/100, COT fondi 1° pct. GBPUSD: ribassista 20/100, da venerdi' +0.07%, COT fondi 7° pct. USDJPY: rialzista 10/100, da venerdi' +0.00%, COT fondi 16° pct. Fed falco (ultima 2026-12-09, prossima 2027-01-27): grafico XAUUSD conferma, US100 conferma, US30 conferma, EURUSD neutro, GBPUSD neutro, USDJPY neutro. BCE falco (ultima 2026-09-10, prossima 2026-12-17): grafico EURUSD smentisce. BoE falco (ultima 2026-11-05, prossima 2027-02-04): grafico GBPUSD smentisce. BoJ falco (ultima 2026-10-30, prossima 2027-01-22): grafico USDJPY smentisce.",
   "agli_analisti": false
  },
  "news_giudicate": false,
  "fonti_mancanti_testo": "",
- "extra_sintesi": "Terminale: oro ribassista 20/100, fondi leggeri (18/100) | nessun segnale extra forte",
+ "extra_sintesi": "Terminale: oro ribassista 20/100, fondi leggeri (18/100) | picco di notizie di conflitto",
  "ultimo_dato": ""
 }
