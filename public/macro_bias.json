@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-13T09:31:59Z",
+ "timestamp_utc": "2026-12-13T09:46:28Z",
  "bias": -0.14,
  "confidence": 0.062,
  "regime": "moderatamente sfavorevole",
@@ -32,9 +32,15 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
+  "CNBC @GC.1: assente",
+  "CNBC @SI.1: assente",
+  "CNBC @CL.1: assente",
+  "CNBC @HG.1: assente",
+  "CNBC CNY=: assente",
+  "ETF GLD: GLD: azioni in circolazione non disponibili",
   "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
-  "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
+  "premio Shanghai: manca il prezzo oro in dollari"
  ],
  "extra": {
   "peso_nel_bias": 0,
@@ -80,38 +86,6 @@
     "var_4h": 0.0,
     "var_24h": -2.98
    },
-   "oro_futures": {
-    "ultimo": 3753.4,
-    "ora": "2026-12-12",
-    "unita_variazioni": "%",
-    "var_1h": 0.0,
-    "var_4h": 0.0,
-    "var_24h": 0.203
-   },
-   "argento": {
-    "ultimo": 43.885,
-    "ora": "2026-12-12",
-    "unita_variazioni": "%",
-    "var_1h": 0.0,
-    "var_4h": 0.0,
-    "var_24h": -0.988
-   },
-   "petrolio_wti": {
-    "ultimo": 76.95,
-    "ora": "2026-12-12",
-    "unita_variazioni": "%",
-    "var_1h": 0.0,
-    "var_4h": 0.0,
-    "var_24h": -6.055
-   },
-   "rame": {
-    "ultimo": 5.4885,
-    "ora": "2026-12-12",
-    "unita_variazioni": "%",
-    "var_1h": 0.0,
-    "var_4h": 0.0,
-    "var_24h": -1.144
-   },
    "gld": {
     "ultimo": 340.79,
     "ora": "2026-12-11",
@@ -120,26 +94,8 @@
     "var_4h": 0.0,
     "var_24h": 0.784
    },
-   "usdcny": {
-    "ultimo": 6.6808,
-    "ora": "2026-12-11T10:20:00.000-0500",
-    "unita_variazioni": "%",
-    "var_1h": 0.0,
-    "var_4h": 0.0,
-    "var_24h": 0.0
-   },
    "punteggio_4h": 0.0,
-   "punteggio_24h": -0.026,
-   "rapporto_oro_argento": 85.53
-  },
-  "etf": {
-   "gld_tonnellate_stimate": 1024.8,
-   "data": "2026-12-13",
-   "giorni_di_storico": 35,
-   "nota": "stima: azioni in circolazione x prezzo GLD / prezzo oro",
-   "flusso_5g_t": 6.4,
-   "flusso_20g_t": -10.0,
-   "punteggio": -0.38
+   "punteggio_24h": 0.078
   },
   "nowcast_inflazione": {
    "fonte": "Cleveland Fed",
@@ -341,15 +297,15 @@
      "data": "2026-12-08"
     },
     {
-     "titolo": "People's Bank of China extends gold buying streak to 25 months - Mugglehead Investment Magazine",
-     "data": "2026-12-08"
+     "titolo": "China surpasses France and Italy in gold reserves — and it's just getting started - 헤럴드경제",
+     "data": "2026-12-12"
     }
    ],
    "pboc_mesi_di_acquisti": 25,
    "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
   },
-  "sintesi": "ETF GLD -10 t in 20 giorni"
+  "sintesi": "nessun segnale extra forte"
  },
  "terminale": {
   "peso_nel_bias": 0,
@@ -710,6 +666,6 @@
  },
  "news_giudicate": false,
  "fonti_mancanti_testo": "",
- "extra_sintesi": "Terminale: oro ribassista 20/100, fondi leggeri (18/100) | ETF GLD -10 t in 20 giorni",
+ "extra_sintesi": "Terminale: oro ribassista 20/100, fondi leggeri (18/100) | nessun segnale extra forte",
  "ultimo_dato": ""
 }
