@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-15T03:16:32Z",
+ "timestamp_utc": "2026-12-15T03:31:46Z",
  "bias": 0.045,
  "confidence": 0.02,
  "regime": "moderatamente favorevole",
@@ -69,6 +69,7 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
+  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -77,36 +78,36 @@
   "nota": "informazioni in prova: non cambiano il bias finche' non le confermi",
   "intraday": {
    "tasso_reale_10y": {
-    "ultimo": 2.766,
-    "ora": "2026-12-14T22:13:47.000-0500",
-    "unita_variazioni": "pb",
-    "var_1h": 0.5,
-    "var_4h": 0.4,
-    "var_24h": 0.4
-   },
-   "tasso_10y": {
-    "ultimo": 4.851,
-    "ora": "2026-12-14T22:14:48.000-0500",
-    "unita_variazioni": "pb",
-    "var_1h": 0.4,
-    "var_4h": 0.2,
-    "var_24h": -0.8
-   },
-   "tasso_2y": {
-    "ultimo": 4.713,
-    "ora": "2026-12-14T22:13:24.000-0500",
+    "ultimo": 2.763,
+    "ora": "2026-12-14T22:28:16.000-0500",
     "unita_variazioni": "pb",
     "var_1h": 0.2,
-    "var_4h": -0.6,
-    "var_24h": -2.3
+    "var_4h": 0.1,
+    "var_24h": 0.1
+   },
+   "tasso_10y": {
+    "ultimo": 4.847,
+    "ora": "2026-12-14T22:30:05.000-0500",
+    "unita_variazioni": "pb",
+    "var_1h": 0.0,
+    "var_4h": -0.2,
+    "var_24h": -1.2
+   },
+   "tasso_2y": {
+    "ultimo": 4.708,
+    "ora": "2026-12-14T22:30:36.000-0500",
+    "unita_variazioni": "pb",
+    "var_1h": -0.3,
+    "var_4h": -1.1,
+    "var_24h": -2.8
    },
    "dollaro_dxy": {
-    "ultimo": 105.942,
-    "ora": "2026-12-14T22:16:00.000-0500",
+    "ultimo": 105.933,
+    "ora": "2026-12-14T22:31:00.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.005,
-    "var_4h": 0.012,
-    "var_24h": 0.022
+    "var_1h": -0.013,
+    "var_4h": 0.004,
+    "var_24h": 0.013
    },
    "vix": {
     "ultimo": 24.61,
@@ -117,36 +118,36 @@
     "var_24h": 1.36
    },
    "oro_futures": {
-    "ultimo": 3711.3,
-    "ora": "2026-12-14T22:05:57.000-0500",
+    "ultimo": 3716.3,
+    "ora": "2026-12-14T22:20:57.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.373,
-    "var_4h": 0.771,
-    "var_24h": 0.588
+    "var_1h": 0.508,
+    "var_4h": 0.907,
+    "var_24h": 0.724
    },
    "argento": {
-    "ultimo": 42.395,
-    "ora": "2026-12-14T22:05:43.000-0500",
+    "ultimo": 42.575,
+    "ora": "2026-12-14T22:20:53.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.82,
-    "var_4h": 1.073,
-    "var_24h": 0.655
+    "var_1h": 1.249,
+    "var_4h": 1.502,
+    "var_24h": 1.083
    },
    "petrolio_wti": {
-    "ultimo": 77.4,
-    "ora": "2026-12-14T22:05:59.000-0500",
+    "ultimo": 77.38,
+    "ora": "2026-12-14T22:20:50.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.103,
-    "var_4h": -0.013,
-    "var_24h": -0.155
+    "var_1h": 0.078,
+    "var_4h": -0.039,
+    "var_24h": -0.181
    },
    "rame": {
-    "ultimo": 5.283,
-    "ora": "2026-12-14T22:05:33.000-0500",
+    "ultimo": 5.2925,
+    "ora": "2026-12-14T22:20:57.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.142,
-    "var_4h": -0.142,
-    "var_24h": -0.48
+    "var_1h": 0.322,
+    "var_4h": 0.038,
+    "var_24h": -0.301
    },
    "gld": {
     "ultimo": 335.36,
@@ -157,25 +158,25 @@
     "var_24h": 0.0
    },
    "usdcny": {
-    "ultimo": 6.6985,
-    "ora": "2026-12-14T22:15:00.000-0500",
+    "ultimo": 6.6987,
+    "ora": "2026-12-14T22:30:00.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.064,
-    "var_4h": 0.052,
-    "var_24h": 0.052
+    "var_1h": 0.067,
+    "var_4h": 0.055,
+    "var_24h": 0.055
    },
-   "punteggio_4h": -0.047,
-   "punteggio_24h": 0.012,
-   "rapporto_oro_argento": 87.54
+   "punteggio_4h": -0.011,
+   "punteggio_24h": 0.035,
+   "rapporto_oro_argento": 87.29
   },
   "etf": {
-   "gld_tonnellate_stimate": 1020.0,
+   "gld_tonnellate_stimate": 1018.6,
    "data": "2026-12-15",
    "giorni_di_storico": 37,
    "nota": "stima: azioni in circolazione x prezzo GLD / prezzo oro",
-   "flusso_5g_t": -9.6,
-   "flusso_20g_t": -22.4,
-   "punteggio": -0.714
+   "flusso_5g_t": -11.0,
+   "flusso_20g_t": -23.8,
+   "punteggio": -0.741
   },
   "nowcast_inflazione": {
    "fonte": "Cleveland Fed",
@@ -365,34 +366,27 @@
      "data": "2026-12-10"
     },
     {
-     "titolo": "China set to become third-largest country holder of official gold reserves - Reuters",
-     "data": "2026-12-07"
-    },
-    {
      "titolo": "China Boosts Gold Reserves: The Growing Role of Central Banks - FX News Group",
      "data": "2026-12-12"
+    },
+    {
+     "titolo": "China set to become third-largest country holder of official gold reserves - Reuters",
+     "data": "2026-12-07"
     },
     {
      "titolo": "China Keeps Buying Gold – Could Its Reserves Eventually Rival America’s? - CoinWeek",
      "data": "2026-12-08"
     },
     {
-     "titolo": "Has China’s 25-month gold-buying streak made it the world’s No 3 holder? - South China Morning Post",
-     "data": "2026-12-09"
+     "titolo": "China Buys the Dips in Gold to Overtake France and Italy in Central Bank Reserves - BullionVault",
+     "data": "2026-12-07"
     }
    ],
    "pboc_mesi_di_acquisti": 25,
    "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
   },
-  "geopolitica": {
-   "intensita_24h": 4.0075,
-   "media_30g": 2.7086,
-   "z": 2.11,
-   "allarme": true,
-   "punteggio": 0.783
-  },
-  "sintesi": "ETF GLD -22 t in 20 giorni; picco di notizie di conflitto"
+  "sintesi": "ETF GLD -24 t in 20 giorni"
  },
  "terminale": {
   "peso_nel_bias": 0,
@@ -753,6 +747,6 @@
  },
  "news_giudicate": false,
  "fonti_mancanti_testo": "",
- "extra_sintesi": "Terminale: oro ribassista 20/100, fondi leggeri (18/100) | ETF GLD -22 t in 20 giorni; picco di notizie di conflitto",
+ "extra_sintesi": "Terminale: oro ribassista 20/100, fondi leggeri (18/100) | ETF GLD -24 t in 20 giorni",
  "ultimo_dato": ""
 }
