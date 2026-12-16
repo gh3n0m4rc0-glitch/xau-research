@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-16T22:16:16Z",
+ "timestamp_utc": "2026-12-16T22:31:44Z",
  "bias": 0.103,
  "confidence": 0.023,
  "regime": "moderatamente favorevole",
@@ -32,7 +32,7 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
-  "BLS: BLS REQUEST_NOT_PROCESSED: Request could not be serviced, as the daily threshold",
+  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -65,12 +65,12 @@
     "var_24h": 2.0
    },
    "dollaro_dxy": {
-    "ultimo": 106.566,
-    "ora": "2026-12-16T17:15:48.000-0500",
+    "ultimo": 106.555,
+    "ora": "2026-12-16T17:30:57.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.025,
-    "var_4h": -0.063,
-    "var_24h": 0.799
+    "var_1h": -0.036,
+    "var_4h": -0.073,
+    "var_24h": 0.789
    },
    "vix": {
     "ultimo": 23.77,
@@ -128,8 +128,8 @@
     "var_4h": 0.0,
     "var_24h": 0.0
    },
-   "punteggio_4h": -0.002,
-   "punteggio_24h": -0.483,
+   "punteggio_4h": 0.009,
+   "punteggio_24h": -0.482,
    "rapporto_oro_argento": 86.4
   },
   "etf": {
@@ -147,12 +147,12 @@
     "ora_utc": "2026-12-15T13:30:00Z",
     "previsione": "0.2%",
     "fonte": "bls WPSFD49104",
-    "dato": 0.1,
+    "dato": 0.4,
     "mese_riferimento": "2026-11",
-    "sorpresa": -0.1,
-    "sorpresa_norm": -0.5,
-    "verso_oro": 0,
-    "forza": 0.17,
+    "sorpresa": 0.2,
+    "sorpresa_norm": 1.0,
+    "verso_oro": -1,
+    "forza": 0.33,
     "stato": "ok"
    },
    {
@@ -361,12 +361,12 @@
      "data": "2026-12-15"
     },
     {
-     "titolo": "Gold Down 16% This Year as Australia's RBA Sells Half Its Gold Reserves and South Korea's Central Bank Makes First Purchase in 13 Years - BigGo Finance",
-     "data": "2026-12-16"
-    },
-    {
      "titolo": "Central Banks Continue to Buy Gold in 2026. Should Your Retirement Account Follow? - Fortune",
      "data": "2026-12-10"
+    },
+    {
+     "titolo": "Gold Down 16% This Year as Australia's RBA Sells Half Its Gold Reserves and South Korea's Central Bank Makes First Purchase in 13 Years - BigGo Finance",
+     "data": "2026-12-16"
     },
     {
      "titolo": "State Street sees central banks buying 876 tonnes of gold in 2027 as dollar share slips - investingLive",
@@ -381,14 +381,7 @@
    "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
   },
-  "geopolitica": {
-   "intensita_24h": 1.9708,
-   "media_30g": 2.721,
-   "z": -1.47,
-   "allarme": false,
-   "punteggio": 0.0
-  },
-  "sintesi": "ETF GLD -16 t in 20 giorni"
+  "sintesi": "Core PPI m/m 0.4 vs 0.2%: oro giu; ETF GLD -16 t in 20 giorni"
  },
  "terminale": {
   "peso_nel_bias": 0,
@@ -749,7 +742,7 @@
  },
  "news_giudicate": false,
  "fonti_mancanti_testo": "",
- "extra_sintesi": "Terminale: oro ribassista 20/100 | ETF GLD -16 t in 20 giorni",
+ "extra_sintesi": "Terminale: oro ribassista 20/100 | Core PPI m/m 0.4 vs 0.2%: oro giu; ETF GLD -16 t in 20 giorni",
  "ultimo_dato": "Core Retail Sales m/m 0.0 (previsione -0.1%): in linea",
  "ultimo_dato_ora_utc": "2026-12-16T13:30:00Z",
  "ultimo_dato_verso_oro": 0,
