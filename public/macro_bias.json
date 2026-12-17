@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-17T00:46:19Z",
+ "timestamp_utc": "2026-12-17T00:54:23Z",
  "bias": 0.103,
  "confidence": 0.023,
  "regime": "moderatamente favorevole",
@@ -32,7 +32,6 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
-  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -41,83 +40,83 @@
   "nota": "informazioni in prova: non cambiano il bias finche' non le confermi",
   "intraday": {
    "tasso_reale_10y": {
-    "ultimo": 2.81,
-    "ora": "2026-12-16T19:45:35.000-0500",
+    "ultimo": 2.812,
+    "ora": "2026-12-16T19:53:38.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 0.3,
-    "var_4h": 1.1,
-    "var_24h": 0.7
+    "var_1h": 0.4,
+    "var_4h": 2.0,
+    "var_24h": 0.9
    },
    "tasso_10y": {
-    "ultimo": 4.907,
-    "ora": "2026-12-16T19:45:37.000-0500",
+    "ultimo": 4.911,
+    "ora": "2026-12-16T19:53:29.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 0.0,
-    "var_4h": 1.2,
-    "var_24h": 1.2
+    "var_1h": 0.4,
+    "var_4h": 2.0,
+    "var_24h": 1.6
    },
    "tasso_2y": {
-    "ultimo": 4.708,
-    "ora": "2026-12-16T19:45:36.000-0500",
+    "ultimo": 4.711,
+    "ora": "2026-12-16T19:52:20.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": -0.5,
-    "var_4h": -0.5,
-    "var_24h": -0.5
+    "var_1h": 0.0,
+    "var_4h": 0.0,
+    "var_24h": -0.2
    },
    "dollaro_dxy": {
-    "ultimo": 106.556,
-    "ora": "2026-12-16T19:45:37.000-0500",
+    "ultimo": 106.531,
+    "ora": "2026-12-16T19:53:55.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.058,
-    "var_4h": -0.034,
-    "var_24h": -0.058
+    "var_1h": -0.082,
+    "var_4h": -0.048,
+    "var_24h": -0.082
    },
    "vix": {
     "ultimo": 23.77,
     "ora": "2026-12-16T16:15:01.000-0500",
     "unita_variazioni": "punti",
     "var_1h": 0.0,
-    "var_4h": 0.44,
+    "var_4h": 0.28,
     "var_24h": -1.63
    },
    "oro_futures": {
-    "ultimo": 3683.0,
-    "ora": "2026-12-16T19:35:30.000-0500",
+    "ultimo": 3682.6,
+    "ora": "2026-12-16T19:43:37.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.146,
-    "var_4h": 0.417,
-    "var_24h": 1.215
+    "var_1h": -0.114,
+    "var_4h": 0.294,
+    "var_24h": 1.204
    },
    "argento": {
-    "ultimo": 42.76,
-    "ora": "2026-12-16T19:35:34.000-0500",
+    "ultimo": 42.72,
+    "ora": "2026-12-16T19:43:37.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.303,
-    "var_4h": 0.754,
-    "var_24h": 2.375
+    "var_1h": -0.14,
+    "var_4h": 0.518,
+    "var_24h": 2.279
    },
    "petrolio_wti": {
     "ultimo": 78.73,
-    "ora": "2026-12-16T19:34:55.000-0500",
+    "ora": "2026-12-16T19:43:28.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.114,
-    "var_4h": -0.14,
+    "var_1h": -0.051,
+    "var_4h": -0.127,
     "var_24h": 0.498
    },
    "rame": {
-    "ultimo": 5.3445,
-    "ora": "2026-12-16T19:35:21.000-0500",
+    "ultimo": 5.3415,
+    "ora": "2026-12-16T19:43:02.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.065,
-    "var_4h": 0.15,
-    "var_24h": 0.973
+    "var_1h": -0.103,
+    "var_4h": 0.075,
+    "var_24h": 0.916
    },
    "gld": {
     "ultimo": 335.09,
     "ora": "2026-12-16T16:10:00.000-0500",
     "unita_variazioni": "%",
     "var_1h": 0.0,
-    "var_4h": 0.203,
+    "var_4h": 0.227,
     "var_24h": -1.191
    },
    "usdcny": {
@@ -128,17 +127,17 @@
     "var_4h": 0.0,
     "var_24h": 0.0
    },
-   "punteggio_4h": -0.043,
-   "punteggio_24h": -0.035,
-   "rapporto_oro_argento": 86.13
+   "punteggio_4h": -0.106,
+   "punteggio_24h": -0.031,
+   "rapporto_oro_argento": 86.2
   },
   "etf": {
-   "gld_tonnellate_stimate": 1021.3,
+   "gld_tonnellate_stimate": 1021.4,
    "data": "2026-12-17",
    "giorni_di_storico": 39,
    "nota": "stima: azioni in circolazione x prezzo GLD / prezzo oro",
-   "flusso_5g_t": -9.0,
-   "flusso_20g_t": -36.6,
+   "flusso_5g_t": -8.9,
+   "flusso_20g_t": -36.5,
    "punteggio": -0.898
   },
   "dati_usciti": [
@@ -361,27 +360,34 @@
      "data": "2026-12-15"
     },
     {
-     "titolo": "Central Banks Continue to Buy Gold in 2026. Should Your Retirement Account Follow? - Fortune",
-     "data": "2026-12-10"
-    },
-    {
      "titolo": "Gold Down 16% This Year as Australia's RBA Sells Half Its Gold Reserves and South Korea's Central Bank Makes First Purchase in 13 Years - BigGo Finance",
      "data": "2026-12-16"
+    },
+    {
+     "titolo": "Central Banks Continue to Buy Gold in 2026. Should Your Retirement Account Follow? - Fortune",
+     "data": "2026-12-10"
     },
     {
      "titolo": "China Boosts Gold Reserves: The Growing Role of Central Banks - FX News Group",
      "data": "2026-12-12"
     },
     {
-     "titolo": "China set to become third-largest country holder of official gold reserves - Reuters",
-     "data": "2026-12-07"
+     "titolo": "State Street sees central banks buying 876 tonnes of gold in 2027 as dollar share slips - investingLive",
+     "data": "2026-12-16"
     }
    ],
    "pboc_mesi_di_acquisti": 25,
    "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
   },
-  "sintesi": "Core PPI m/m 0.4 vs 0.2%: oro giu; ETF GLD -37 t in 20 giorni"
+  "geopolitica": {
+   "intensita_24h": 1.9708,
+   "media_30g": 2.721,
+   "z": -1.47,
+   "allarme": false,
+   "punteggio": 0.0
+  },
+  "sintesi": "Core PPI m/m 0.4 vs 0.2%: oro giu; ETF GLD -36 t in 20 giorni"
  },
  "terminale": {
   "peso_nel_bias": 0,
@@ -742,7 +748,7 @@
  },
  "news_giudicate": false,
  "fonti_mancanti_testo": "",
- "extra_sintesi": "Terminale: oro ribassista 20/100 | Core PPI m/m 0.4 vs 0.2%: oro giu; ETF GLD -37 t in 20 giorni",
+ "extra_sintesi": "Terminale: oro ribassista 20/100 | Core PPI m/m 0.4 vs 0.2%: oro giu; ETF GLD -36 t in 20 giorni",
  "ultimo_dato": "Core Retail Sales m/m 0.0 (previsione -0.1%): in linea",
  "ultimo_dato_ora_utc": "2026-12-16T13:30:00Z",
  "ultimo_dato_verso_oro": 0,
