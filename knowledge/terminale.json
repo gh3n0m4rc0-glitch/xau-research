@@ -9,7 +9,7 @@
   "Settimana di vendite: Dow -3,5% (48.994), Nasdaq 100 -2,2%, oro -1,7% (3.744 $). Giovedì la giornata peggiore dal 5 novembre (Dow -1.587 punti) per i dubbi sulla spesa per l'IA (Nscale ferma un data center, Nvidia -5,5%) e l'inflazione che non scende; venerdì i chip hanno rimbalzato, il Dow no.",
   "Fed: dopo il rialzo del 9 il CPI di novembre è uscito in linea (core +0,2%) e non ha cambiato niente: rialzo a gennaio all'83% (65% una settimana fa) e Waller vuole alzare ancora. Il dollaro è al settimo rialzo settimanale di fila (DXY 105,5), il petrolio è sceso a 77 $.",
   "Lettura per questa settimana: oro più probabilmente giù (trend in giù, Fed dura), Nasdaq e Dow giù, euro e sterlina giù di poco, dollaro/yen su di poco. Tutte letture deboli (10-25 su 100).",
-  "Settimana delle banche: giovedì 17 la BoE (attesa al 4,25%) e la BCE (deposito atteso al 2,75%, forse l'ultimo rialzo), venerdì 18 la BoJ (attesa all'1,5%, massimo da 31 anni). Sono tutti rialzi già nei prezzi: conta cosa dicono dei prossimi.",
+  "Banche, giovedì 17: la BoE ha sorpreso e si è fermata al 4% con 5 voti a 4 (atteso il rialzo al 4,25%), perché l'inflazione inglese è scesa al 3,6% e il picco atteso cala al 4%; sterlina giù verso 1,27. La BCE ha alzato al 2,75% come atteso, con più inflazione nel 2027 (3,1%) ma rischi «più bilanciati»: euro quasi fermo. Venerdì 18 la BoJ (attesa all'1,5%).",
   "Date da segnare (ora italiana): lunedì sera i conti di Oracle; martedì 14:30 prezzi alla produzione USA; mercoledì 8 inflazione inglese e 14:30 vendite al dettaglio USA; giovedì 13 BoE, 14:15 BCE, sera Micron; venerdì verso le 4 la BoJ e nel pomeriggio le scadenze trimestrali."
  ],
  "mercati": [
@@ -92,16 +92,16 @@
   {
    "banca": "BCE",
    "report": "Proiezioni degli economisti BCE",
-   "ultima": "2026-09-10",
-   "prossima": "2026-12-17",
-   "tasso": "deposito 2,50%",
+   "ultima": "2026-12-17",
+   "prossima": "2027-03-18",
+   "tasso": "deposito 2,75%",
    "tono": "falco",
-   "in_parole_semplici": "La BCE vede più inflazione di prima e giovedì 17 alzerà quasi di sicuro. L'inflazione di novembre però è scesa al 3,7% e il petrolio cala: per molti sarà l'ultimo rialzo.",
-   "cosa_cambia": "Inflazione 2027 alzata al 2,5% (da 2,3%), core al 2,6%; crescita un po' migliore. Le ipotesi sui tassi salgono al 3% nel 2027.",
-   "nota_prossima": "Giovedì 17 alle 14:15 italiane decisione e nuove proiezioni, conferenza alle 14:45: deposito atteso al 2,75% (rifinanziamento al 2,90%). Per Saxo e Oxford Economics può essere l'ultimo rialzo; con l'energia cara uno a marzo resta possibile. Conta cosa dicono le proiezioni sul 2027-28. Euro a 1,0784, vicino ai minimi di un anno.",
-   "prossima_ora_utc": "2026-12-17T13:15:00Z",
-   "tasso_num": 2.5,
-   "prossima_decisione_utc": "2026-12-17T13:15:00Z"
+   "in_parole_semplici": "La BCE ha alzato come atteso e vede più inflazione nel 2027 di quanto pensasse a settembre. Però dice che i rischi ora sono più bilanciati e non promette altri rialzi: per molti è l'ultimo. L'euro si è mosso poco.",
+   "cosa_cambia": "17 dicembre: rialzo di 0,25, deposito al 2,75% e rifinanziamento al 2,90% (dal 23 dicembre), terzo rialzo dell'anno, come atteso. Nuove proiezioni: inflazione 3,1% nel 2026 e nel 2027 (a settembre 3,0% e 2,5%), 2,3% nel 2028, 2,0% nel 2029; core 2027 al 2,8% (2,6%). Crescita 2026 all'1,1% (0,9%). I rischi sull'inflazione restano al rialzo ma sono «più bilanciati»; nessun impegno sui prossimi passi.",
+   "nota_prossima": "Prossima decisione il 4 febbraio 2027, senza proiezioni (le prossime il 18 marzo). In conferenza Lagarde ha chiesto un approccio misurato: qualche effetto di secondo giro si vede, e il cambio debole è uno dei fattori che spingono l'inflazione. Euro intorno a 1,07, minimo dell'anno a 1,0693 il 16 dicembre.",
+   "prossima_ora_utc": "2027-03-18T13:15:00Z",
+   "tasso_num": 2.75,
+   "prossima_decisione_utc": "2027-02-04T13:15:00Z"
   },
   {
    "banca": "BoE",
@@ -110,12 +110,12 @@
    "prossima": "2027-02-04",
    "tasso": "4,00%",
    "tono": "falco",
-   "in_parole_semplici": "La Banca d'Inghilterra ha alzato i tassi a novembre e avverte che l'inflazione peggiorerà ancora. Giovedì 17 decide di nuovo e dovrebbe alzare al 4,25%.",
-   "cosa_cambia": "Tasso alzato al 4% (8 voti a 1, Mann voleva +0,50). L'inflazione inglese, 3,5% a settembre, è vista salire verso il 5% a metà 2027.",
-   "nota_prossima": "Giovedì 17 alle 13 italiane decisione senza report (il prossimo report il 4 febbraio): rialzo al 4,25% atteso, voti attesi 8-0-1; Breeden ha detto che il rialzo di dicembre è possibile. Prima: martedì lavoro e salari (attesi al 3,4% da 3,6%), mercoledì inflazione di novembre (attesa 3,7%, ottobre 3,6%). PIL di ottobre fermo (0,0%, atteso +0,1%).",
+   "in_parole_semplici": "La Banca d'Inghilterra ha sorpreso: non ha alzato, per un voto. L'energia è scesa e l'inflazione di novembre (3,6%) è stata più bassa del previsto, quindi il picco atteso scende dal 5% al 4%. Resta pronta ad alzare a febbraio. La sterlina è scesa.",
+   "cosa_cambia": "17 dicembre (senza report): tasso fermo al 4% con 5 voti a 4, mentre il mercato dava il rialzo al 4,25% all'80%. Per il rialzo Greene, Lombardelli, Mann e Pill; per fermarsi Bailey, Breeden, Dhingra, Ramsden e Taylor. Il picco dell'inflazione è visto intorno al 4% a metà 2027 (a novembre circa 5%); un rialzo già a febbraio è possibile. Nel report di novembre: tasso alzato al 4% (8 a 1).",
+   "nota_prossima": "Prossima decisione il 4 febbraio 2027, con il nuovo report. Inflazione di novembre 3,6% (attesa 3,7%), servizi 3,7%; salari privati al 3,0%. A inizio dicembre il sondaggio sui mercati vedeva il tasso arrivare al 4,5%. Sterlina intorno a 1,27, minimo dell'anno.",
    "prossima_ora_utc": "2027-02-04T12:00:00Z",
    "tasso_num": 4.0,
-   "prossima_decisione_utc": "2026-12-17T12:00:00Z"
+   "prossima_decisione_utc": "2027-02-04T12:00:00Z"
   },
   {
    "banca": "BoJ",
@@ -263,10 +263,10 @@
    "banca": "BCE",
    "mercato": "EURUSD",
    "atteso": "su",
-   "prima_settimana_pct": -0.12,
-   "da_allora_pct": -7.18,
-   "dal": "2026-09-04",
-   "esito": "smentisce"
+   "prima_settimana_pct": null,
+   "da_allora_pct": 0.0,
+   "dal": "2026-12-11",
+   "esito": "neutro"
   },
   {
    "banca": "BoE",
@@ -1093,7 +1093,7 @@
    "impatto": "alto",
    "previsione": "3,7% annuo",
    "precedente": "3,6%",
-   "perche": "il giorno prima della BoE: sopra le attese = BoE più dura anche dopo dicembre, sterlina su; in linea = rialzo di giovedì confermato, nessuna spinta; sotto = sterlina giù",
+   "perche": "uscito SOTTO: 3,6% (atteso 3,7%), servizi 3,7%; il giorno dopo la BoE si è fermata. Scenari scritti prima: sopra le attese = BoE più dura anche dopo dicembre, sterlina su; in linea = rialzo di giovedì confermato, nessuna spinta; sotto = sterlina giù",
    "mercati": "GBPUSD"
   },
   {
@@ -1120,7 +1120,7 @@
    "impatto": "alto",
    "previsione": "4,25% (voti 8-0-1)",
    "precedente": "4,00%",
-   "perche": "in linea = rialzo già nei prezzi, conta il voto e cosa dice dei prossimi; più falco (voti per +0,50 o promessa di altri rialzi) = sterlina su; più colomba (voti per fermarsi) = sterlina giù. Sulla sterlina la BoE muove circa 3 volte un'ora normale",
+   "perche": "uscito PIÙ COLOMBA: tasso fermo al 4% con 5 voti a 4 (quattro per il rialzo), rialzo possibile a febbraio; sterlina -0,4% in 5 minuti. Scenari scritti prima: in linea = rialzo già nei prezzi, conta il voto e cosa dice dei prossimi; più falco (voti per +0,50 o promessa di altri rialzi) = sterlina su; più colomba (voti per fermarsi) = sterlina giù. Sulla sterlina la BoE muove circa 3 volte un'ora normale",
    "mercati": "GBPUSD"
   },
   {
@@ -1129,7 +1129,7 @@
    "impatto": "alto",
    "previsione": "deposito 2,75%",
    "precedente": "2,50%",
-   "perche": "in linea = rialzo nei prezzi, conta se dice che è l'ultimo; più falco (porta aperta a marzo, proiezioni più alte) = euro su, con i fondi cortissimi anche forte; più colomba (ultimo rialzo) = euro giù. Conferenza alle 14:45 italiane",
+   "perche": "uscito IN LINEA: deposito al 2,75%, inflazione 2027 alzata al 3,1% ma rischi «più bilanciati» e nessun impegno; euro quasi fermo. Scenari scritti prima: in linea = rialzo nei prezzi, conta se dice che è l'ultimo; più falco (porta aperta a marzo, proiezioni più alte) = euro su, con i fondi cortissimi anche forte; più colomba (ultimo rialzo) = euro giù. Conferenza alle 14:45 italiane",
    "mercati": "EURUSD"
   },
   {
