@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-17T11:46:38Z",
+ "timestamp_utc": "2026-12-17T12:02:11Z",
  "bias": 0.103,
  "confidence": 0.023,
  "regime": "moderatamente favorevole",
@@ -32,6 +32,7 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
+  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -40,76 +41,76 @@
   "nota": "informazioni in prova: non cambiano il bias finche' non le confermi",
   "intraday": {
    "tasso_reale_10y": {
-    "ultimo": 2.845,
-    "ora": "2026-12-17T06:45:40.000-0500",
+    "ultimo": 2.834,
+    "ora": "2026-12-17T07:01:03.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 0.3,
-    "var_4h": 1.5,
-    "var_24h": 4.2
+    "var_1h": -0.8,
+    "var_4h": 0.0,
+    "var_24h": 3.1
    },
    "tasso_10y": {
     "ultimo": 4.947,
-    "ora": "2026-12-17T06:45:43.000-0500",
+    "ora": "2026-12-17T07:01:11.000-0500",
     "unita_variazioni": "pb",
     "var_1h": 0.8,
-    "var_4h": 2.0,
+    "var_4h": 1.6,
     "var_24h": 5.2
    },
    "tasso_2y": {
-    "ultimo": 4.751,
-    "ora": "2026-12-17T06:45:12.000-0500",
+    "ultimo": 4.749,
+    "ora": "2026-12-17T07:01:11.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 0.4,
-    "var_4h": 2.1,
-    "var_24h": 3.8
+    "var_1h": 0.2,
+    "var_4h": 1.7,
+    "var_24h": 3.6
    },
    "dollaro_dxy": {
-    "ultimo": 106.269,
-    "ora": "2026-12-17T06:45:50.000-0500",
+    "ultimo": 106.375,
+    "ora": "2026-12-17T07:01:11.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.06,
-    "var_4h": -0.189,
-    "var_24h": -0.327
+    "var_1h": 0.16,
+    "var_4h": -0.121,
+    "var_24h": -0.228
    },
    "vix": {
-    "ultimo": 22.17,
-    "ora": "2026-12-17T06:45:46.000-0500",
+    "ultimo": 22.0,
+    "ora": "2026-12-17T07:01:01.000-0500",
     "unita_variazioni": "punti",
-    "var_1h": 0.23,
-    "var_4h": -1.6,
-    "var_24h": -1.6
+    "var_1h": 0.06,
+    "var_4h": -1.77,
+    "var_24h": -1.77
    },
    "oro_futures": {
-    "ultimo": 3694.4,
-    "ora": "2026-12-17T06:35:46.000-0500",
+    "ultimo": 3700.1,
+    "ora": "2026-12-17T06:51:05.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.06,
-    "var_4h": -0.23,
-    "var_24h": 1.528
+    "var_1h": 0.095,
+    "var_4h": -0.057,
+    "var_24h": 1.685
    },
    "argento": {
-    "ultimo": 43.335,
-    "ora": "2026-12-17T06:35:46.000-0500",
+    "ultimo": 43.435,
+    "ora": "2026-12-17T06:51:02.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.207,
-    "var_4h": -0.104,
-    "var_24h": 3.752
+    "var_1h": 0.023,
+    "var_4h": 0.219,
+    "var_24h": 3.991
    },
    "petrolio_wti": {
-    "ultimo": 80.42,
-    "ora": "2026-12-17T06:35:34.000-0500",
+    "ultimo": 80.65,
+    "ora": "2026-12-17T06:50:46.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.929,
-    "var_4h": 0.739,
-    "var_24h": 2.655
+    "var_1h": 1.217,
+    "var_4h": 1.065,
+    "var_24h": 2.949
    },
    "rame": {
-    "ultimo": 5.457,
-    "ora": "2026-12-17T06:35:30.000-0500",
+    "ultimo": 5.4615,
+    "ora": "2026-12-17T06:50:53.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.055,
-    "var_4h": 0.027,
-    "var_24h": 3.098
+    "var_1h": 0.138,
+    "var_4h": 0.22,
+    "var_24h": 3.183
    },
    "gld": {
     "ultimo": 335.09,
@@ -124,21 +125,21 @@
     "ora": "2026-12-17T06:39:00.000-0500",
     "unita_variazioni": "%",
     "var_1h": -0.004,
-    "var_4h": -0.112,
+    "var_4h": -0.119,
     "var_24h": -0.076
    },
-   "punteggio_4h": 0.025,
-   "punteggio_24h": 0.007,
-   "rapporto_oro_argento": 85.25
+   "punteggio_4h": 0.086,
+   "punteggio_24h": -0.005,
+   "rapporto_oro_argento": 85.19
   },
   "etf": {
-   "gld_tonnellate_stimate": 1018.2,
+   "gld_tonnellate_stimate": 1016.6,
    "data": "2026-12-17",
    "giorni_di_storico": 39,
    "nota": "stima: azioni in circolazione x prezzo GLD / prezzo oro",
-   "flusso_5g_t": -12.1,
-   "flusso_20g_t": -39.7,
-   "punteggio": -0.92
+   "flusso_5g_t": -13.7,
+   "flusso_20g_t": -41.3,
+   "punteggio": -0.929
   },
   "dati_usciti": [
    {
@@ -380,14 +381,7 @@
    "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
   },
-  "geopolitica": {
-   "intensita_24h": 1.9708,
-   "media_30g": 2.721,
-   "z": -1.47,
-   "allarme": false,
-   "punteggio": 0.0
-  },
-  "sintesi": "Core PPI m/m 0.4 vs 0.2%: oro giu; ETF GLD -40 t in 20 giorni"
+  "sintesi": "Core PPI m/m 0.4 vs 0.2%: oro giu; ETF GLD -41 t in 20 giorni"
  },
  "terminale": {
   "peso_nel_bias": 0,
@@ -552,7 +546,7 @@
     "conferma_grafico": {
      "GBPUSD": "smentisce"
     },
-    "da_rileggere": false
+    "da_rileggere": true
    },
    {
     "banca": "BoJ",
@@ -651,7 +645,22 @@
     "esito": "smentisce"
    }
   ],
-  "cambiamenti": [],
+  "cambiamenti": [
+   {
+    "tipo": "decisione",
+    "banca": "BoE",
+    "data": "2026-12-17",
+    "con_report": false,
+    "testo": "BoE ha deciso il 2026-12-17 (senza report trimestrale): la lettura del terminale va aggiornata",
+    "breve": "BoE ha deciso, da rileggere",
+    "mosse": [
+     {
+      "mercato": "GBPUSD",
+      "dalla_decisione_pct": -0.98
+     }
+    ]
+   }
+  ],
   "resoconto": [
    "Settimana di vendite: Dow -3,5% (48.994), Nasdaq 100 -2,2%, oro -1,7% (3.744 $). Giovedì la giornata peggiore dal 5 novembre (Dow -1.587 punti) per i dubbi sulla spesa per l'IA (Nscale ferma un data center, Nvidia -5,5%) e l'inflazione che non scende; venerdì i chip hanno rimbalzato, il Dow no.",
    "Fed: dopo il rialzo del 9 il CPI di novembre è uscito in linea (core +0,2%) e non ha cambiato niente: rialzo a gennaio all'83% (65% una settimana fa) e Waller vuole alzare ancora. Il dollaro è al settimo rialzo settimanale di fila (DXY 105,5), il petrolio è sceso a 77 $.",
@@ -660,15 +669,6 @@
    "Date da segnare (ora italiana): lunedì sera i conti di Oracle; martedì 14:30 prezzi alla produzione USA; mercoledì 8 inflazione inglese e 14:30 vendite al dettaglio USA; giovedì 13 BoE, 14:15 BCE, sera Micron; venerdì verso le 4 la BoJ e nel pomeriggio le scadenze trimestrali."
   ],
   "prossimi_eventi": [
-   {
-    "quando": "2026-12-17T12:00:00Z",
-    "evento": "BoE: decisione sui tassi (senza report)",
-    "impatto": "alto",
-    "previsione": "4,25% (voti 8-0-1)",
-    "precedente": "4,00%",
-    "perche": "in linea = rialzo già nei prezzi, conta il voto e cosa dice dei prossimi; più falco (voti per +0,50 o promessa di altri rialzi) = sterlina su; più colomba (voti per fermarsi) = sterlina giù. Sulla sterlina la BoE muove circa 3 volte un'ora normale",
-    "mercati": "GBPUSD"
-   },
    {
     "quando": "2026-12-17T13:15:00Z",
     "evento": "BCE: decisione sui tassi e nuove proiezioni",
@@ -731,6 +731,15 @@
     "precedente": "",
     "perche": "scadono insieme i contratti di dicembre su indici e azioni: volumi alti e movimenti che possono girare a fine giornata",
     "mercati": "US100 US30"
+   },
+   {
+    "quando": "2026-12-18T15:00:00Z",
+    "evento": "Fiducia dei consumatori USA (Michigan, finale)",
+    "impatto": "basso",
+    "previsione": "55,8",
+    "precedente": "55,7",
+    "perche": "conta l'inflazione attesa dalle famiglie (3,5% a novembre)",
+    "mercati": "XAUUSD US100 US30 EURUSD GBPUSD USDJPY"
    }
   ],
   "fonti_prezzi": {
@@ -742,13 +751,13 @@
    "USDJPY": "FRED+CNBC"
   },
   "dati_presi_utc": "2026-12-17T10:45:34Z",
-  "sintesi": "Terminale: oro ribassista 20/100",
-  "testo_analisti": "Terminale settimanale 14-18 dicembre 2026 (scritto il 2026-12-11, peso zero). XAUUSD: ribassista 20/100, da venerdi' -1.23%, COT fondi 29° pct. US100: ribassista 25/100, da venerdi' -0.23%, COT fondi 93° pct. US30: ribassista 25/100, da venerdi' -2.20%, COT fondi 78° pct. EURUSD: ribassista 15/100, da venerdi' -0.69%, COT fondi 3° pct. GBPUSD: ribassista 20/100, da venerdi' -0.98%, COT fondi 2° pct. USDJPY: rialzista 10/100, da venerdi' +0.33%, COT fondi 28° pct. Fed falco (ultima 2026-12-09, prossima 2027-01-27): grafico XAUUSD conferma, US100 conferma, US30 conferma, EURUSD conferma, GBPUSD conferma, USDJPY conferma. BCE falco (ultima 2026-09-10, prossima 2026-12-17): grafico EURUSD smentisce. BoE falco (ultima 2026-11-05, prossima 2027-02-04): grafico GBPUSD smentisce. BoJ falco (ultima 2026-10-30, prossima 2027-01-22): grafico USDJPY smentisce.",
+  "sintesi": "NUOVO BoE ha deciso, da rileggere | Terminale: oro ribassista 20/100",
+  "testo_analisti": "Terminale settimanale 14-18 dicembre 2026 (scritto il 2026-12-11, peso zero). XAUUSD: ribassista 20/100, da venerdi' -1.23%, COT fondi 29° pct. US100: ribassista 25/100, da venerdi' -0.23%, COT fondi 93° pct. US30: ribassista 25/100, da venerdi' -2.20%, COT fondi 78° pct. EURUSD: ribassista 15/100, da venerdi' -0.69%, COT fondi 3° pct. GBPUSD: ribassista 20/100, da venerdi' -0.98%, COT fondi 2° pct. USDJPY: rialzista 10/100, da venerdi' +0.33%, COT fondi 28° pct. Fed falco (ultima 2026-12-09, prossima 2027-01-27): grafico XAUUSD conferma, US100 conferma, US30 conferma, EURUSD conferma, GBPUSD conferma, USDJPY conferma. BCE falco (ultima 2026-09-10, prossima 2026-12-17): grafico EURUSD smentisce. BoE falco (ultima 2026-11-05, prossima 2027-02-04): grafico GBPUSD smentisce. BoJ falco (ultima 2026-10-30, prossima 2027-01-22): grafico USDJPY smentisce. NUOVO: BoE ha deciso il 2026-12-17 (senza report trimestrale): la lettura del terminale va aggiornata.",
   "agli_analisti": false
  },
  "news_giudicate": false,
  "fonti_mancanti_testo": "",
- "extra_sintesi": "Terminale: oro ribassista 20/100 | Core PPI m/m 0.4 vs 0.2%: oro giu; ETF GLD -40 t in 20 giorni",
+ "extra_sintesi": "NUOVO BoE ha deciso, da rileggere | Terminale: oro ribassista 20/100 | Core PPI m/m 0.4 vs 0.2%: oro giu; ETF GLD -41 t in 20 giorni",
  "ultimo_dato": "Core Retail Sales m/m 0.0 (previsione -0.1%): in linea",
  "ultimo_dato_ora_utc": "2026-12-16T13:30:00Z",
  "ultimo_dato_verso_oro": 0,
