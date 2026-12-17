@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-17T02:02:06Z",
+ "timestamp_utc": "2026-12-17T02:16:28Z",
  "bias": 0.103,
  "confidence": 0.023,
  "regime": "moderatamente favorevole",
@@ -32,7 +32,6 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
-  "notizie banche centrali: 429 Client Error: Too Many Requests for url: https://news.go",
   "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
@@ -43,35 +42,35 @@
   "intraday": {
    "tasso_reale_10y": {
     "ultimo": 2.814,
-    "ora": "2026-12-16T21:00:32.000-0500",
+    "ora": "2026-12-16T21:14:49.000-0500",
     "unita_variazioni": "pb",
     "var_1h": 0.1,
     "var_4h": 0.8,
     "var_24h": 1.1
    },
    "tasso_10y": {
-    "ultimo": 4.911,
-    "ora": "2026-12-16T21:00:46.000-0500",
+    "ultimo": 4.913,
+    "ora": "2026-12-16T21:14:06.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 0.0,
-    "var_4h": 0.6,
-    "var_24h": 1.6
+    "var_1h": 0.2,
+    "var_4h": 0.8,
+    "var_24h": 1.8
    },
    "tasso_2y": {
     "ultimo": 4.721,
-    "ora": "2026-12-16T21:00:01.000-0500",
+    "ora": "2026-12-16T21:13:31.000-0500",
     "unita_variazioni": "pb",
     "var_1h": 1.0,
     "var_4h": 1.0,
     "var_24h": 0.8
    },
    "dollaro_dxy": {
-    "ultimo": 106.501,
-    "ora": "2026-12-16T21:01:12.000-0500",
+    "ultimo": 106.456,
+    "ora": "2026-12-16T21:15:41.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.024,
-    "var_4h": -0.082,
-    "var_24h": -0.11
+    "var_1h": -0.067,
+    "var_4h": -0.124,
+    "var_24h": -0.152
    },
    "vix": {
     "ultimo": 23.77,
@@ -82,36 +81,36 @@
     "var_24h": -1.63
    },
    "oro_futures": {
-    "ultimo": 3684.0,
-    "ora": "2026-12-16T20:51:02.000-0500",
+    "ultimo": 3693.0,
+    "ora": "2026-12-16T21:05:33.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.204,
-    "var_4h": 0.158,
-    "var_24h": 1.242
+    "var_1h": 0.449,
+    "var_4h": 0.402,
+    "var_24h": 1.49
    },
    "argento": {
-    "ultimo": 42.66,
-    "ora": "2026-12-16T20:51:03.000-0500",
+    "ultimo": 42.835,
+    "ora": "2026-12-16T21:05:33.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.106,
-    "var_4h": 0.094,
-    "var_24h": 2.136
+    "var_1h": 0.516,
+    "var_4h": 0.504,
+    "var_24h": 2.555
    },
    "petrolio_wti": {
-    "ultimo": 79.23,
-    "ora": "2026-12-16T20:50:56.000-0500",
+    "ultimo": 79.2,
+    "ora": "2026-12-16T21:05:14.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.661,
-    "var_4h": 0.597,
-    "var_24h": 1.136
+    "var_1h": 0.623,
+    "var_4h": 0.559,
+    "var_24h": 1.098
    },
    "rame": {
-    "ultimo": 5.4005,
-    "ora": "2026-12-16T20:51:10.000-0500",
+    "ultimo": 5.3985,
+    "ora": "2026-12-16T21:05:37.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 1.123,
-    "var_4h": 1.161,
-    "var_24h": 2.031
+    "var_1h": 1.086,
+    "var_4h": 1.124,
+    "var_24h": 1.993
    },
    "gld": {
     "ultimo": 335.09,
@@ -122,25 +121,25 @@
     "var_24h": 0.0
    },
    "usdcny": {
-    "ultimo": 6.7099,
-    "ora": "2026-12-16T21:00:00.000-0500",
+    "ultimo": 6.7087,
+    "ora": "2026-12-16T21:15:00.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.016,
-    "var_4h": -0.016,
-    "var_24h": -0.016
+    "var_1h": -0.034,
+    "var_4h": -0.034,
+    "var_24h": -0.034
    },
-   "punteggio_4h": 0.058,
-   "punteggio_24h": -0.001,
-   "rapporto_oro_argento": 86.36
+   "punteggio_4h": 0.096,
+   "punteggio_24h": 0.023,
+   "rapporto_oro_argento": 86.21
   },
   "etf": {
-   "gld_tonnellate_stimate": 1021.0,
+   "gld_tonnellate_stimate": 1018.5,
    "data": "2026-12-17",
    "giorni_di_storico": 39,
    "nota": "stima: azioni in circolazione x prezzo GLD / prezzo oro",
-   "flusso_5g_t": -9.3,
-   "flusso_20g_t": -36.9,
-   "punteggio": -0.901
+   "flusso_5g_t": -11.8,
+   "flusso_20g_t": -39.4,
+   "punteggio": -0.918
   },
   "dati_usciti": [
    {
@@ -343,7 +342,46 @@
    "flusso_z": 1.07,
    "punteggio_flusso": 0.613
   },
-  "sintesi": "Core PPI m/m 0.4 vs 0.2%: oro giu; ETF GLD -37 t in 20 giorni"
+  "banche_centrali": {
+   "titoli_45g": [
+    {
+     "titolo": "In rare move, Australia's central bank pares gold reserves as others buy - Miami Herald",
+     "data": "2026-12-15"
+    },
+    {
+     "titolo": "Central bank gold buying marches on in October | Post by Marissa Salim | Insights - World Gold Council",
+     "data": "2026-12-03"
+    },
+    {
+     "titolo": "China extends gold-buying streak to 25 months as central bank demand remains strong - Kitco",
+     "data": "2026-12-07"
+    },
+    {
+     "titolo": "Australia Sells Nearly Half Its Gold Reserves In Strategic Shift - Forbes Middle East",
+     "data": "2026-12-15"
+    },
+    {
+     "titolo": "Central Banks Continue to Buy Gold in 2026. Should Your Retirement Account Follow? - Fortune",
+     "data": "2026-12-10"
+    },
+    {
+     "titolo": "Gold Down 16% This Year as Australia's RBA Sells Half Its Gold Reserves and South Korea's Central Bank Makes First Purchase in 13 Years - BigGo Finance",
+     "data": "2026-12-16"
+    },
+    {
+     "titolo": "China Boosts Gold Reserves: The Growing Role of Central Banks - FX News Group",
+     "data": "2026-12-12"
+    },
+    {
+     "titolo": "China set to become third-largest country holder of official gold reserves - Reuters",
+     "data": "2026-12-07"
+    }
+   ],
+   "pboc_mesi_di_acquisti": 25,
+   "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
+   "nota": "regime di fondo, mensile: informativo"
+  },
+  "sintesi": "Core PPI m/m 0.4 vs 0.2%: oro giu; ETF GLD -39 t in 20 giorni"
  },
  "terminale": {
   "peso_nel_bias": 0,
@@ -704,7 +742,7 @@
  },
  "news_giudicate": false,
  "fonti_mancanti_testo": "",
- "extra_sintesi": "Terminale: oro ribassista 20/100 | Core PPI m/m 0.4 vs 0.2%: oro giu; ETF GLD -37 t in 20 giorni",
+ "extra_sintesi": "Terminale: oro ribassista 20/100 | Core PPI m/m 0.4 vs 0.2%: oro giu; ETF GLD -39 t in 20 giorni",
  "ultimo_dato": "Core Retail Sales m/m 0.0 (previsione -0.1%): in linea",
  "ultimo_dato_ora_utc": "2026-12-16T13:30:00Z",
  "ultimo_dato_verso_oro": 0,
