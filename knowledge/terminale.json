@@ -1,77 +1,77 @@
 {
  "versione": 2,
- "settimana": "14-18 dicembre 2026",
- "scritto_il": "2026-12-11",
- "venerdi": "2026-12-11",
+ "settimana": "21-24 dicembre 2026",
+ "scritto_il": "2026-12-18",
+ "venerdi": "2026-12-18",
  "peso_nel_bot": 0,
  "nota": "Lettura settimanale del terminale macro. Bot dell'oro e IndiciEA: solo informazione (la mostrano e la registrano, peso zero). ForexEA dalla 1.01 (6 dic 2026, scelta dell'utente): verso e convinzione dei tre cambi pesano sul rischio dei trade, vedi peso_forex.",
  "resoconto": [
-  "Settimana di vendite: Dow -3,5% (48.994), Nasdaq 100 -2,2%, oro -1,7% (3.744 $). Giovedì la giornata peggiore dal 5 novembre (Dow -1.587 punti) per i dubbi sulla spesa per l'IA (Nscale ferma un data center, Nvidia -5,5%) e l'inflazione che non scende; venerdì i chip hanno rimbalzato, il Dow no.",
-  "Fed: dopo il rialzo del 9 il CPI di novembre è uscito in linea (core +0,2%) e non ha cambiato niente: rialzo a gennaio all'83% (65% una settimana fa) e Waller vuole alzare ancora. Il dollaro è al settimo rialzo settimanale di fila (DXY 105,5), il petrolio è sceso a 77 $.",
-  "Lettura per questa settimana: oro più probabilmente giù (trend in giù, Fed dura), Nasdaq e Dow giù, euro e sterlina giù di poco, dollaro/yen su di poco. Tutte letture deboli (10-25 su 100).",
-  "Banche: giovedì la BoE ha sorpreso e si è fermata al 4% con 5 voti a 4 (atteso il rialzo), perché l'inflazione inglese è scesa al 3,6%: sterlina -0,4% subito, ma a sera aveva recuperato tutto. La BCE ha alzato al 2,75% come atteso (inflazione 2027 al 3,1%, rischi «più bilanciati»): euro quasi fermo. Venerdì la BoJ ha alzato all'1,5% (massimo dal 1995, 7 voti a 2) e dice che continuerà, ma senza date: yen quasi fermo intorno a 161.",
-  "Date da segnare (ora italiana): lunedì sera i conti di Oracle; martedì 14:30 prezzi alla produzione USA; mercoledì 8 inflazione inglese e 14:30 vendite al dettaglio USA; giovedì 13 BoE, 14:15 BCE, sera Micron; venerdì verso le 4 la BoJ e nel pomeriggio le scadenze trimestrali."
+  "Settimana di rimbalzo per le borse: Nasdaq 100 +5,75% (27.827), la corsa di tre giorni più forte da aprile 2025 (giovedì Nvidia e AMD quasi +12%), Dow +1,2% (49.575). Oro -2,0% (3.670 $), seconda settimana in calo, col dollaro ai massimi da 21 mesi.",
+  "Fed: il rialzo a gennaio è all'85% (80% una settimana fa). Prezzi alla produzione di novembre con il core forte (+0,4%), vendite al dettaglio ferme come atteso. Dollaro all'ottavo rialzo settimanale di fila (DXY 106,5): euro al minimo da 21 mesi (1,0669), sterlina 1,2774, dollaro/yen 161,8.",
+  "Lettura per la settimana di Natale (21-24 dicembre, venerdì chiuso): oro più probabilmente giù, Nasdaq e Dow su, euro e sterlina giù, dollaro/yen su di poco. Tutte letture deboli (10-25 su 100).",
+  "Banche: la BoE si è fermata al 4% con 5 voti a 4 (sterlina giù e poi recuperata in giornata), la BCE ha alzato al 2,75% come atteso, la BoJ ha alzato all'1,5% senza date per il prossimo e lo yen si è indebolito. Sulla settimana il grafico non premia i toni duri: euro -1,1%, sterlina -1,1%, dollaro/yen +0,3%.",
+  "Date da segnare (ora italiana): martedì 16 fiducia dei consumatori USA; mercoledì 14:30 PCE, PIL e beni durevoli USA; giovedì notte Ueda (orario da confermare) e alle 19 chiusura anticipata di Wall Street; venerdì 25 Natale, all'alba l'inflazione di Tokyo; lunedì 28 la sintesi delle opinioni BoJ."
  ],
  "mercati": [
   {
    "id": "XAUUSD",
    "nome": "Oro",
    "verso": "ribassista",
-   "convinzione": 20,
-   "frase": "Trend giornaliero in giù, dollaro forte e Fed che vuole alzare ancora a gennaio: più probabile un'altra settimana debole. Il rimbalzo di venerdì e i fondi leggeri tengono la lettura bassa.",
-   "cosa_lo_smentisce": "chiusura settimanale sopra 3.880 $ oppure prezzi alla produzione e vendite al dettaglio USA molto sotto le attese",
-   "prezzo_venerdi": 3743.9,
-   "var_settimana_pct": -1.71
+   "convinzione": 25,
+   "frase": "Trend giornaliero in giù (sotto le medie a 20, 50 e 200 giorni), dollaro ai massimi da 21 mesi e rialzo Fed a gennaio all'85%: più probabile un'altra settimana debole. La settimana corta di Natale e i minimi vicini (3.610-3.570 $) tengono la lettura bassa.",
+   "cosa_lo_smentisce": "chiusura di giovedì 24 sopra 3.760 $ (sopra la media a 20 giorni) oppure PCE core sotto le attese (0,1% o meno)",
+   "prezzo_venerdi": 3669.9,
+   "var_settimana_pct": -1.98
   },
   {
    "id": "US100",
    "nome": "Nasdaq 100",
-   "verso": "ribassista",
+   "verso": "rialzista",
    "convinzione": 25,
-   "frase": "I dubbi sulla spesa per l'IA sono tornati forti e la Fed vuole alzare ancora: con Oracle e Micron in settimana, più probabile ancora giù.",
-   "cosa_lo_smentisce": "chiusura settimanale sopra 26.900",
-   "prezzo_venerdi": 26312.85,
-   "var_settimana_pct": -2.17
+   "frase": "Il grafico è girato: tre giorni di forte rialzo, di nuovo sopra le medie a 20 e 50 giorni, e i dubbi sull'IA si sono calmati. Nella settimana di Natale, di solito tranquilla e positiva, più probabile che tenga; fondi già lunghissimi e Fed dura tengono la lettura bassa.",
+   "cosa_lo_smentisce": "chiusura di giovedì 24 sotto 27.300 (di nuovo sotto la media a 50 giorni)",
+   "prezzo_venerdi": 27826.76,
+   "var_settimana_pct": 5.75
   },
   {
    "id": "US30",
    "nome": "Dow Jones (US30)",
-   "verso": "ribassista",
-   "convinzione": 25,
-   "frase": "Il Dow venerdì non ha rimbalzato con il Nasdaq: con la Fed dura e le industriali colpite dai dubbi sui data center, più probabile ancora giù.",
-   "cosa_lo_smentisce": "chiusura settimanale sopra 50.300",
-   "prezzo_venerdi": 48993.88,
-   "var_settimana_pct": -3.48
+   "verso": "rialzista",
+   "convinzione": 15,
+   "frase": "Tre giorni di rialzo dal minimo di martedì e una settimana di Natale di solito positiva: più probabile ancora su. Il Dow però è ancora sotto le medie a 20 e 50 giorni, quindi lettura bassa.",
+   "cosa_lo_smentisce": "chiusura di giovedì 24 sotto 48.900 (sotto la chiusura di giovedì 17)",
+   "prezzo_venerdi": 49574.63,
+   "var_settimana_pct": 1.19
   },
   {
    "id": "EURUSD",
    "nome": "Euro / dollaro",
    "verso": "ribassista",
-   "convinzione": 15,
-   "frase": "Il rialzo BCE di giovedì è già nei prezzi e forse è l'ultimo, la Fed vuole alzare ancora: più probabile un euro ancora debole, ma i fondi sono cortissimi.",
-   "cosa_lo_smentisce": "chiusura settimanale sopra 1,0880",
-   "prezzo_venerdi": 1.0784,
-   "var_settimana_pct": -0.41
+   "convinzione": 20,
+   "frase": "Euro al minimo da 21 mesi e chiusura sui minimi, sotto tutte le medie: la Fed vuole alzare ancora, la BCE non promette altri rialzi e i PMI europei sono sotto le attese. Più probabile ancora giù; i fondi cortissimi tengono la lettura bassa.",
+   "cosa_lo_smentisce": "chiusura di giovedì 24 sopra 1,0790 (sopra la chiusura di lunedì 14)",
+   "prezzo_venerdi": 1.0669,
+   "var_settimana_pct": -1.07
   },
   {
    "id": "GBPUSD",
    "nome": "Sterlina / dollaro",
    "verso": "ribassista",
-   "convinzione": 20,
-   "frase": "PIL fermo e salari in rallentamento: anche con il rialzo BoE di giovedì, già nei prezzi, la sterlina più probabilmente resta debole contro un dollaro forte.",
-   "cosa_lo_smentisce": "chiusura settimanale sopra 1,3030",
-   "prezzo_venerdi": 1.2916,
-   "var_settimana_pct": -0.55
+   "convinzione": 25,
+   "frase": "La valuta più debole delle quattro: BoE ferma a sorpresa, inflazione e PMI sotto le attese, rendimenti inglesi in calo. Contro un dollaro forte, più probabile ancora giù; lettura bassa perché giovedì sui cali sono entrati compratori.",
+   "cosa_lo_smentisce": "chiusura di giovedì 24 sopra 1,2920 (sopra la chiusura di lunedì 14)",
+   "prezzo_venerdi": 1.2774,
+   "var_settimana_pct": -1.1
   },
   {
    "id": "USDJPY",
    "nome": "Dollaro / yen",
    "verso": "rialzista",
    "convinzione": 10,
-   "frase": "Il rialzo BoJ all'1,5% è già sui giornali e lo yen è sceso lo stesso: più probabile un cambio ancora alto, ma oltre 161 il Giappone può intervenire.",
-   "cosa_lo_smentisce": "chiusura settimanale sotto 159,80 (intervento o BoJ più dura del previsto)",
-   "prezzo_venerdi": 161.36,
-   "var_settimana_pct": 0.44
+   "frase": "Il rialzo BoJ era nei prezzi e Ueda non ha dato date: lo yen si è indebolito e il cambio è sopra tutte le medie. Più probabile ancora alto, ma verso 162 il Giappone può intervenire, anche nei mercati sottili di Natale: convinzione minima.",
+   "cosa_lo_smentisce": "chiusura di giovedì 24 sotto 160,50 (intervento o yen che si rafforza dopo Ueda)",
+   "prezzo_venerdi": 161.79,
+   "var_settimana_pct": 0.27
   }
  ],
  "banche": [
@@ -84,7 +84,7 @@
    "tono": "falco",
    "in_parole_semplici": "La Fed ha alzato ancora e dice che nel 2027 alzerà altre due volte: più dura di settembre. Il giorno della decisione Warsh ha calmato i mercati (oro su, dollaro giù), ma dal giorno dopo, col CPI in linea, il dollaro è tornato su e l'oro giù.",
    "cosa_cambia": "Rialzo di 0,25 a 4,00-4,25% (12 voti a 0). Il dot plot vede il tasso al 4,6% a fine 2027 (a settembre 4,1%): altri due rialzi, e 8 membri su 18 ne vedono tre. 2028 al 4,1% (3,9%), lungo periodo 3,4% (3,2%). Inflazione core 2027 alzata al 2,7% (2,5%), crescita 2026 al 2,9% (2,3%).",
-   "nota_prossima": "Prossima decisione il 27 gennaio 2027, senza proiezioni (le prossime a marzo). Rialzo a gennaio all'83% (CME FedWatch l'11 dicembre; 65% una settimana prima). Waller l'11 dicembre: ha votato +0,25 perché il dot plot dava un segnale abbastanza duro; un rialzo a dicembre e uno a gennaio per lui valgono come uno da 0,50. Cook non ha parlato dei tassi; la Casa Bianca va avanti con l'udienza per rimuoverla.",
+   "nota_prossima": "Prossima decisione il 27 gennaio 2027, senza proiezioni (le prossime a marzo). Rialzo a gennaio all'85% (CME FedWatch il 18 dicembre; 80% una settimana prima, 70% un mese prima). Prezzi alla produzione di novembre con il core a +0,4% (atteso +0,2%); mercoledì 23 il PCE di novembre (core atteso +0,2%). Waller l'11 dicembre: ha votato +0,25 perché il dot plot dava un segnale abbastanza duro; un rialzo a dicembre e uno a gennaio per lui valgono come uno da 0,50. Cook non ha parlato dei tassi; la Casa Bianca va avanti con l'udienza per rimuoverla.",
    "prossima_ora_utc": "2027-01-27T19:00:00Z",
    "tasso_num": 4.25,
    "prossima_decisione_utc": "2027-01-27T19:00:00Z"
@@ -98,7 +98,7 @@
    "tono": "falco",
    "in_parole_semplici": "La BCE ha alzato come atteso e vede più inflazione nel 2027 di quanto pensasse a settembre. Però dice che i rischi ora sono più bilanciati e non promette altri rialzi: per molti è l'ultimo. L'euro si è mosso poco.",
    "cosa_cambia": "17 dicembre: rialzo di 0,25, deposito al 2,75% e rifinanziamento al 2,90% (dal 23 dicembre), terzo rialzo dell'anno, come atteso. Nuove proiezioni: inflazione 3,1% nel 2026 e nel 2027 (a settembre 3,0% e 2,5%), 2,3% nel 2028, 2,0% nel 2029; core 2027 al 2,8% (2,6%). Crescita 2026 all'1,1% (0,9%). I rischi sull'inflazione restano al rialzo ma sono «più bilanciati»; nessun impegno sui prossimi passi.",
-   "nota_prossima": "Prossima decisione il 4 febbraio 2027, senza proiezioni (le prossime il 18 marzo). In conferenza Lagarde ha chiesto un approccio misurato: qualche effetto di secondo giro si vede, e il cambio debole è uno dei fattori che spingono l'inflazione. Euro intorno a 1,07, minimo dell'anno a 1,0693 il 16 dicembre.",
+   "nota_prossima": "Prossima decisione il 4 febbraio 2027, senza proiezioni (le prossime il 18 marzo). In conferenza Lagarde ha chiesto un approccio misurato: qualche effetto di secondo giro si vede, e il cambio debole è uno dei fattori che spingono l'inflazione. Euro a 1,0669 venerdì 18, il minimo da marzo 2025; PMI composito di dicembre 51,3 (atteso 52,0).",
    "prossima_ora_utc": "2027-03-18T13:15:00Z",
    "tasso_num": 2.75,
    "prossima_decisione_utc": "2027-02-04T13:15:00Z"
@@ -112,7 +112,7 @@
    "tono": "falco",
    "in_parole_semplici": "La Banca d'Inghilterra ha sorpreso: non ha alzato, per un voto. L'energia è scesa e l'inflazione di novembre (3,6%) è stata più bassa del previsto, quindi il picco atteso scende dal 5% al 4%. Resta pronta ad alzare a febbraio. La sterlina è scesa subito, ma a fine giornata aveva recuperato tutto.",
    "cosa_cambia": "17 dicembre (senza report): tasso fermo al 4% con 5 voti a 4, mentre il mercato dava il rialzo al 4,25% all'80%. Per il rialzo Greene, Lombardelli, Mann e Pill; per fermarsi Bailey, Breeden, Dhingra, Ramsden e Taylor. Il picco dell'inflazione è visto intorno al 4% a metà 2027 (a novembre circa 5%); un rialzo già a febbraio è possibile. Nel report di novembre: tasso alzato al 4% (8 a 1).",
-   "nota_prossima": "Prossima decisione il 4 febbraio 2027, con il nuovo report. Inflazione di novembre 3,6% (attesa 3,7%), servizi 3,7%; salari privati al 3,0%. A inizio dicembre il sondaggio sui mercati vedeva il tasso arrivare al 4,5%. Sterlina tra 1,27 e 1,28, vicino al minimo dell'anno.",
+   "nota_prossima": "Prossima decisione il 4 febbraio 2027, con il nuovo report. Inflazione di novembre 3,6% (attesa 3,7%), servizi 3,7%; salari privati al 3,0%. A inizio dicembre il sondaggio sui mercati vedeva il tasso arrivare al 4,5%. Sterlina a 1,2774 venerdì 18, vicino al minimo dell'anno (1,2723); PMI composito di dicembre 50,5 (atteso 52,8).",
    "prossima_ora_utc": "2027-02-04T12:00:00Z",
    "tasso_num": 4.0,
    "prossima_decisione_utc": "2027-02-04T12:00:00Z"
@@ -124,9 +124,9 @@
    "prossima": "2027-01-22",
    "tasso": "1,50%",
    "tono": "falco",
-   "in_parole_semplici": "La Banca del Giappone ha alzato i tassi all'1,5%, come tutti si aspettavano, e dice che continuerà. Però due membri su nove volevano aspettare e Ueda non ha dato date: per molti il prossimo rialzo arriva verso marzo-aprile. Lo yen si è mosso poco e resta debole, perché i tassi americani sono molto più alti.",
+   "in_parole_semplici": "La Banca del Giappone ha alzato i tassi all'1,5%, come tutti si aspettavano, e dice che continuerà. Però due membri su nove volevano aspettare e Ueda non ha dato date: per molti il prossimo rialzo arriva verso marzo-aprile. Dopo la decisione lo yen si è indebolito (dollaro/yen a 161,8 a fine giornata), perché i tassi americani restano molto più alti.",
    "cosa_cambia": "18 dicembre (senza report): rialzo di 0,25 all'1,5% (dal 21 dicembre), il livello più alto dal 1995, con 7 voti a 2 (Asada e Sato volevano aspettare). La BoJ dice che continuerà ad alzare i tassi: economia e prezzi vanno come nello scenario di ottobre, l'inflazione esclusi i freschi è intorno al 2,5% e salirà «chiaramente sopra il 2%», e c'è il rischio che l'inflazione di fondo vada oltre il 2%. Ueda: nessuna velocità prestabilita, a gennaio si guardano i dati; il cambio ora pesa sull'inflazione più di prima. Nel report di ottobre: inflazione 2027 al 2,6%.",
-   "nota_prossima": "Prossima decisione il 22 gennaio 2027, con l'Outlook Report. Inflazione di novembre: core 2,6% (attesa 2,6%, ottobre 2,2%), generale 2,5%. Yen oltre 160 per dollaro: il governo avverte sugli interventi, ma finora le parole non sono bastate. Sintesi delle opinioni il 28 dicembre.",
+   "nota_prossima": "Prossima decisione il 22 gennaio 2027, con l'Outlook Report. Inflazione di novembre: core 2,6% (attesa 2,6%, ottobre 2,2%), generale 2,5%. Yen oltre 160 per dollaro: il governo avverte sugli interventi, ma finora le parole non sono bastate. Ueda parla giovedì 24 (orario da confermare), inflazione di Tokyo venerdì 25 all'alba (core attesa 3,2%), sintesi delle opinioni lunedì 28 dicembre.",
    "prossima_ora_utc": "2027-01-22T03:00:00Z",
    "tasso_num": 1.5,
    "prossima_decisione_utc": "2027-01-22T03:00:00Z"
@@ -145,63 +145,63 @@
  "cot": [
   {
    "mercato": "XAUUSD",
-   "data": "2026-12-08",
-   "netto": 98851,
-   "var_settimana": 6557,
-   "netto_pct_oi": 28.04,
-   "percentile_3anni": 18,
+   "data": "2026-12-16",
+   "netto": 106910,
+   "var_settimana": 8059,
+   "netto_pct_oi": 29.26,
+   "percentile_3anni": 28,
    "asset_netto": null,
    "asset_percentile_3anni": null
   },
   {
    "mercato": "US100",
-   "data": "2026-12-08",
-   "netto": -2147,
-   "var_settimana": 13102,
-   "netto_pct_oi": -0.69,
-   "percentile_3anni": 95,
-   "asset_netto": 83454,
-   "asset_percentile_3anni": 78
+   "data": "2026-12-16",
+   "netto": 8002,
+   "var_settimana": 10149,
+   "netto_pct_oi": 2.3,
+   "percentile_3anni": 98,
+   "asset_netto": 73379,
+   "asset_percentile_3anni": 44
   },
   {
    "mercato": "US30",
-   "data": "2026-12-08",
-   "netto": 5580,
-   "var_settimana": 3830,
-   "netto_pct_oi": 5.89,
-   "percentile_3anni": 78,
-   "asset_netto": 3001,
-   "asset_percentile_3anni": 28
+   "data": "2026-12-16",
+   "netto": 6246,
+   "var_settimana": 666,
+   "netto_pct_oi": 5.95,
+   "percentile_3anni": 81,
+   "asset_netto": 1706,
+   "asset_percentile_3anni": 18
   },
   {
    "mercato": "EURUSD",
-   "data": "2026-12-08",
-   "netto": -81580,
-   "var_settimana": -18879,
-   "netto_pct_oi": -8.95,
+   "data": "2026-12-16",
+   "netto": -79224,
+   "var_settimana": 2356,
+   "netto_pct_oi": -9.36,
    "percentile_3anni": 1,
-   "asset_netto": 241488,
-   "asset_percentile_3anni": 29
+   "asset_netto": 241819,
+   "asset_percentile_3anni": 30
   },
   {
    "mercato": "GBPUSD",
-   "data": "2026-12-08",
-   "netto": 7144,
-   "var_settimana": -13549,
-   "netto_pct_oi": 2.22,
-   "percentile_3anni": 7,
-   "asset_netto": -57908,
-   "asset_percentile_3anni": 55
+   "data": "2026-12-16",
+   "netto": 5188,
+   "var_settimana": -1956,
+   "netto_pct_oi": 2.1,
+   "percentile_3anni": 6,
+   "asset_netto": -36213,
+   "asset_percentile_3anni": 71
   },
   {
    "mercato": "USDJPY",
-   "data": "2026-12-08",
-   "netto": 644,
-   "var_settimana": -24868,
-   "netto_pct_oi": 0.14,
-   "percentile_3anni": 16,
-   "asset_netto": 28857,
-   "asset_percentile_3anni": 72
+   "data": "2026-12-16",
+   "netto": 27749,
+   "var_settimana": 27105,
+   "netto_pct_oi": 7.43,
+   "percentile_3anni": 37,
+   "asset_netto": 32872,
+   "asset_percentile_3anni": 73
   }
  ],
  "conferma_grafico": [
@@ -210,7 +210,7 @@
    "mercato": "XAUUSD",
    "atteso": "giù",
    "prima_settimana_pct": -1.71,
-   "da_allora_pct": -1.71,
+   "da_allora_pct": -3.65,
    "dal": "2026-12-04",
    "esito": "conferma"
   },
@@ -219,16 +219,16 @@
    "mercato": "US100",
    "atteso": "giù",
    "prima_settimana_pct": -2.17,
-   "da_allora_pct": -2.17,
+   "da_allora_pct": 3.46,
    "dal": "2026-12-04",
-   "esito": "conferma"
+   "esito": "smentisce"
   },
   {
    "banca": "Fed",
    "mercato": "US30",
    "atteso": "giù",
    "prima_settimana_pct": -3.48,
-   "da_allora_pct": -3.48,
+   "da_allora_pct": -2.34,
    "dal": "2026-12-04",
    "esito": "conferma"
   },
@@ -237,16 +237,16 @@
    "mercato": "EURUSD",
    "atteso": "giù",
    "prima_settimana_pct": -0.41,
-   "da_allora_pct": -0.41,
+   "da_allora_pct": -1.47,
    "dal": "2026-12-04",
-   "esito": "neutro"
+   "esito": "conferma"
   },
   {
    "banca": "Fed",
    "mercato": "GBPUSD",
    "atteso": "giù",
    "prima_settimana_pct": -0.55,
-   "da_allora_pct": -0.55,
+   "da_allora_pct": -1.64,
    "dal": "2026-12-04",
    "esito": "conferma"
   },
@@ -255,25 +255,25 @@
    "mercato": "USDJPY",
    "atteso": "su",
    "prima_settimana_pct": 0.44,
-   "da_allora_pct": 0.44,
+   "da_allora_pct": 0.7,
    "dal": "2026-12-04",
-   "esito": "neutro"
+   "esito": "conferma"
   },
   {
    "banca": "BCE",
    "mercato": "EURUSD",
    "atteso": "su",
-   "prima_settimana_pct": null,
-   "da_allora_pct": 0.0,
+   "prima_settimana_pct": -1.07,
+   "da_allora_pct": -1.07,
    "dal": "2026-12-11",
-   "esito": "neutro"
+   "esito": "smentisce"
   },
   {
    "banca": "BoE",
    "mercato": "GBPUSD",
    "atteso": "su",
    "prima_settimana_pct": -0.2,
-   "da_allora_pct": -3.6,
+   "da_allora_pct": -4.66,
    "dal": "2026-10-30",
    "esito": "smentisce"
   },
@@ -281,8 +281,8 @@
    "banca": "BoJ",
    "mercato": "USDJPY",
    "atteso": "giù",
-   "prima_settimana_pct": null,
-   "da_allora_pct": 0.0,
+   "prima_settimana_pct": 0.27,
+   "da_allora_pct": 0.27,
    "dal": "2026-12-11",
    "esito": "neutro"
   }
@@ -309,10 +309,6 @@
  "regola_conferma": "atteso = tono (falco +1, colomba -1) x effetto_falco; dal venerdi' prima della decisione all'ultimo prezzo: almeno +0,5% nel verso atteso = conferma, almeno -0,5% = smentisce, altrimenti neutro",
  "prezzi_settimanali": {
   "XAUUSD": [
-   [
-    "2026-05-22",
-    4508.22
-   ],
    [
     "2026-05-29",
     4545.6
@@ -428,13 +424,13 @@
    [
     "2026-12-11",
     3743.9
+   ],
+   [
+    "2026-12-18",
+    3669.9
    ]
   ],
   "US100": [
-   [
-    "2026-05-22",
-    29481.64
-   ],
    [
     "2026-05-29",
     30333.18
@@ -550,13 +546,13 @@
    [
     "2026-12-11",
     26312.85
+   ],
+   [
+    "2026-12-18",
+    27826.76
    ]
   ],
   "US30": [
-   [
-    "2026-05-22",
-    50579.7
-   ],
    [
     "2026-05-29",
     51032.46
@@ -672,13 +668,13 @@
    [
     "2026-12-11",
     48993.88
+   ],
+   [
+    "2026-12-18",
+    49574.63
    ]
   ],
   "EURUSD": [
-   [
-    "2026-05-22",
-    1.1603
-   ],
    [
     "2026-05-29",
     1.1679
@@ -794,13 +790,13 @@
    [
     "2026-12-11",
     1.0784
+   ],
+   [
+    "2026-12-18",
+    1.0669
    ]
   ],
   "GBPUSD": [
-   [
-    "2026-05-22",
-    1.3439
-   ],
    [
     "2026-05-29",
     1.3476
@@ -916,13 +912,13 @@
    [
     "2026-12-11",
     1.2916
+   ],
+   [
+    "2026-12-18",
+    1.2774
    ]
   ],
   "USDJPY": [
-   [
-    "2026-05-22",
-    159.2
-   ],
    [
     "2026-05-29",
     159.23
@@ -1038,162 +1034,85 @@
    [
     "2026-12-11",
     161.36
+   ],
+   [
+    "2026-12-18",
+    161.79
    ]
   ]
  },
  "calendario": [
   {
-   "quando": "2026-12-13T23:50:00Z",
-   "evento": "Tankan della BoJ (4° trimestre)",
+   "quando": "2026-12-22T15:00:00Z",
+   "evento": "Fiducia dei consumatori USA (Conference Board, dicembre)",
    "impatto": "medio",
-   "previsione": "",
-   "precedente": "",
-   "perche": "fiducia delle grandi aziende, l'ultimo grande dato prima della BoJ: sopra le attese = rialzo del 18 ancora più sicuro, yen su; sotto = qualche dubbio, yen giù",
-   "mercati": "USDJPY"
-  },
-  {
-   "quando": "2026-12-14T21:05:00Z",
-   "evento": "Conti di Oracle",
-   "impatto": "medio",
-   "previsione": "",
-   "precedente": "",
-   "perche": "grande cliente dei chip per l'IA e dei data center: conta cosa dice sulla spesa del 2027 (conference call alle 23 italiane)",
-   "mercati": "US100"
-  },
-  {
-   "quando": "2026-12-15T00:55:00Z",
-   "evento": "Giorno gotobi, fixing di Tokyo (9:55)",
-   "impatto": "basso",
-   "previsione": "",
-   "precedente": "",
-   "perche": "nello studio indici il cambio tende a scendere fino alle 10:20 di Tokyo",
-   "mercati": "USDJPY"
-  },
-  {
-   "quando": "2026-12-15T07:00:00Z",
-   "evento": "Lavoro inglese: disoccupazione e salari",
-   "impatto": "medio",
-   "previsione": "disoccupazione 4,6%; salari 3,4%",
-   "precedente": "4,6%; 3,6%",
-   "perche": "salari sopra le attese = BoE più dura, sterlina su; in linea o sotto = conferma il rallentamento, sterlina giù",
-   "mercati": "GBPUSD"
-  },
-  {
-   "quando": "2026-12-15T13:30:00Z",
-   "evento": "Prezzi alla produzione USA (PPI novembre)",
-   "impatto": "medio",
-   "previsione": "-0,2% sul mese; core +0,2%",
-   "precedente": "+0,3%; core +0,3%",
-   "perche": "sopra le attese = rialzo Fed a gennaio ancora più sicuro, dollaro su e oro giù; in linea = poco effetto (nello studio, dopo un PPI in linea il primo scatto dell'oro non dà niente da vendere); sotto = sollievo, oro e borse su",
+   "previsione": "101,6",
+   "precedente": "103,3",
+   "perche": "sopra le attese = consumi che tengono, Fed più dura, dollaro su; in linea = poco effetto; sotto = economia che rallenta, rendimenti giù e oro su. Di solito muove poco",
    "mercati": "XAUUSD US100 US30 EURUSD GBPUSD USDJPY"
   },
   {
-   "quando": "2026-12-16T07:00:00Z",
-   "evento": "Inflazione inglese (CPI novembre)",
-   "impatto": "alto",
-   "previsione": "3,7% annuo",
-   "precedente": "3,6%",
-   "perche": "uscito SOTTO: 3,6% (atteso 3,7%), servizi 3,7%; il giorno dopo la BoE si è fermata. Scenari scritti prima: sopra le attese = BoE più dura anche dopo dicembre, sterlina su; in linea = rialzo di giovedì confermato, nessuna spinta; sotto = sterlina giù",
-   "mercati": "GBPUSD"
-  },
-  {
-   "quando": "2026-12-16T08:15:00Z",
-   "evento": "PMI europei e inglese (prime stime di dicembre)",
-   "impatto": "medio",
-   "previsione": "",
-   "precedente": "",
-   "perche": "Francia alle 9:15, Germania e area euro dalle 9:30, Regno Unito alle 10:30 (ora italiana): dicono come va l'economia prima di BCE e BoE",
-   "mercati": "EURUSD GBPUSD"
-  },
-  {
-   "quando": "2026-12-16T13:30:00Z",
-   "evento": "Vendite al dettaglio USA (novembre)",
-   "impatto": "medio",
-   "previsione": "0,0%; senza auto -0,1%",
-   "precedente": "+0,2%; senza auto +0,6%",
-   "perche": "sopra le attese = consumi forti, Fed più dura, dollaro su; in linea = poco effetto; sotto = economia che rallenta, rendimenti giù e oro su",
-   "mercati": "XAUUSD US100 US30 EURUSD GBPUSD USDJPY"
-  },
-  {
-   "quando": "2026-12-17T12:00:00Z",
-   "evento": "BoE: decisione sui tassi (senza report)",
-   "impatto": "alto",
-   "previsione": "4,25% (voti 8-0-1)",
-   "precedente": "4,00%",
-   "perche": "uscito PIÙ COLOMBA: tasso fermo al 4% con 5 voti a 4 (quattro per il rialzo), rialzo possibile a febbraio; sterlina -0,4% in 5 minuti, recuperata tutta entro sera. Scenari scritti prima: in linea = rialzo già nei prezzi, conta il voto e cosa dice dei prossimi; più falco (voti per +0,50 o promessa di altri rialzi) = sterlina su; più colomba (voti per fermarsi) = sterlina giù. Sulla sterlina la BoE muove circa 3 volte un'ora normale",
-   "mercati": "GBPUSD"
-  },
-  {
-   "quando": "2026-12-17T13:15:00Z",
-   "evento": "BCE: decisione sui tassi e nuove proiezioni",
-   "impatto": "alto",
-   "previsione": "deposito 2,75%",
-   "precedente": "2,50%",
-   "perche": "uscito IN LINEA: deposito al 2,75%, inflazione 2027 alzata al 3,1% ma rischi «più bilanciati» e nessun impegno; euro quasi fermo. Scenari scritti prima: in linea = rialzo nei prezzi, conta se dice che è l'ultimo; più falco (porta aperta a marzo, proiezioni più alte) = euro su, con i fondi cortissimi anche forte; più colomba (ultimo rialzo) = euro giù. Conferenza alle 14:45 italiane",
-   "mercati": "EURUSD"
-  },
-  {
-   "quando": "2026-12-17T13:30:00Z",
-   "evento": "Sussidi di disoccupazione e Fed di Filadelfia (USA)",
+   "quando": "2026-12-22T23:50:00Z",
+   "evento": "BoJ: verbale della riunione di ottobre",
    "impatto": "basso",
    "previsione": "",
-   "precedente": "Filadelfia 6,3",
-   "perche": "stessa ora della BCE: i movimenti sui cambi si sommano",
-   "mercati": "XAUUSD US100 US30 EURUSD GBPUSD USDJPY"
-  },
-  {
-   "quando": "2026-12-17T21:05:00Z",
-   "evento": "Conti di Micron",
-   "impatto": "medio",
-   "previsione": "",
    "precedente": "",
-   "perche": "memorie per l'IA: dopo il -7% di Intel e AMD giovedì scorso, dicono se la domanda tiene",
-   "mercati": "US100"
-  },
-  {
-   "quando": "2026-12-17T23:30:00Z",
-   "evento": "Inflazione Giappone (novembre)",
-   "impatto": "medio",
-   "previsione": "core 2,6%",
-   "precedente": "core 2,2%",
-   "perche": "uscito IN LINEA: core 2,6% (atteso 2,6%), generale 2,5%; il rialzo della BoJ era confermato. Scenario scritto prima: poche ore prima della BoJ, sopra le attese = rialzo più sicuro e altri in vista, yen su",
+   "perche": "riunione vecchia: dopo il rialzo del 18 conta poco",
    "mercati": "USDJPY"
   },
   {
-   "quando": "2026-12-18T03:00:00Z",
-   "evento": "BoJ: decisione sui tassi (senza report)",
+   "quando": "2026-12-23T13:30:00Z",
+   "evento": "PCE di novembre (l'inflazione che guarda la Fed)",
    "impatto": "alto",
-   "previsione": "1,50%",
-   "precedente": "1,25%",
-   "perche": "uscito IN LINEA: rialzo all'1,5% alle 3:53 italiane con 7 voti a 2 (due per aspettare), «continuerà ad alzare» ma Ueda senza date; USDJPY +0,16% in 5 minuti, poi 160,75 durante la conferenza e di nuovo 161,1-161,3. Scenari scritti prima: in linea = rialzo già scritto da Kyodo, conta cosa dice Ueda dei prossimi (conferenza alle 7:30 italiane); più falco (altri rialzi presto) = yen su; più colomba (pausa lunga) = yen giù e rischio di intervento. Sullo yen la BoJ muove circa 3 volte un'ora normale",
+   "previsione": "core +0,2% sul mese; generale 0,0%",
+   "precedente": "core +0,3%; generale +0,3%",
+   "perche": "sopra le attese (core 0,3% o più) = rialzo Fed a gennaio quasi sicuro, dollaro su, oro e borse giù; in linea = poco effetto (nello studio, dopo un PCE in linea il primo scatto dell'oro non dà niente da vendere); sotto (0,1%) = sollievo, oro e borse su, dollaro giù. Il PPI forte (core +0,4%) fa pendere il rischio verso 0,3. Sull'oro il PCE muove meno di CPI e NFP",
+   "mercati": "XAUUSD US100 US30 EURUSD GBPUSD USDJPY"
+  },
+  {
+   "quando": "2026-12-23T13:30:00Z",
+   "evento": "PIL USA del 3° trimestre (terza stima) e ordini di beni durevoli",
+   "impatto": "medio",
+   "previsione": "PIL 4,3%; durevoli -0,5%",
+   "precedente": "4,3%; +0,2%",
+   "perche": "stessa ora del PCE, che conta di più: un PIL rivisto molto sopra = Fed più dura, dollaro su",
+   "mercati": "XAUUSD US100 US30 EURUSD GBPUSD USDJPY"
+  },
+  {
+   "quando": "2026-12-24T01:05:00Z",
+   "evento": "Ueda (BoJ) parla (orario da confermare)",
+   "impatto": "alto",
+   "previsione": "",
+   "precedente": "",
+   "perche": "il primo discorso dopo il rialzo: se fa capire che il prossimo arriva presto (gennaio-marzo) = yen su; se resta vago = yen ancora debole",
    "mercati": "USDJPY"
   },
   {
-   "quando": "2026-12-18T07:00:00Z",
-   "evento": "Vendite al dettaglio inglesi (novembre)",
+   "quando": "2026-12-24T18:00:00Z",
+   "evento": "Vigilia di Natale: Wall Street chiude alle 13 di New York, Germania chiusa",
    "impatto": "basso",
-   "previsione": "-0,2%",
-   "precedente": "+0,7%",
-   "perche": "il giorno dopo la BoE",
-   "mercati": "GBPUSD"
-  },
-  {
-   "quando": "2026-12-18T14:30:00Z",
-   "evento": "Scadenze trimestrali di future e opzioni",
-   "impatto": "medio",
    "previsione": "",
    "precedente": "",
-   "perche": "scadono insieme i contratti di dicembre su indici e azioni: volumi alti e movimenti che possono girare a fine giornata",
-   "mercati": "US100 US30"
+   "perche": "volumi bassi, i movimenti possono essere esagerati in tutti e due i versi; la pagella della settimana si chiude con questi prezzi",
+   "mercati": "XAUUSD US100 US30 EURUSD GBPUSD USDJPY"
   },
   {
-   "quando": "2026-12-18T15:00:00Z",
-   "evento": "Fiducia dei consumatori USA (Michigan, finale)",
+   "quando": "2026-12-24T23:30:00Z",
+   "evento": "Inflazione di Tokyo (dicembre)",
+   "impatto": "medio",
+   "previsione": "core 3,2%",
+   "precedente": "2,9%",
+   "perche": "anticipa l'inflazione giapponese: sopra le attese = altri rialzi BoJ più vicini, yen su; in linea = poco effetto; sotto = yen giù",
+   "mercati": "USDJPY"
+  },
+  {
+   "quando": "2026-12-25T00:55:00Z",
+   "evento": "Natale (mercati USA ed europei chiusi); gotobi a Tokyo, fixing alle 9:55",
    "impatto": "basso",
-   "previsione": "55,8",
-   "precedente": "55,7",
-   "perche": "conta l'inflazione attesa dalle famiglie (3,5% a novembre)",
-   "mercati": "XAUUSD US100 US30 EURUSD GBPUSD USDJPY"
+   "previsione": "",
+   "precedente": "",
+   "perche": "Tokyo è aperta ma con pochissimi scambi; nello studio indici il cambio tende a scendere fino alle 10:20 di Tokyo",
+   "mercati": "USDJPY"
   }
  ],
  "peso_forex": {
@@ -1209,15 +1128,15 @@
   "dopo_le_banche": "dopo Fed, BCE, BoE e BoJ verso e convinzione restano quelli del venerdi' fino alla lettura nuova"
  },
  "forza_valute": {
-  "data": "2026-12-14",
+  "data": "2026-12-17",
   "peso_nel_bot": 0,
-  "riga": "JPY neutra +22 | USD neutra +14 | EUR neutra -17 | GBP neutra -18",
-  "forte_contro_debole": "JPY contro GBP",
-  "oro_verso": "neutro",
-  "punteggio_usd": 14,
-  "punteggio_eur": -17,
-  "punteggio_gbp": -18,
-  "punteggio_jpy": 22,
+  "riga": "USD forte +59 | JPY forte +54 | EUR neutra -4 | GBP debole -100",
+  "forte_contro_debole": "USD contro GBP",
+  "oro_verso": "giu",
+  "punteggio_usd": 59,
+  "punteggio_eur": -4,
+  "punteggio_gbp": -100,
+  "punteggio_jpy": 54,
   "verso_eur_usd": "giu",
   "verso_gbp_usd": "giu",
   "verso_usd_jpy": "neutro",
