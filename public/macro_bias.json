@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-18T23:53:24Z",
+ "timestamp_utc": "2026-12-19T00:02:35Z",
  "bias": -0.055,
  "confidence": 0.027,
  "regime": "moderatamente favorevole",
@@ -17,7 +17,7 @@
  "risk_multiplier": 1.0,
  "halt_trading": false,
  "halt_reason": "",
- "data_age_days": 0,
+ "data_age_days": 1,
  "pre_news": [],
  "upcoming_events": [],
  "fonti": {
@@ -25,14 +25,14 @@
   "dollar_broad": "FRED",
   "nominal_2y": "FRED",
   "breakeven_10y": "FRED",
-  "vix": "FRED",
+  "vix": "CBOE",
   "cot": "CFTC",
   "calendario": "ForexFactory"
  },
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
-  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
+  "notizie banche centrali: 429 Client Error: Too Many Requests for url: https://news.go",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -82,7 +82,7 @@
    },
    "oro_futures": {
     "ultimo": 3675.1,
-    "ora": "2026-12-18T18:00:33.000-0500",
+    "ora": "2026-12-18T18:43:24.000-0500",
     "unita_variazioni": "%",
     "var_1h": 0.0,
     "var_4h": 0.101,
@@ -90,7 +90,7 @@
    },
    "argento": {
     "ultimo": 43.105,
-    "ora": "2026-12-18T18:00:22.000-0500",
+    "ora": "2026-12-18T18:43:24.000-0500",
     "unita_variazioni": "%",
     "var_1h": 0.0,
     "var_4h": 0.233,
@@ -98,7 +98,7 @@
    },
    "petrolio_wti": {
     "ultimo": 81.6,
-    "ora": "2026-12-18T18:00:40.000-0500",
+    "ora": "2026-12-18T18:43:24.000-0500",
     "unita_variazioni": "%",
     "var_1h": 0.0,
     "var_4h": 0.493,
@@ -106,7 +106,7 @@
    },
    "rame": {
     "ultimo": 5.4665,
-    "ora": "2026-12-18T18:00:22.000-0500",
+    "ora": "2026-12-18T18:43:24.000-0500",
     "unita_variazioni": "%",
     "var_1h": 0.0,
     "var_4h": 0.156,
@@ -134,8 +134,8 @@
   },
   "etf": {
    "gld_tonnellate_stimate": 1020.1,
-   "data": "2026-12-18",
-   "giorni_di_storico": 40,
+   "data": "2026-12-19",
+   "giorni_di_storico": 41,
    "nota": "stima: azioni in circolazione x prezzo GLD / prezzo oro",
    "flusso_5g_t": -4.7,
    "flusso_20g_t": -19.3,
@@ -316,44 +316,12 @@
    "flusso_z": 0.54,
    "punteggio_flusso": 0.346
   },
-  "banche_centrali": {
-   "titoli_45g": [
-    {
-     "titolo": "World Gold Council: Global central bank gold buying momentum continued in October, with China emerging as the largest buyer. - Moomoo",
-     "data": "2026-12-17"
-    },
-    {
-     "titolo": "Central bank gold buying marches on in October | Post by Marissa Salim | Insights - World Gold Council",
-     "data": "2026-12-03"
-    },
-    {
-     "titolo": "China, Poland central banks lead purchases of gold even as nations offload reserves - South China Morning Post",
-     "data": "2026-12-18"
-    },
-    {
-     "titolo": "In rare move, Australia's central bank pares gold reserves as others buy - Miami Herald",
-     "data": "2026-12-15"
-    },
-    {
-     "titolo": "China extends gold-buying streak to 25 months as central bank demand remains strong - Kitco",
-     "data": "2026-12-07"
-    },
-    {
-     "titolo": "Australia Sells Nearly Half Its Gold Reserves In Strategic Shift - Forbes Middle East",
-     "data": "2026-12-15"
-    },
-    {
-     "titolo": "China Buys the Dips in Gold to Overtake France and Italy in Central Bank Reserves | Gold News - BullionVault",
-     "data": "2026-12-07"
-    },
-    {
-     "titolo": "China’s Central Bank Buys Gold for 25th Straight Month in November - Yicai Global",
-     "data": "2026-12-08"
-    }
-   ],
-   "pboc_mesi_di_acquisti": 25,
-   "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
-   "nota": "regime di fondo, mensile: informativo"
+  "geopolitica": {
+   "intensita_24h": 1.9708,
+   "media_30g": 2.682,
+   "z": -1.4,
+   "allarme": false,
+   "punteggio": 0.0
   },
   "sintesi": "tagli Fed prezzati in calo; ETF GLD -19 t in 20 giorni"
  },
@@ -361,7 +329,7 @@
   "peso_nel_bias": 0,
   "settimana": "21-24 dicembre 2026",
   "scritto_il": "2026-12-18",
-  "eta_giorni": 0,
+  "eta_giorni": 1,
   "vecchio": false,
   "mercati": {
    "XAUUSD": {
