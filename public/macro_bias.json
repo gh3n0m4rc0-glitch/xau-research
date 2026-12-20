@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-20T02:17:05Z",
+ "timestamp_utc": "2026-12-20T02:31:34Z",
  "bias": -0.055,
  "confidence": 0.027,
  "regime": "moderatamente favorevole",
@@ -32,8 +32,6 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
-  "TreasuryDirect aste: HTTPSConnectionPool(host='www.treasurydirect.gov', port=443): Max retries exceed",
-  "TreasuryDirect prossime aste: HTTPSConnectionPool(host='www.treasurydirect.gov', port=443): Max retries exceed",
   "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
@@ -165,6 +163,38 @@
    "tagli_prezzati_1y": -2.4,
    "variazione_20g_1y": -0.48,
    "punteggio": -0.31
+  },
+  "aste_tesoro": {
+   "ultime": [
+    {
+     "titolo": "10-Year",
+     "data": "2026-12-08",
+     "bid_to_cover": 2.64,
+     "quota_dealer": 0.04,
+     "high_meno_mediano": 0.047,
+     "debolezza_z": -0.67,
+     "giudizio": "normale"
+    },
+    {
+     "titolo": "20-Year",
+     "data": "2026-11-18",
+     "bid_to_cover": 2.63,
+     "quota_dealer": 0.129,
+     "high_meno_mediano": 0.045,
+     "debolezza_z": 0.15,
+     "giudizio": "normale"
+    },
+    {
+     "titolo": "30-Year",
+     "data": "2026-12-10",
+     "bid_to_cover": 2.57,
+     "quota_dealer": 0.081,
+     "high_meno_mediano": 0.065,
+     "debolezza_z": -0.72,
+     "giudizio": "normale"
+    }
+   ],
+   "prossime": []
   },
   "fed": {
    "comunicati": [
