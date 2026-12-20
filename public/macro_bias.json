@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-19T23:46:29Z",
+ "timestamp_utc": "2026-12-20T00:02:03Z",
  "bias": -0.061,
  "confidence": 0.027,
  "regime": "moderatamente favorevole",
@@ -17,7 +17,7 @@
  "risk_multiplier": 1.0,
  "halt_trading": false,
  "halt_reason": "",
- "data_age_days": 1,
+ "data_age_days": 2,
  "pre_news": [],
  "upcoming_events": [],
  "fonti": {
@@ -36,8 +36,7 @@
  "fonti_extra_mancanti": [
   "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
-  "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato",
-  "terminale COT: CFTC risponde 503"
+  "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
  "extra": {
   "peso_nel_bias": 0,
@@ -137,12 +136,12 @@
   },
   "etf": {
    "gld_tonnellate_stimate": 1020.1,
-   "data": "2026-12-19",
-   "giorni_di_storico": 41,
+   "data": "2026-12-20",
+   "giorni_di_storico": 42,
    "nota": "stima: azioni in circolazione x prezzo GLD / prezzo oro",
-   "flusso_5g_t": -4.7,
-   "flusso_20g_t": -19.3,
-   "punteggio": -0.648
+   "flusso_5g_t": -3.4,
+   "flusso_20g_t": -6.6,
+   "punteggio": -0.258
   },
   "nowcast_inflazione": {
    "fonte": "Cleveland Fed",
@@ -322,13 +321,13 @@
    "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
   },
-  "sintesi": "tagli Fed prezzati in calo; ETF GLD -19 t in 20 giorni"
+  "sintesi": "tagli Fed prezzati in calo"
  },
  "terminale": {
   "peso_nel_bias": 0,
   "settimana": "21-24 dicembre 2026",
   "scritto_il": "2026-12-18",
-  "eta_giorni": 1,
+  "eta_giorni": 2,
   "vecchio": false,
   "mercati": {
    "XAUUSD": {
@@ -683,6 +682,6 @@
  },
  "news_giudicate": false,
  "fonti_mancanti_testo": "posizionamento COT",
- "extra_sintesi": "Terminale: oro ribassista 25/100 | tagli Fed prezzati in calo; ETF GLD -19 t in 20 giorni",
+ "extra_sintesi": "Terminale: oro ribassista 25/100 | tagli Fed prezzati in calo",
  "ultimo_dato": ""
 }
