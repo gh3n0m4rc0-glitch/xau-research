@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-20T23:31:48Z",
+ "timestamp_utc": "2026-12-20T23:46:36Z",
  "bias": -0.055,
  "confidence": 0.027,
  "regime": "moderatamente favorevole",
@@ -32,7 +32,7 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
-  "GDELT: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (rea",
+  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -41,36 +41,36 @@
   "nota": "informazioni in prova: non cambiano il bias finche' non le confermi",
   "intraday": {
    "tasso_reale_10y": {
-    "ultimo": 2.841,
-    "ora": "2026-12-20T18:30:34.000-0500",
-    "unita_variazioni": "pb",
-    "var_1h": 0.2,
-    "var_4h": 0.2,
-    "var_24h": 0.2
-   },
-   "tasso_10y": {
-    "ultimo": 4.979,
-    "ora": "2026-12-18",
-    "unita_variazioni": "pb",
-    "var_1h": -0.6,
-    "var_4h": -0.6,
-    "var_24h": 0.0
-   },
-   "tasso_2y": {
-    "ultimo": 4.82,
-    "ora": "2026-12-20T18:30:48.000-0500",
+    "ultimo": 2.837,
+    "ora": "2026-12-20T18:45:25.000-0500",
     "unita_variazioni": "pb",
     "var_1h": -0.2,
     "var_4h": -0.2,
-    "var_24h": 0.3
+    "var_24h": -0.2
+   },
+   "tasso_10y": {
+    "ultimo": 4.983,
+    "ora": "2026-12-20T18:45:15.000-0500",
+    "unita_variazioni": "pb",
+    "var_1h": -0.2,
+    "var_4h": -0.2,
+    "var_24h": 0.4
+   },
+   "tasso_2y": {
+    "ultimo": 4.818,
+    "ora": "2026-12-20T18:44:22.000-0500",
+    "unita_variazioni": "pb",
+    "var_1h": -0.4,
+    "var_4h": -0.4,
+    "var_24h": 0.1
    },
    "dollaro_dxy": {
-    "ultimo": 106.375,
-    "ora": "2026-12-20T18:30:50.000-0500",
+    "ultimo": 106.342,
+    "ora": "2026-12-20T18:45:57.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.062,
-    "var_4h": -0.062,
-    "var_24h": 0.078
+    "var_1h": -0.093,
+    "var_4h": -0.093,
+    "var_24h": 0.047
    },
    "vix": {
     "ultimo": 17.39,
@@ -81,36 +81,36 @@
     "var_24h": -2.99
    },
    "oro_futures": {
-    "ultimo": 3684.7,
-    "ora": "2026-12-20T18:20:46.000-0500",
+    "ultimo": 3685.0,
+    "ora": "2026-12-20T18:35:54.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.185,
-    "var_4h": 0.185,
-    "var_24h": 0.185
+    "var_1h": 0.193,
+    "var_4h": 0.193,
+    "var_24h": 0.193
    },
    "argento": {
-    "ultimo": 43.485,
-    "ora": "2026-12-20T18:20:06.000-0500",
+    "ultimo": 43.475,
+    "ora": "2026-12-20T18:35:48.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.802,
-    "var_4h": 0.802,
-    "var_24h": 0.802
+    "var_1h": 0.779,
+    "var_4h": 0.779,
+    "var_24h": 0.779
    },
    "petrolio_wti": {
     "ultimo": 81.58,
-    "ora": "2026-12-20T18:20:11.000-0500",
+    "ora": "2026-12-20T18:22:52.000-0500",
     "unita_variazioni": "%",
     "var_1h": 0.406,
     "var_4h": 0.406,
     "var_24h": 0.406
    },
    "rame": {
-    "ultimo": 5.488,
-    "ora": "2026-12-20T18:20:42.000-0500",
+    "ultimo": 5.4855,
+    "ora": "2026-12-20T18:35:02.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.697,
-    "var_4h": 0.697,
-    "var_24h": 0.697
+    "var_1h": 0.651,
+    "var_4h": 0.651,
+    "var_24h": 0.651
    },
    "gld": {
     "ultimo": 333.99,
@@ -128,18 +128,18 @@
     "var_4h": 0.0,
     "var_24h": 0.0
    },
-   "punteggio_4h": 0.089,
-   "punteggio_24h": -0.125,
-   "rapporto_oro_argento": 84.73
+   "punteggio_4h": 0.145,
+   "punteggio_24h": -0.091,
+   "rapporto_oro_argento": 84.76
   },
   "etf": {
-   "gld_tonnellate_stimate": 1017.5,
+   "gld_tonnellate_stimate": 1017.4,
    "data": "2026-12-20",
    "giorni_di_storico": 42,
    "nota": "stima: azioni in circolazione x prezzo GLD / prezzo oro",
-   "flusso_5g_t": -6.1,
-   "flusso_20g_t": -9.3,
-   "punteggio": -0.356
+   "flusso_5g_t": -6.2,
+   "flusso_20g_t": -9.4,
+   "punteggio": -0.359
   },
   "nowcast_inflazione": {
    "fonte": "Cleveland Fed",
