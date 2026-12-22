@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-22T04:46:36Z",
+ "timestamp_utc": "2026-12-22T05:02:00Z",
  "bias": -0.025,
  "confidence": 0.012,
  "regime": "moderatamente favorevole",
@@ -46,11 +46,9 @@
   "breakeven_10y": "FRED",
   "vix": "FRED",
   "cot": "CFTC",
-  "calendario": "MANCA (uso l'ultimo file)"
+  "calendario": "ForexFactory"
  },
- "fonti_mancanti": [
-  "calendario"
- ],
+ "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
   "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
@@ -62,76 +60,76 @@
   "nota": "informazioni in prova: non cambiano il bias finche' non le confermi",
   "intraday": {
    "tasso_reale_10y": {
-    "ultimo": 2.86,
-    "ora": "2026-12-21T23:42:43.000-0500",
+    "ultimo": 2.862,
+    "ora": "2026-12-22T00:00:31.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 0.1,
-    "var_4h": -0.3,
-    "var_24h": -0.1
+    "var_1h": 0.4,
+    "var_4h": 0.1,
+    "var_24h": 0.1
    },
    "tasso_10y": {
-    "ultimo": 5.013,
-    "ora": "2026-12-21T23:41:18.000-0500",
+    "ultimo": 5.016,
+    "ora": "2026-12-22T00:00:27.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 0.2,
-    "var_4h": -0.7,
-    "var_24h": 0.4
+    "var_1h": 0.5,
+    "var_4h": 0.3,
+    "var_24h": 0.7
    },
    "tasso_2y": {
-    "ultimo": 4.856,
-    "ora": "2026-12-21T23:45:16.000-0500",
+    "ultimo": 4.858,
+    "ora": "2026-12-21T23:59:43.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": -0.2,
-    "var_4h": -0.2,
-    "var_24h": 0.4
+    "var_1h": 0.2,
+    "var_4h": 0.4,
+    "var_24h": 0.6
    },
    "dollaro_dxy": {
-    "ultimo": 106.255,
-    "ora": "2026-12-21T23:45:48.000-0500",
+    "ultimo": 106.254,
+    "ora": "2026-12-22T00:01:06.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.024,
-    "var_4h": 0.093,
-    "var_24h": 0.093
+    "var_1h": -0.029,
+    "var_4h": 0.077,
+    "var_24h": 0.092
    },
    "vix": {
     "ultimo": 17.0,
-    "ora": "2026-12-21T16:15:01.000-0500",
+    "ora": "2026-12-21",
     "unita_variazioni": "punti",
     "var_1h": 0.0,
     "var_4h": 0.0,
     "var_24h": -0.39
    },
    "oro_futures": {
-    "ultimo": 3611.1,
-    "ora": "2026-12-21T23:35:45.000-0500",
+    "ultimo": 3616.0,
+    "ora": "2026-12-21",
     "unita_variazioni": "%",
-    "var_1h": -0.759,
-    "var_4h": -0.769,
-    "var_24h": -0.682
+    "var_1h": -0.58,
+    "var_4h": -0.432,
+    "var_24h": -0.547
    },
    "argento": {
-    "ultimo": 41.725,
-    "ora": "2026-12-21T23:35:32.000-0500",
+    "ultimo": 41.77,
+    "ora": "2026-12-21",
     "unita_variazioni": "%",
-    "var_1h": -0.997,
-    "var_4h": -1.615,
-    "var_24h": -1.373
+    "var_1h": -0.866,
+    "var_4h": -1.276,
+    "var_24h": -1.267
    },
    "petrolio_wti": {
-    "ultimo": 81.5,
-    "ora": "2026-12-21T23:35:43.000-0500",
+    "ultimo": 81.45,
+    "ora": "2026-12-21",
     "unita_variazioni": "%",
-    "var_1h": 0.074,
-    "var_4h": -0.537,
-    "var_24h": -0.208
+    "var_1h": 0.111,
+    "var_4h": -0.598,
+    "var_24h": -0.269
    },
    "rame": {
-    "ultimo": 5.472,
-    "ora": "2026-12-21T23:35:09.000-0500",
+    "ultimo": 5.4755,
+    "ora": "2026-12-21",
     "unita_variazioni": "%",
-    "var_1h": -0.391,
-    "var_4h": -0.31,
-    "var_24h": -0.192
+    "var_1h": -0.328,
+    "var_4h": -0.237,
+    "var_24h": -0.128
    },
    "gld": {
     "ultimo": 331.29,
@@ -143,24 +141,24 @@
    },
    "usdcny": {
     "ultimo": 6.7073,
-    "ora": "2026-12-21T23:45:00.000-0500",
+    "ora": "2026-12-22T00:01:00.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.003,
+    "var_1h": -0.004,
     "var_4h": 0.019,
     "var_24h": 0.019
    },
-   "punteggio_4h": -0.101,
-   "punteggio_24h": -0.084,
-   "rapporto_oro_argento": 86.55
+   "punteggio_4h": -0.132,
+   "punteggio_24h": -0.097,
+   "rapporto_oro_argento": 86.57
   },
   "etf": {
-   "gld_tonnellate_stimate": 1026.4,
+   "gld_tonnellate_stimate": 1025.0,
    "data": "2026-12-22",
    "giorni_di_storico": 44,
    "nota": "stima: azioni in circolazione x prezzo GLD / prezzo oro",
-   "flusso_5g_t": -1.1,
-   "flusso_20g_t": -4.6,
-   "punteggio": -0.182
+   "flusso_5g_t": -2.5,
+   "flusso_20g_t": -6.0,
+   "punteggio": -0.235
   },
   "nowcast_inflazione": {
    "fonte": "Cleveland Fed",
@@ -708,7 +706,7 @@
   "agli_analisti": false
  },
  "news_giudicate": false,
- "fonti_mancanti_testo": "calendario",
+ "fonti_mancanti_testo": "",
  "extra_sintesi": "Terminale: oro ribassista 25/100 | tagli Fed prezzati in calo",
  "ultimo_dato": ""
 }
