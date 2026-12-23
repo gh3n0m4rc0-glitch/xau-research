@@ -418,7 +418,7 @@ def chi_compra(f: dict) -> dict:
         q = out["dirigenti"].get("percentile_storico")
         gr = ", ".join(x["azienda"] for x in i.get("a_gruppi", [])[:2])
         frasi.append(f"I dirigenti USA in {i['giorni']} giorni hanno fatto {i['acquisti']} acquisti da oltre 25 mila dollari in {i['aziende']} aziende"
-                     + (f", {'molti' if q >= 80 else 'pochi' if q <= 20 else 'nella norma'} ({q}° posto su 100 dal 2006)" if q is not None else "") + (f"; a gruppi in {gr}" if gr else ""))
+                     + (f", {'molti' if q >= 80 else 'pochi' if q <= 20 else 'nella norma'} per questo periodo dell'anno ({q}° posto su 100 dal 2006)" if q is not None else "") + (f"; a gruppi in {gr}" if gr else ""))
     if d:
         out["fuori_borsa"] = d
         p = d["percentile_2anni"]
@@ -429,11 +429,16 @@ def chi_compra(f: dict) -> dict:
     return out
 
 
-def giudizio_dirigenti(i: dict) -> dict:
-    """Posto del numero di aziende con acquisti contro tutte le finestre di 14 giorni dal 2006 (dirigenti_storia.json)."""
+def giudizio_dirigenti(i: dict, now: datetime | None = None) -> dict:
+    """Posto del numero di aziende con acquisti contro lo stesso periodo dell'anno dal 2006 (dirigenti_storia.json).
+
+    Il periodo conta: prima dei conti trimestrali i dirigenti non possono comprare, dopo comprano tutti insieme.
+    """
     try:
         s = json.loads(Path(__file__).with_name("dirigenti_storia.json").read_text(encoding="utf-8"))
-        return {"percentile_storico": int(round(float(np.interp(i["aziende"], s["aziende"], s["percentili"]))))} if i.get("giorni") == s["giorni"] else {}
+        d = (now or datetime.now(timezone.utc)).date()
+        v = s["mezzo_mese"][str(2 * (d.month - 1) + (d.day > 15))]
+        return {"percentile_storico": int(round(float(np.interp(i["aziende"], v, s["percentili"])))), "di_solito": v[len(v) // 2]} if i.get("giorni") == s["giorni"] else {}
     except Exception:
         return {}
 
