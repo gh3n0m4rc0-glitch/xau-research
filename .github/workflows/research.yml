@@ -9,7 +9,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: prova-fonti
+  group: prova-fonti-2
   cancel-in-progress: false
 jobs:
   run:
