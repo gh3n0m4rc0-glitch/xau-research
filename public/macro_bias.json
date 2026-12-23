@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-23T09:01:58Z",
+ "timestamp_utc": "2026-12-23T09:03:53Z",
  "bias": -0.275,
  "confidence": 0.35,
  "regime": "moderatamente sfavorevole",
@@ -51,7 +51,7 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
-  "notizie banche centrali: 429 Client Error: Too Many Requests for url: https://news.go",
+  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -60,76 +60,76 @@
   "nota": "informazioni in prova: non cambiano il bias finche' non le confermi",
   "intraday": {
    "tasso_reale_10y": {
-    "ultimo": 2.846,
-    "ora": "2026-12-23T04:00:52.000-0500",
+    "ultimo": 2.85,
+    "ora": "2026-12-23T04:03:02.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 0.1,
-    "var_4h": -1.0,
-    "var_24h": -0.3
-   },
-   "tasso_10y": {
-    "ultimo": 5.016,
-    "ora": "2026-12-23T04:00:57.000-0500",
-    "unita_variazioni": "pb",
-    "var_1h": 0.0,
-    "var_4h": -1.0,
-    "var_24h": 0.5
-   },
-   "tasso_2y": {
-    "ultimo": 4.844,
-    "ora": "2026-12-23T04:00:54.000-0500",
-    "unita_variazioni": "pb",
-    "var_1h": -0.4,
+    "var_1h": 0.6,
     "var_4h": -0.6,
     "var_24h": 0.1
    },
+   "tasso_10y": {
+    "ultimo": 5.02,
+    "ora": "2026-12-23T04:02:51.000-0500",
+    "unita_variazioni": "pb",
+    "var_1h": 0.7,
+    "var_4h": -0.6,
+    "var_24h": 0.9
+   },
+   "tasso_2y": {
+    "ultimo": 4.846,
+    "ora": "2026-12-23T04:02:36.000-0500",
+    "unita_variazioni": "pb",
+    "var_1h": 0.0,
+    "var_4h": -0.4,
+    "var_24h": 0.3
+   },
    "dollaro_dxy": {
-    "ultimo": 106.227,
-    "ora": "2026-12-23T04:01:04.000-0500",
+    "ultimo": 106.229,
+    "ora": "2026-12-23T04:03:10.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.093,
-    "var_4h": -0.069,
-    "var_24h": 0.111
+    "var_1h": -0.08,
+    "var_4h": -0.067,
+    "var_24h": 0.113
    },
    "vix": {
     "ultimo": 17.21,
-    "ora": "2026-12-23T04:01:01.000-0500",
+    "ora": "2026-12-23T04:03:01.000-0500",
     "unita_variazioni": "punti",
     "var_1h": -0.14,
     "var_4h": -0.14,
     "var_24h": -0.14
    },
    "oro_futures": {
-    "ultimo": 3622.2,
-    "ora": "2026-12-23T03:51:01.000-0500",
+    "ultimo": 3621.2,
+    "ora": "2026-12-23T03:53:04.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.194,
-    "var_4h": 0.617,
-    "var_24h": 0.413
+    "var_1h": 0.166,
+    "var_4h": 0.589,
+    "var_24h": 0.385
    },
    "argento": {
-    "ultimo": 41.49,
-    "ora": "2026-12-23T03:51:01.000-0500",
+    "ultimo": 41.45,
+    "ora": "2026-12-23T03:52:41.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.314,
-    "var_4h": 0.814,
-    "var_24h": 0.351
+    "var_1h": 0.218,
+    "var_4h": 0.717,
+    "var_24h": 0.254
    },
    "petrolio_wti": {
     "ultimo": 82.45,
-    "ora": "2026-12-23T03:51:03.000-0500",
+    "ora": "2026-12-23T03:53:09.000-0500",
     "unita_variazioni": "%",
     "var_1h": -0.89,
     "var_4h": -1.634,
     "var_24h": -2.241
    },
    "rame": {
-    "ultimo": 5.4545,
-    "ora": "2026-12-23T03:50:40.000-0500",
+    "ultimo": 5.451,
+    "ora": "2026-12-23T03:53:05.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.128,
-    "var_4h": 0.276,
-    "var_24h": 0.009
+    "var_1h": 0.064,
+    "var_4h": 0.211,
+    "var_24h": -0.055
    },
    "gld": {
     "ultimo": 329.68,
@@ -140,25 +140,25 @@
     "var_24h": 0.0
    },
    "usdcny": {
-    "ultimo": 6.7042,
-    "ora": "2026-12-23T04:00:00.000-0500",
+    "ultimo": 6.7041,
+    "ora": "2026-12-23T04:03:00.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.012,
-    "var_4h": -0.037,
-    "var_24h": -0.034
+    "var_1h": -0.013,
+    "var_4h": -0.039,
+    "var_24h": -0.036
    },
-   "punteggio_4h": 0.088,
-   "punteggio_24h": -0.136,
-   "rapporto_oro_argento": 87.3
+   "punteggio_4h": 0.051,
+   "punteggio_24h": -0.159,
+   "rapporto_oro_argento": 87.36
   },
   "etf": {
-   "gld_tonnellate_stimate": 1032.4,
+   "gld_tonnellate_stimate": 1032.7,
    "data": "2026-12-23",
    "giorni_di_storico": 45,
    "nota": "stima: azioni in circolazione x prezzo GLD / prezzo oro",
-   "flusso_5g_t": 12.2,
-   "flusso_20g_t": 0.6,
-   "punteggio": 0.024
+   "flusso_5g_t": 12.5,
+   "flusso_20g_t": 0.9,
+   "punteggio": 0.036
   },
   "nowcast_inflazione": {
    "fonte": "Cleveland Fed",
@@ -307,12 +307,44 @@
    "flusso_z": 0.53,
    "punteggio_flusso": 0.342
   },
-  "geopolitica": {
-   "intensita_24h": 2.5041,
-   "media_30g": 2.6282,
-   "z": -0.22,
-   "allarme": false,
-   "punteggio": 0.0
+  "banche_centrali": {
+   "titoli_45g": [
+    {
+     "titolo": "Central bank gold buying marches on in October | Post by Marissa Salim | Insights - World Gold Council",
+     "data": "2026-12-03"
+    },
+    {
+     "titolo": "World Gold Council: Global central bank gold buying momentum continued in October, with China emerging as the largest buyer. - Moomoo",
+     "data": "2026-12-17"
+    },
+    {
+     "titolo": "China extends gold-buying streak to 25 months as central bank demand remains strong - Kitco",
+     "data": "2026-12-07"
+    },
+    {
+     "titolo": "Central Banks Continue to Buy Gold in 2026. Should Your Retirement Account Follow? - Fortune",
+     "data": "2026-12-10"
+    },
+    {
+     "titolo": "China Buys the Dips in Gold to Overtake France and Italy in Central Bank Reserves - BullionVault",
+     "data": "2026-12-07"
+    },
+    {
+     "titolo": "China’s Central Bank Buys Gold for 25th Straight Month in November - Yicai Global",
+     "data": "2026-12-08"
+    },
+    {
+     "titolo": "In rare move, Australia's central bank pares gold reserves as others buy - Fort Worth Star-Telegram",
+     "data": "2026-12-15"
+    },
+    {
+     "titolo": "Central Bank Gold Buying 2026: Poland, China Lead as Türkiye Sells - ClashReport",
+     "data": "2026-12-17"
+    }
+   ],
+   "pboc_mesi_di_acquisti": 25,
+   "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
+   "nota": "regime di fondo, mensile: informativo"
   },
   "sintesi": "tagli Fed prezzati in calo"
  },
