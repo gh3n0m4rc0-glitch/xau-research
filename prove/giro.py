@@ -1,17 +1,20 @@
-import sys,json,os,time,logging; sys.path.insert(0,'.'); logging.basicConfig(level=logging.INFO,format="%(message)s")
+import sys,json,os,time,logging,re; sys.path.insert(0,'.'); logging.basicConfig(level=logging.INFO,format="%(message)s")
 from datetime import datetime,timezone,date
 from pathlib import Path
-import requests
 from xau_macro import quadro,fonti,sources
-os.makedirs("prove/dati/barre",exist_ok=True)
-def one(s,da):
-    try:
-        b=fonti.leggi_barre(s,date.fromisoformat(da),date.today()); open(f"prove/dati/barre/{s.strip('@.=')}.csv","w").write("giorno,h,l,c\n"+"".join(f"{k},{v[0]},{v[1]},{v[2]}\n" for k,v in b.items())); print("barre",s,len(b),next(iter(b),None),flush=True)
-    except Exception as e: print("barre",s,type(e).__name__,getattr(getattr(e,'response',None),'status_code',''),flush=True)
-for s in [".DJI",".NDX","GB2Y-GB","DE2Y-DE","JP2Y-JP","@GC.1","EUR=","GBP=","JPY=","GDX","GLD","HYG","LQD","IEF","KRE","SMH","US2Y","US10YTIP",".VXN",".GVZ",".MOVE","@SI.1","@HG.1",".DXY"]: one(s,"2005-01-01"); time.sleep(.6)
-now=datetime.now(timezone.utc); out=Path("prove/out")
-cal=sources.fetch_calendar("https://nfs.faireconomy.media/ff_calendar_thisweek.json")
-q=quadro.run(out,now,sources.fetch_fred,cal,[],os.environ.get("FRED_API_KEY",""))
-json.dump(q,open(out/"quadro.json","w"),ensure_ascii=False,indent=1)
-print("secondi",q["secondi"]); print(json.dumps(q["fonti"],ensure_ascii=False)); print(q["sintesi"])
-raw=fonti.get("https://naaim.org/programs/naaim-exposure-index/").text; i=raw.find("Exposure Index number"); open("prove/campioni/naaim.txt","w").write(fonti.pulito(raw,60000))
+def prendi(u,n):
+    try: t=fonti.get(u,timeout=40).text; open("prove/campioni/"+n,"w").write(t); print(u,len(t),flush=True); return t
+    except Exception as e: print(u,type(e).__name__,flush=True); return ""
+prendi("http://openinsider.com/terms.txt","oi_terms.txt"); j=prendi("http://openinsider.com/js/highstock_instance.js","oi_chart.js")
+try:
+    b=fonti.leggi_barre("EUR=",date(2005,1,1),date.today()); open("prove/dati/barre/EUR.csv","w").write("giorno,h,l,c\n"+"".join(f"{k},{v[0]},{v[1]},{v[2]}\n" for k,v in b.items())); print("EUR",len(b))
+except Exception as e: print("EUR",type(e).__name__)
+out=Path("prove/out")
+import shutil; shutil.rmtree(out,ignore_errors=True)
+cal=sources.fetch_calendar("https://nfs.faireconomy.media/ff_calendar_thisweek.json"); json.dump(cal,open("prove/campioni/calendario.json","w"))
+from xau_macro import service
+tit=sources.fetch_headlines(service.load_config(None).get("news_feeds",[]))
+for g in (1,2):
+    now=datetime.now(timezone.utc); q=quadro.run(out,now,sources.fetch_fred,cal,tit,os.environ.get("FRED_API_KEY",""))
+    json.dump(q,open(out/f"quadro{g}.json","w"),ensure_ascii=False,indent=1)
+    print("giro",g,"secondi",q["secondi"],"guasti",q["pezzi_guasti"]); print(json.dumps(q["fonti"],ensure_ascii=False)); print(q["sintesi"]); time.sleep(5)

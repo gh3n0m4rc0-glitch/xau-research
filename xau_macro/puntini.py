@@ -205,7 +205,7 @@ def spiega(g: pd.DataFrame, giorni: int = 5, finestra: int = 252) -> dict[str, d
     d = _spinte_giornaliere(g)
     out = {}
     for m, sp in SPINTE.items():
-        cols = [c for c in sp.values() if d[c].tail(finestra).notna().mean() > .8]
+        cols = [c for c in sp.values() if d[c].tail(finestra).notna().mean() > .8 and d[c].tail(finestra).std() > 1e-9]
         x, y = d[cols].fillna(0.0), d[m]
         prima = slice(-finestra - giorni, -giorni)
         ok = y.iloc[prima].notna()

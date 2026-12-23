@@ -56,7 +56,8 @@ def fattori(prima: pd.DataFrame, m: str, ev: set[str], giorno) -> dict[str, floa
     e = prima.get(f"e_{m}")
     if e is None:
         return None
-    e = np.log(e.where(e > 0)).dropna()
+    e = e.where(e > 0).dropna()
+    e = np.log(e[(e > .3 * e.rolling(60, min_periods=20).median().shift(1)) | (e.expanding().count() <= 20)])       # giornate rotte o quasi ferme (feste)
     if len(e) < 15 or (pd.Timestamp(giorno) - e.index[-1]).days > 7:
         return None
     x = {"g1": float(e.iloc[-1]), "g5": float(e.tail(5).mean()), "g22": float(e.tail(22).mean())}

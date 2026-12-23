@@ -184,7 +184,7 @@ def leggi_kalshi() -> dict:
             if nome == "fed":
                 raise
     rec = leggi_kalshi_serie("KXRECSSNBER")
-    out["recessione"] = [{"domanda": pulito(m.get("title"), 80), "chance_pct": round(100 * p, 1)} for m in rec if (p := _prob(m)) is not None]
+    out["recessione"] = sorted(({"anno": str(m.get("ticker", ""))[-2:], "domanda": pulito(m.get("title"), 80), "chance_pct": round(100 * p, 1)} for m in rec if (p := _prob(m)) is not None), key=lambda x: x["anno"])
     for nome, serie in {"cpi": "KXCPI", "cpi_core": "KXCPICORE", "lavoro": "KXPAYROLLS", "disoccupazione": "KXU3"}.items():
         try:
             r = parse_soglie(leggi_kalshi_serie(serie))
@@ -236,7 +236,7 @@ def _prezzi_poly(m: dict) -> float | None:
         return None
 
 
-def parse_poly(eventi: list[dict]) -> dict:
+def parse_poly(eventi: list[dict], adesso: str = "") -> dict:
     banche: dict[str, list] = {}
     temi = []
     for e in eventi:
@@ -256,7 +256,7 @@ def parse_poly(eventi: list[dict]) -> dict:
                                                      "scambi": round(num(e.get("volume")) or 0)})
             continue
         if any(k in low for k in POLY_TEMI) and (num(e.get("volume24hr")) or 0) >= 5000:
-            vivi = [(m, x) for m in aperti if (x := _prezzi_poly(m)) is not None and .02 <= x <= .98]
+            vivi = [(m, x) for m in aperti if (x := _prezzi_poly(m)) is not None and .02 <= x <= .98 and (not m.get("endDate") or quando(str(m["endDate"])) > adesso)]
             if not vivi:
                 continue
             m, x = max(vivi, key=lambda t: num(t[0].get("volume24hr")) or 0)
@@ -275,7 +275,7 @@ def leggi_poly() -> dict:
             if e.get("id") not in visti:
                 visti.add(e.get("id"))
                 ev.append(e)
-    return parse_poly(ev)
+    return parse_poly(ev, iso(datetime.now(timezone.utc)))
 
 
 # ------------------------------------------------------------------ soldi nel sistema
@@ -385,7 +385,7 @@ def parse_insider(testo: str) -> list[dict]:
     testa = [pulito(x).replace("\xa0", " ") for x in re.findall(r"<th[^>]*>(.*?)</th>", m.group(1), re.S)]
     out = []
     for riga in re.findall(r"<tr[^>]*>(.*?)</tr>", m.group(1), re.S):
-        c = [pulito(x, 90) for x in re.findall(r"<td[^>]*>(.*?)</td>", riga, re.S)]
+        c = [pulito(x.rsplit("UnTip()\">", 1)[-1], 90) for x in re.findall(r"<td[^>]*>(.*?)</td>", riga, re.S)]
         if len(c) != len(testa) or not c:
             continue
         d = dict(zip(testa, c))
@@ -398,28 +398,24 @@ def parse_insider(testo: str) -> list[dict]:
 
 
 def leggi_insider(giorni: int = 14) -> dict:
-    par = {"s": "", "o": "", "pl": "", "ph": "", "ll": "", "lh": "", "fd": giorni, "fdr": "", "td": 0, "tdr": "", "fdlyl": "", "fdlyh": "", "daysago": "",
-           "vl": 25, "vh": "", "ocl": "", "och": "", "sic1": -1, "sicl": 100, "sich": 9999, "grp": 0, "nfl": "", "nfh": "", "nil": "", "nih": "", "nol": "", "noh": "",
-           "v2l": "", "v2h": "", "oc2l": "", "oc2h": "", "sortcol": 0, "cnt": 1000, "page": 1}
-    a = parse_insider(get(INSIDER, params={**par, "xp": 1}, timeout=40).text)
-    v = parse_insider(get(INSIDER, params={**par, "xs": 1, "vl": 100}, timeout=40).text)
-    return riassumi_insider(a, v, giorni)
+    """Stessa domanda usata per i vent'anni di storia: acquisti di dirigenti e consiglieri da almeno 25.000 dollari."""
+    par = {"s": "", "fd": giorni, "td": 0, "xp": 1, "vl": 25, "sic1": -1, "sicl": 100, "sich": 9999, "isofficer": 1, "isdirector": 1, "grp": 0, "sortcol": 0, "cnt": 1000, "page": 1}
+    return riassumi_insider(parse_insider(get(INSIDER, params=par, timeout=40).text), giorni)
 
 
-def riassumi_insider(acquisti: list[dict], vendite: list[dict], giorni: int) -> dict:
+def riassumi_insider(acquisti: list[dict], giorni: int) -> dict:
     if not acquisti:
         raise ValueError("acquisti degli amministratori: tabella vuota")
     capi = [r for r in acquisti if re.search(r"CEO|CFO|Pres|COB|Chief", r["ruolo"], re.I)]
-    per = {}
+    per: dict[str, dict] = {}
     for r in acquisti:
         p = per.setdefault(r["sigla"], {"sigla": r["sigla"], "azienda": r["azienda"], "persone": set(), "valore": 0.0})
         p["persone"].add(r["chi"])
         p["valore"] += r["valore"]
-    grup = sorted((p for p in per.values() if len(p["persone"]) >= 3), key=lambda p: -p["valore"])[:6]
-    tagliato = len(acquisti) >= 1000 or len(vendite) >= 1000
-    return {"giorni": giorni, "acquisti": len(acquisti), "vendite": len(vendite), "elenco_tagliato": tagliato, "aziende_con_acquisti": len(per), "acquisti_dei_capi": len(capi),
-            "valore_acquisti_mln": round(sum(min(r["valore"], 5e7) for r in acquisti) / 1e6, 1),
-            "a_gruppi": [{"sigla": p["sigla"], "azienda": p["azienda"], "persone": len(p["persone"]), "valore_mln": round(p["valore"] / 1e6, 2)} for p in grup]}
+    grup = sorted((p for p in per.values() if len(p["persone"]) >= 3), key=lambda p: -p["valore"])
+    return {"giorni": giorni, "acquisti": len(acquisti), "aziende": len(per), "acquisti_dei_capi": len(capi), "aziende_con_3_o_piu_persone": len(grup),
+            "valore_mln": round(sum(min(r["valore"], 5e7) for r in acquisti) / 1e6, 1),
+            "a_gruppi": [{"sigla": p["sigla"], "azienda": p["azienda"], "persone": len(p["persone"]), "valore_mln": round(p["valore"] / 1e6, 2)} for p in grup[:6]]}
 
 
 FINRA = "https://cdn.finra.org/equity/regsho/daily/CNMSshvol{g}.txt"
@@ -433,24 +429,6 @@ def parse_finra(testo: str, titoli=FINRA_TITOLI) -> dict[str, float]:
         if len(r) >= 5 and r[1] in titoli and (num(r[4]) or 0) > 0:
             out[r[1]] = round((num(r[2]) or 0) / num(r[4]), 4)
     return out
-
-
-def leggi_naaim() -> dict:
-    t = get("https://naaim.org/programs/naaim-exposure-index/").text
-    return parse_naaim(t)
-
-
-def parse_naaim(testo: str) -> dict:
-    p = pulito(testo, 10 ** 7)
-    m = re.search(r"NAAIM Exposure Index.{0,400}?(?:last|this) week.{0,60}?(-?\d{1,3}\.\d{1,2})", p, re.I) or re.search(r"Exposure Index number[^0-9\-]{0,80}(-?\d{1,3}\.\d{1,2})", p, re.I)
-    righe = re.findall(r"(\d{1,2}/\d{1,2}/\d{4})\s+(-?\d{1,3}\.\d{1,2})", p)
-    if righe:
-        v = [(datetime.strptime(d, "%m/%d/%Y").date().isoformat(), float(x)) for d, x in righe]
-        v = sorted(dict(v).items())
-        return {"data": v[-1][0], "esposizione_pct": v[-1][1], "settimana_prima": v[-2][1] if len(v) > 1 else None}
-    if m:
-        return {"data": "", "esposizione_pct": float(m.group(1)), "settimana_prima": None}
-    raise ValueError("NAAIM: numero non trovato")
 
 
 # ------------------------------------------------------------------ politica, guerra, incertezza
@@ -570,19 +548,24 @@ EXR = "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+JPY+GBP.EUR.SP00.A"
 
 
 def leggi_tassi_ufficiali() -> dict:
-    """Tassi a 2 anni e cambi dalla fonte ufficiale: servono a controllare i numeri dal vivo."""
+    """Tassi a 2 anni e cambi dalla fonte ufficiale: servono a controllare i numeri dal vivo. Basta che ne risponda una."""
     da = (date.today() - timedelta(days=25)).isoformat()
+
+    def euro():
+        t = pd.read_csv(io.StringIO(get(ECB2, params={"format": "csvdata", "startPeriod": da}, timeout=35).text))
+        return {"data": str(t["TIME_PERIOD"].iloc[-1]), "v": round(float(t["OBS_VALUE"].iloc[-1]), 3)}
+
+    def cambi():
+        e = pd.read_csv(io.StringIO(get(EXR, params={"format": "csvdata", "startPeriod": da}, timeout=35).text))
+        p = e.pivot_table(index="TIME_PERIOD", columns="CURRENCY", values="OBS_VALUE", aggfunc="last").dropna()
+        u = p.iloc[-1]
+        return {"data": str(p.index[-1]), "eurusd": round(float(u["USD"]), 5), "gbpusd": round(float(u["USD"] / u["GBP"]), 5), "usdjpy": round(float(u["JPY"] / u["USD"]), 3)}
     out: dict = {}
-    t = pd.read_csv(io.StringIO(get(ECB2, params={"format": "csvdata", "startPeriod": da}, timeout=30).text))
-    out["area_euro_2a"] = {"data": str(t["TIME_PERIOD"].iloc[-1]), "v": round(float(t["OBS_VALUE"].iloc[-1]), 3)}
-    try:
-        out["giappone_2a"] = parse_jgb(get(JGB).content.decode("utf-8", "replace"))
-    except Exception:
-        pass
-    e = pd.read_csv(io.StringIO(get(EXR, params={"format": "csvdata", "startPeriod": da}, timeout=30).text))
-    p = e.pivot_table(index="TIME_PERIOD", columns="CURRENCY", values="OBS_VALUE", aggfunc="last").dropna()
-    u, d = p.iloc[-1], str(p.index[-1])
-    out["cambi_bce"] = {"data": d, "eurusd": round(float(u["USD"]), 5), "gbpusd": round(float(u["USD"] / u["GBP"]), 5), "usdjpy": round(float(u["JPY"] / u["USD"]), 3)}
+    for n, fn in (("giappone_2a", lambda: parse_jgb(get(JGB).content.decode("utf-8", "replace"))), ("cambi_bce", cambi), ("area_euro_2a", euro)):
+        try:
+            out[n] = fn()
+        except Exception:
+            continue
     return out
 
 
@@ -617,10 +600,11 @@ ASTE = "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accou
 
 
 def leggi_aste() -> list[dict]:
-    return parse_aste(get(ASTE, params={"sort": "auction_date", "page[size]": 60}).json().get("data", []), date.today())
+    return parse_aste(get(ASTE, params={"filter": f"auction_date:gte:{date.today().isoformat()}", "sort": "auction_date", "page[size]": 60}).json().get("data", []), date.today())
 
 
 def parse_aste(righe: list[dict], oggi: date) -> list[dict]:
+    """Solo i titoli lunghi: sono quelli che muovono tassi e oro."""
     out = []
     for r in righe:
         if r.get("security_type") in ("Note", "Bond", "TIPS", "TIPS Note") and str(r.get("auction_date", "")) >= oggi.isoformat():

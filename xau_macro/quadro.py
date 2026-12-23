@@ -6,16 +6,19 @@ Ordine del lavoro a ogni giro (15 minuti):
 fonte; 5) strada della Fed da tre mercati; 6) quanto si muovera' ogni mercato; 7) puntini; 8) cosa e' cambiato;
 9) pagella automatica delle previsioni.
 
+Gira da solo DOPO il servizio (python -m xau_macro.quadro), quando i file dei bot sono gia' pubblicati: se si rompe o rallenta, loro non se ne accorgono.
 Regole: non tocca nessun file letto dai bot; se una fonte tace resta l'ultimo valore buono con la sua data; nei file
 pubblici non finiscono mai indirizzi, chiavi o testi di errore. Tempo massimo `BUDGET` secondi.
 """
 from __future__ import annotations
 
+import argparse
 import json
 import logging
 import math
 import os
 import re
+import sys
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import date, datetime, timedelta, timezone
@@ -45,11 +48,11 @@ PIANO: dict[str, tuple[Callable[[], object], float, float]] = {
     "stress_ofr": (fonti.leggi_ofr, 8, 7),
     "fuori_borsa": (fonti.leggi_dix, 6, 6),
     "dirigenti": (fonti.leggi_insider, 12, 4),
-    "gestori": (fonti.leggi_naaim, 24, 12),
     "guerra": (fonti.leggi_gpr, 24, 15),
     "incertezza": (fonti.leggi_epu, 24, 10),
     "aste": (fonti.leggi_aste, 12, 5),
 }
+BARRE = {"xau": "@GC.1", "nas": ".NDX", "dow": ".DJI", "spx": ".SPX", "eur": "EUR=", "gbp": "GBP=", "jpy": "JPY=", "de2": "DE2Y-DE", "jp2": "JP2Y-JP", "gb2": "GB2Y-GB", "vxn": ".VXN", "gvz": ".GVZ"}
 SERIE_FRED = {"y2": "DGS2", "y10": "DGS10", "ry": "DFII10", "be": "T10YIE", "vix": "VIXCLS", "vix3m": "VXVCLS", "gvz": "GVZCLS", "baa": "BAA10Y", "tp": "THREEFYTP10",
               "spx": "SP500", "nas": "NASDAQ100", "dow": "DJIA", "nfci": "NFCI", "walcl": "WALCL", "rrp": "RRPONTSYD"}
 DAL_VIVO = {"xau": "oro", "nas": "nasdaq", "spx": "sp500", "dow": "dow", "eur": "eurusd", "gbp": "gbpusd", "jpy": "usdjpy", "y2": "us2a", "y10": "us10a", "ry": "us10a_reale",
@@ -181,13 +184,17 @@ def riga_di_oggi(quote: dict, now: datetime) -> dict:
             continue
         r["v"][c] = q["v"]
         if c in ESCURSIONI and q.get("alto") and q.get("basso") and 0 < q["basso"] <= q["v"] * 1.0005 and q["alto"] >= q["v"] * .9995 and q["alto"] > q["basso"]:
-            r["v"][f"e_{c}"] = round(100 * math.log(q["alto"] / q["basso"]), 4)
+            h, l = q["alto"], q["basso"]
+            if c in ("nas", "dow") and q.get("ieri"):                     # per le borse conta anche il salto di apertura
+                h, l = max(h, q["ieri"]), min(l, q["ieri"])
+            r["v"][f"e_{c}"] = round(100 * math.log(h / l), 4)
     if "y10" in r["v"] and "ry" in r["v"]:
         r["v"]["be"] = round(r["v"]["y10"] - r["v"]["ry"], 4)
     return r
 
 
-def aggiorna_giorni(g: pd.DataFrame, cache: dict, quote: dict, f: dict, now: datetime, fred: Callable | None) -> tuple[pd.DataFrame, bool]:
+def aggiorna_giorni(g: pd.DataFrame, cache: dict, quote: dict, f: dict, now: datetime, fred: Callable | None,
+                    barre: Callable | None = None) -> tuple[pd.DataFrame, bool]:
     """Restituisce la tabella (con la riga di oggi solo in memoria) e se il file va riscritto."""
     cambiata = False
     g = g.copy()
@@ -224,6 +231,26 @@ def aggiorna_giorni(g: pd.DataFrame, cache: dict, quote: dict, f: dict, now: dat
                 log.warning("quadro, FRED %s: %s", s, type(e).__name__)
         if buone >= len(SERIE_FRED) // 2:
             cache["fred_letto"] = fonti.iso(now)
+    if barre and _eta_ore(cache.get("barre_lette", ""), now) >= 11.9:   # candele giornaliere: chiusure ed escursioni definitive
+        da = (now - timedelta(days=12 if len(g) > 500 else 1000)).date()
+        buone = 0
+        for c, s in BARRE.items():
+            try:
+                x = barre(s, da, now.date())
+                prec = None
+                for t, (h, l, z) in sorted(x.items()):
+                    if t >= oggi["giorno"]:
+                        continue
+                    metti(t, c, z)
+                    if c in ESCURSIONI and h > l > 0 and (prec or c not in ("nas", "dow")):
+                        a, b = (max(h, prec), min(l, prec)) if c in ("nas", "dow") else (h, l)
+                        metti(t, f"e_{c}", round(100 * math.log(a / b), 4))
+                    prec = z
+                buone += 1
+            except Exception as e:
+                log.warning("quadro, candele %s: %s", c, _errore(e))
+        if buone >= len(BARRE) // 2:
+            cache["barre_lette"] = fonti.iso(now)
     limite = g.index[-RIGHE] if len(g) >= RIGHE else (g.index[0] if len(g) else pd.Timestamp(now.date()) - pd.Timedelta(days=900))
     for nome, cols in (("fuori_borsa", ("dix", "gex")), ("stress_ofr", ("ofr", "ofr_credito")), ("guerra", ("gpr",)), ("cassa_tesoro", ("tga",))):
         x = dati(f, nome)
@@ -340,9 +367,15 @@ def strada_fed(quote: dict, f: dict, now: datetime) -> dict:
     d = date.fromisoformat(x["riunione"])
     if media is not None:
         nomi = {"future": "future", "kalshi": "Kalshi", "polymarket": "Polymarket"}
-        out["testo"] = (f"Prossima Fed il {d.day}/{d.month}: {verso} dato al {media}% (" + ", ".join(f"{nomi[n]} {v}%" for n, v in ch.items()) + ")"
+        out["testo"] = (f"Prossima Fed il {d.day}/{d.month}: {verso} dato {al(media)} (" + ", ".join(f"{nomi[n]} {v}%" for n, v in ch.items()) + ")"
                         + (f"; entro il {_gm(fut[-1]['riunione'])} il mercato vede il tasso al {fut[-1]['tasso_atteso']:.2f}%".replace(".", ",") if len(fut) > 1 else "") + ".")
     return out
+
+
+def al(n) -> str:
+    """al 27%, all'87%, all'8%"""
+    n = int(round(n))
+    return f"all'{n}%" if n in (8, 11) or 80 <= n <= 89 else f"al {n}%"
 
 
 def _gm(t: str) -> str:
@@ -357,7 +390,7 @@ def soldi(g: pd.DataFrame, f: dict) -> dict:
     l = g["liq"].dropna()
     if len(l) > 70:
         v20, v65 = l.iloc[-1] - l.iloc[-21], l.iloc[-1] - l.iloc[-66]
-        out.update(liquidita_netta_mld=round(l.iloc[-1]), var_20g_mld=round(v20), var_65g_mld=round(v65), verso="cresce" if v65 > 60 else "cala" if v65 < -60 else "ferma")
+        out.update(liquidita_netta_mld=round(l.iloc[-1]), var_20g_mld=round(v20), var_65g_mld=round(v65), verso="crescono" if v65 > 60 else "calano" if v65 < -60 else "sono fermi")
     out.update(cassa_tesoro_mld=tg.get("mld"), cassa_tesoro_var_20g=tg.get("var_20g_mld"), sofr=ny.get("sofr"), effr=ny.get("effr"), prestiti_urgenza_mld=ny.get("prestiti_urgenza_mld"),
                parcheggio_fed_mld=ny.get("parcheggio_fed_mld"), dollari_a_banche_estere_mln=ny.get("dollari_a_banche_estere_mln"))
     fo = ny.get("forchetta_fed") or [None, None]
@@ -370,7 +403,7 @@ def soldi(g: pd.DataFrame, f: dict) -> dict:
         tesi.append("le banche estere chiedono dollari alla Fed")
     out["tensioni"] = tesi
     if "verso" in out:
-        out["testo"] = f"I soldi nel sistema: {out['verso']} ({_mld(out['var_65g_mld'])} in tre mesi, {_mld(out['var_20g_mld'])} nell'ultimo). " + ("Tensione: " + "; ".join(tesi) + "." if tesi else "Nessuna tensione nei prestiti di una notte.")
+        out["testo"] = f"I soldi nel sistema {out['verso']} ({_mld(out['var_65g_mld'])} in tre mesi, {_mld(out['var_20g_mld'])} nell'ultimo). " + ("Tensione: " + "; ".join(tesi) + "." if tesi else "Nessuna tensione nei prestiti di una notte.")
     return out
 
 
@@ -378,27 +411,33 @@ def _mld(v: float) -> str:
     return f"{v:+,.0f} miliardi".replace(",", ".")
 
 
-def chi_compra(f: dict, tab: dict | None = None) -> dict:
-    i, d, n = dati(f, "dirigenti") or {}, dati(f, "fuori_borsa") or {}, dati(f, "gestori") or {}
-    out: dict = {"nota": "solo dati pubblici: acquisti dichiarati per legge dagli amministratori, scambi fuori borsa, posizioni dichiarate"}
+def chi_compra(f: dict) -> dict:
+    i, d = dati(f, "dirigenti") or {}, dati(f, "fuori_borsa") or {}
+    out: dict = {"nota": "solo dati pubblici: acquisti dichiarati per legge dai dirigenti, scambi fuori borsa, posizioni dichiarate"}
     frasi = []
     if i:
-        out["dirigenti"] = i
-        q = i["acquisti"] / max(1, i["acquisti"] + i["vendite"])
-        out["dirigenti"]["quota_acquisti_pct"] = round(100 * q)
+        out["dirigenti"] = {**i, **giudizio_dirigenti(i)}
+        q = out["dirigenti"].get("percentile_storico")
         gr = ", ".join(x["azienda"] for x in i.get("a_gruppi", [])[:2])
-        frasi.append(f"Dirigenti USA in {i['giorni']} giorni: {i['acquisti']} acquisti da oltre 25 mila dollari in {i['aziende_con_acquisti']} aziende" + (f" (a gruppi in {gr})" if gr else ""))
+        frasi.append(f"I dirigenti USA in {i['giorni']} giorni hanno fatto {i['acquisti']} acquisti da oltre 25 mila dollari in {i['aziende']} aziende"
+                     + (f", {'molti' if q >= 80 else 'pochi' if q <= 20 else 'nella norma'} ({q}° posto su 100 dal 2006)" if q is not None else "") + (f"; a gruppi in {gr}" if gr else ""))
     if d:
         out["fuori_borsa"] = d
         p = d["percentile_2anni"]
-        frasi.append(f"fuori borsa si compra {'molto' if p >= 80 else 'poco' if p <= 20 else 'come al solito'} ({p}° posto su 100 in due anni)")
+        frasi.append(f"Fuori borsa si compra {'molto' if p >= 80 else 'poco' if p <= 20 else 'come al solito'} ({p}° posto su 100 in due anni)")
         z = d["freno_percentile_2anni"]
-        frasi.append("le opzioni " + ("frenano la borsa: giornate piu' strette" if z >= 80 else "non frenano la borsa: giornate piu' larghe" if z <= 20 else "frenano la borsa come al solito"))
-    if n:
-        out["gestori"] = n
-        frasi.append(f"i gestori attivi hanno il {n['esposizione_pct']:.0f}% in azioni")
-    out["testo"] = ("; ".join(frasi) + ".") if frasi else ""
+        frasi.append("Le opzioni " + ("frenano la borsa: giornate piu' strette" if z >= 80 else "non frenano la borsa: giornate piu' larghe" if z <= 20 else "frenano la borsa come al solito"))
+    out["testo"] = (". ".join(frasi) + ".") if frasi else ""
     return out
+
+
+def giudizio_dirigenti(i: dict) -> dict:
+    """Posto del numero di aziende con acquisti contro tutte le finestre di 14 giorni dal 2006 (dirigenti_storia.json)."""
+    try:
+        s = json.loads(Path(__file__).with_name("dirigenti_storia.json").read_text(encoding="utf-8"))
+        return {"percentile_storico": int(round(float(np.interp(i["aziende"], s["aziende"], s["percentili"]))))} if i.get("giorni") == s["giorni"] else {}
+    except Exception:
+        return {}
 
 
 # ------------------------------------------------------------------ temi delle notizie
@@ -488,9 +527,9 @@ def foto(quote: dict, strada: dict, f: dict) -> dict:
         s = strada["prossima"]
         v["chance Fed"] = s["chance_mossa_pct"] * (1 if s["verso"] == "rialzo" else -1)
         v["_riunione"] = s["riunione"]
-    r = [x for x in (dati(f, "kalshi") or {}).get("recessione", []) if x["chance_pct"] >= 5]
+    r = (dati(f, "kalshi") or {}).get("recessione", [])
     if r:
-        v["chance di recessione USA"] = r[0]["chance_pct"]
+        v["chance di recessione USA"] = r[-1]["chance_pct"]
     return {k: x for k, x in v.items() if x is not None}
 
 
@@ -553,6 +592,13 @@ def prima_dei_dati(calendario: list[dict], f: dict, uscite: list[dict], now: dat
     return out[:25] + lunghi[:8]
 
 
+def eventi_di_oggi(calendario: list[dict], f: dict, now: datetime) -> list[dict]:
+    """Anche quelli gia' usciti: l'ampiezza attesa della giornata non cambia dopo il dato."""
+    out = [{"ora_utc": t, "valuta": str(e.get("country") or "").upper(), "evento": str(e.get("title") or "")} for e in calendario if (t := fonti.quando(str(e.get("date") or "")))]
+    return out + [{"data": u["data"], "valuta": "USD", "evento": {"Lavoro (NFP)": "non-farm employment change", "Inflazione CPI": "cpi", "Inflazione PCE": "core pce price index",
+                                                              "Prezzi alla produzione PPI": "ppi", "Vendite al dettaglio": "retail sales"}.get(u["evento"], "")} for u in dati(f, "uscite") or []]
+
+
 # ------------------------------------------------------------------ pagella
 PAG = ["giorno", "mercato", "attesa", "bassa", "alta", "solita", "vera", "vento", "chiusura", "chiusura_5g"]
 
@@ -610,7 +656,7 @@ def sintesi(strada: dict, sol: dict, amp: dict, pun: list[dict], camb: list[dict
         fr.append("Nelle ultime 24 ore: " + "; ".join(x["testo"][0].lower() + x["testo"][1:] for x in camb[:3]))
     if strada.get("prossima", {}).get("chance_mossa_pct") is not None:
         s = strada["prossima"]
-        fr.append(f"Fed del {_gm(s['riunione'])}: {s['verso']} al {s['chance_mossa_pct']}%")
+        fr.append(f"Fed del {_gm(s['riunione'])}: {s['verso']} {al(s['chance_mossa_pct'])}")
     lar = [f"{x['nome']} {x['livello']}" for x in amp.values() if x["livello"] != "normale"]
     fr.append("Movimento atteso: " + (", ".join(lar) + ", il resto normale" if 0 < len(lar) < len(amp) else ", ".join(lar) if lar else "normale su tutti i mercati"))
     if pun:
@@ -622,7 +668,8 @@ def sintesi(strada: dict, sol: dict, amp: dict, pun: list[dict], camb: list[dict
 
 # ------------------------------------------------------------------ giro completo
 def run(cartella: Path, now: datetime, fred: Callable | None = None, calendario: list[dict] | None = None, titoli: list[dict] | None = None, chiave_fred: str = "",
-        leggi_quote: Callable = fonti.leggi_quote, piano: dict | None = None, budget: float = BUDGET) -> dict:
+        leggi_quote: Callable = fonti.leggi_quote, barre: Callable | None = fonti.leggi_barre, piano: dict | None = None, budget: float = BUDGET,
+        feed: list[str] | None = None) -> dict:
     t0 = time.monotonic()
     cartella = Path(cartella)
     p_cache, p_giorni, p_pag = cartella / "quadro_cache.json", cartella / "quadro_giorni.csv", cartella / "quadro_pagella.csv"
@@ -638,7 +685,7 @@ def run(cartella: Path, now: datetime, fred: Callable | None = None, calendario:
     f = aggiorna_fonti(cache, now, piano, t0 + budget * .6)
     mondo = []
     if _eta_ore(cache.get("mondo_letto", ""), now) >= .9 and piano:
-        for u in FEED_MONDO:
+        for u in FEED_MONDO if feed is None else feed:
             if time.monotonic() - t0 < budget * .75:
                 try:
                     mondo += [{"titolo": x["titolo"], "ora": x["ora"]} for x in fonti.parse_rss(fonti.get(u, timeout=10).content, 40)]
@@ -647,22 +694,34 @@ def run(cartella: Path, now: datetime, fred: Callable | None = None, calendario:
         if mondo:
             cache["mondo"], cache["mondo_letto"] = mondo, fonti.iso(now)
     g0 = carica_giorni(p_giorni)
-    g, cambiata = aggiorna_giorni(g0, cache, quote, f, now, fred if time.monotonic() - t0 < budget * .8 else None)
+    presto = time.monotonic() - t0 < budget * .8
+    g, cambiata = aggiorna_giorni(g0, cache, quote, f, now, fred if presto else None, barre if presto else None)
     if cambiata:
         salva_giorni(p_giorni, g.drop(index=[x for x in g.index if x >= pd.Timestamp(cache["oggi"]["giorno"])]))
-    mis = puntini.misure(g) if len(g) > 300 else pd.DataFrame()
-    strada = strada_fed(quote, f, now)
-    eventi = prima_dei_dati(calendario or [], f, dati(f, "uscite") or [], now)
-    amp = ampiezza.prevedi(g, eventi, now, quote)
-    pun = puntini.leggi(g) if len(mis) else []
-    spieg = puntini.spiega(g) if len(mis) else {}
-    ven = venti(mis) if len(mis) else {}
-    con = controlla(quote, g, f, strada)
-    sol, chi = soldi(g, f), chi_compra(f)
+    guasti: list[str] = []
+
+    def sicuro(nome, fn, vuoto):
+        """Un pezzo che si rompe resta vuoto e si vede nel file; gli altri vanno avanti."""
+        try:
+            return fn()
+        except Exception as e:
+            log.warning("quadro, %s: %s", nome, type(e).__name__)
+            guasti.append(nome)
+            return vuoto
+    lunga = len(g) > 300
+    mis = sicuro("misure", lambda: puntini.misure(g), pd.DataFrame()) if lunga else pd.DataFrame()
+    strada = sicuro("strada della Fed", lambda: strada_fed(quote, f, now), {"riunioni": []})
+    eventi = sicuro("calendario", lambda: prima_dei_dati(calendario or [], f, dati(f, "uscite") or [], now), [])
+    amp = sicuro("ampiezza", lambda: ampiezza.prevedi(g, eventi_di_oggi(calendario or [], f, now), now, quote), {})
+    pun = sicuro("puntini", lambda: puntini.leggi(g), []) if lunga else []
+    spieg = sicuro("spiegazioni", lambda: puntini.spiega(g), {}) if lunga else {}
+    ven = sicuro("vento", lambda: venti(mis), {}) if len(mis) else {}
+    con = sicuro("controllo", lambda: controlla(quote, g, f, strada), {})
+    sol, chi = sicuro("soldi", lambda: soldi(g, f), {}), sicuro("chi compra", lambda: chi_compra(f), {})
     pol = dati(f, "polymarket") or {}
-    camb = cambiato(foto(quote, strada, f), cache, now, pol.get("temi", []))
-    tem = temi_notizie((titoli or []) + cache.get("mondo", []), cache, now)
-    pag = pagella(p_pag, g, amp, ven, now)
+    camb = sicuro("cambiamenti", lambda: cambiato(foto(quote, strada, f), cache, now, pol.get("temi", [])), [])
+    tem = sicuro("temi", lambda: temi_notizie((titoli or []) + cache.get("mondo", []), cache, now), {})
+    pag = sicuro("pagella", lambda: pagella(p_pag, g, amp, ven, now), {})
     mercati = {}
     for k, c in puntini.MERCATI.items():
         q = quote.get(DAL_VIVO[c]) or {}
@@ -680,7 +739,7 @@ def run(cartella: Path, now: datetime, fred: Callable | None = None, calendario:
         "soldi": sol, "chi_compra": chi, "stress": {k: v for k, v in (dati(f, "stress_ofr") or {}).items() if k != "serie"},
         "politica": {"guerra": gu, "incertezza": ep, "scommesse": pol.get("temi", []), **po},
         "recessione": kal.get("recessione", []), "temi": tem, "prima_dei_dati": eventi, "aste": dati(f, "aste") or [],
-        "controllo_numeri": con, "pagella": pag, "fonti": stato_fonti(f, now, piano),
+        "controllo_numeri": con, "pagella": pag, "fonti": stato_fonti(f, now, piano), "pezzi_guasti": guasti,
     }
     scrivi(p_cache, json.dumps(cache, ensure_ascii=False, separators=(",", ":")))
     out["secondi"] = round(time.monotonic() - t0, 1)
@@ -700,3 +759,34 @@ def pulisci(x):
     if isinstance(x, np.bool_):
         return bool(x)
     return x
+
+
+def main(argv=None) -> int:
+    from . import service, sources
+    ap = argparse.ArgumentParser(description="Quadro: tutte le fonti insieme, peso zero nei bot")
+    ap.add_argument("--config", default=None)
+    cfg = service.load_config(ap.parse_args(argv).config)
+    logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
+    if not cfg.get("quadro_enabled", True):
+        return 0
+    now, cartella = datetime.now(timezone.utc), Path(cfg["output_dir"]).expanduser()
+    giro = leggi_json(service.GIRO)
+    if _eta_ore(giro.get("t", ""), now) > .5:
+        giro = {}
+    calendario = giro.get("calendario") or []
+    if not calendario:
+        try:
+            calendario = sources.fetch_calendar(cfg["calendar_url"])
+        except Exception as e:
+            log.warning("quadro, calendario: %s", _errore(e))
+    titoli = giro.get("titoli") or sources.fetch_headlines(cfg.get("news_feeds", []))
+    q = run(cartella, now, sources.fetch_fred, calendario, titoli, os.environ.get("FRED_API_KEY", "").strip())
+    scrivi(cartella / "quadro.json", json.dumps(q, ensure_ascii=False, indent=1))
+    ok = sum(x["stato"] == "ok" for x in q["fonti"])
+    log.info("quadro.json: %d fonti su %d, %d puntini, %s, %.0f secondi", ok, len(q["fonti"]), len(q["puntini"]), q["controllo_numeri"].get("testo", "nessun controllo"), q["secondi"])
+    sys.stdout.flush()
+    os._exit(0)          # una fonte appesa in un filo a parte non deve tenere fermo il giro
+
+
+if __name__ == "__main__":
+    main()

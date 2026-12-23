@@ -13,6 +13,7 @@ Scrive nella cartella dati del cBot:
     volume_levels.json    order flow reale futures CME (se DATABENTO_API_KEY)
     ai_committee.json     vista sintetica del comitato AI (se ANTHROPIC_API_KEY)
     committee_minutes.md  verbale leggibile dell'ultima riunione
+Dopo, a parte e senza toccare questi file: python -m xau_macro.quadro (quadro.json: tutte le altre fonti messe insieme, peso zero).
 Legge dal cBot: market_snapshot.json (cosa vede il bot sul grafico).
 """
 from __future__ import annotations
@@ -22,6 +23,7 @@ import json
 import logging
 import os
 import sys
+import tempfile
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -52,6 +54,7 @@ DEFAULT_CONFIG = {
     "extra_budget_seconds": 300,
     "terminale_enabled": True,          # terminale macro settimanale (knowledge/terminale.json), peso zero
     "crisi_enabled": True,              # indice di crisi, stato ALLARME e bussola: public/crisi.json, letto dai quattro bot
+    "quadro_enabled": True,             # quadro.json: tutte le altre fonti insieme, peso zero (gira dopo, con python -m xau_macro.quadro)
     "terminale_refresh_hours": 2,       # COT, prezzi e FRED del terminale si riprendono al massimo ogni 2 ore
     # False = peso zero vero: il terminale va nel file e nel pannello dell'EA, ma NON agli analisti AI (che muovono il bias
     # con le news e il comitato). Metterlo a true solo quando la pagella del terminale regge per 8-12 settimane.
@@ -70,6 +73,9 @@ DEFAULT_CONFIG = {
     "telegram_chat_id": "",
     "morning_brief_hour_utc": 6,
 }
+
+
+GIRO = Path(tempfile.gettempdir()) / "xau_giro.json"      # calendario e titoli appena letti, per il quadro: cosi' non si scaricano due volte
 
 
 def load_config(path: str | None) -> dict:
@@ -295,6 +301,10 @@ def run_once(cfg: dict, force_committee: bool = False) -> dict:
             log.info("Comitato AI: %s conv %.2f (accordo %.2f)", res["stance"], res["conviction"], res["agreement"])
             telegram(cfg, f"🏛 Comitato AI: {res['stance']} (conv {res['conviction']}, accordo {res['agreement']})\n{res['summary_it']}\nDissenso: {res['dissent']}")
     write_atomic(out_dir / "service_state.json", json.dumps(state))
+    try:
+        write_atomic(GIRO, json.dumps({"t": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "calendario": calendar_raw, "titoli": headlines}, ensure_ascii=False, default=str))
+    except Exception as e:     # il quadro in quel caso se li riprende da solo
+        log.warning("passaggio al quadro non riuscito: %s", type(e).__name__)
     return result
 
 
