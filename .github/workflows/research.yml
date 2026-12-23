@@ -48,6 +48,8 @@ jobs:
         if: steps.quadro.outcome == 'success'
         continue-on-error: true
         run: |
+          git config user.name "ricerca-bot"
+          git config user.email "ricerca-bot@users.noreply.github.com"
           git add public
           git diff --cached --quiet || git commit -m "quadro $(date -u +%FT%TZ)"
           for i in 1 2 3; do
