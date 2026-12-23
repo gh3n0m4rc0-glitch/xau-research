@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-23T22:32:09Z",
+ "timestamp_utc": "2026-12-23T22:46:30Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
  "sintesi": "Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale.",
@@ -42,7 +42,7 @@
      {
       "spinta": "dollaro",
       "su": true,
-      "punti": -0.42
+      "punti": -0.22
      },
      {
       "spinta": "inflazione attesa",
@@ -55,13 +55,13 @@
       "punti": 0.03
      }
     ],
-    "non_spiegato": -3.4,
+    "non_spiegato": -3.59,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
     "testo": "Oro -2,6% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
    },
    "vento": {
-    "punteggio": -0.16,
+    "punteggio": -0.14,
     "verso": 0,
     "a_favore": [
      "inflazione attesa",
@@ -203,8 +203,8 @@
   },
   "EURUSD": {
    "nome": "euro",
-   "prezzo": 1.068,
-   "var_1g_pct": 0.06,
+   "prezzo": 1.0705,
+   "var_1g_pct": 0.29,
    "ampiezza": {
     "nome": "euro",
     "giorno": "2026-12-24",
@@ -217,17 +217,17 @@
     ],
     "fascia_punti": [
      38.0,
-     98.0
+     99.0
     ],
     "solita_pct": 0.59,
     "livello": "normale",
     "fatta_finora_pct": 0.31,
     "eventi": [],
-    "testo": "Euro: attesi circa 63 pip fra massimo e minimo (0,59%), 8 volte su 10 fra 38 e 98; normale; già fatto 0,31%."
+    "testo": "Euro: attesi circa 63 pip fra massimo e minimo (0,59%), 8 volte su 10 fra 38 e 99; normale; già fatto 0,31%."
    },
    "perche": {
     "giorni": 5,
-    "movimento": -0.4,
+    "movimento": -0.17,
     "da": [
      {
       "spinta": "oro",
@@ -250,10 +250,10 @@
       "punti": -0.09
      }
     ],
-    "non_spiegato": -0.41,
+    "non_spiegato": -0.17,
     "quota_spiegata_di_solito": 0.19,
     "strano": false,
-    "testo": "Euro -0,4% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (19%), si muove per conto suo."
+    "testo": "Euro -0,2% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (19%), si muove per conto suo."
    },
    "vento": {
     "punteggio": -0.12,
@@ -288,9 +288,9 @@
     ],
     "solita_pct": 0.58,
     "livello": "normale",
-    "fatta_finora_pct": 0.1,
+    "fatta_finora_pct": 0.11,
     "eventi": [],
-    "testo": "Sterlina: attesi circa 71 pip fra massimo e minimo (0,56%), 8 volte su 10 fra 44 e 115; normale; già fatto 0,10%."
+    "testo": "Sterlina: attesi circa 71 pip fra massimo e minimo (0,56%), 8 volte su 10 fra 44 e 115; normale; già fatto 0,11%."
    },
    "perche": {
     "giorni": 5,
@@ -299,7 +299,7 @@
      {
       "spinta": "euro",
       "su": false,
-      "punti": -0.36
+      "punti": -0.15
      },
      {
       "spinta": "borse",
@@ -317,10 +317,10 @@
       "punti": 0.01
      }
     ],
-    "non_spiegato": 0.05,
+    "non_spiegato": -0.16,
     "quota_spiegata_di_solito": 0.76,
     "strano": false,
-    "testo": "Sterlina -0,2% in 5 giorni: -0,4 dall'euro giù, +0,1 dalle borse su, +0,0 da altro."
+    "testo": "Sterlina -0,2% in 5 giorni: -0,1 dall'euro giù, +0,1 dalle borse su, -0,2 da altro."
    },
    "vento": {
     "punteggio": -0.33,
@@ -355,9 +355,9 @@
     ],
     "solita_pct": 0.5,
     "livello": "più stretto del solito",
-    "fatta_finora_pct": 0.01,
+    "fatta_finora_pct": 0.02,
     "eventi": [],
-    "testo": "Dollaro contro yen: attesi circa 66 pip fra massimo e minimo (0,41%), 8 volte su 10 fra 39 e 112; più stretto del solito; già fatto 0,01%."
+    "testo": "Dollaro contro yen: attesi circa 66 pip fra massimo e minimo (0,41%), 8 volte su 10 fra 39 e 112; più stretto del solito; già fatto 0,02%."
    },
    "perche": {
     "giorni": 5,
@@ -1028,9 +1028,9 @@
     "voce": "Oro: future contro spot",
     "valore": 3641.4,
     "fonte": "CNBC, Comex",
-    "secondo_valore": 3617.9,
+    "secondo_valore": 3620.49,
     "seconda_fonte": "CNBC, spot",
-    "differenza": 0.65,
+    "differenza": 0.578,
     "unita": "%",
     "ok": true,
     "nota": "il future vale un po' di più dello spot: è normale"
@@ -1175,9 +1175,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-23T22:32:09Z"
+   "letta": "2026-12-23T22:46:30Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 21.1
+ "secondi": 23.0
 }
