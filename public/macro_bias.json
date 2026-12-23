@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-23T03:01:32Z",
+ "timestamp_utc": "2026-12-23T03:16:27Z",
  "bias": -0.275,
  "confidence": 0.35,
  "regime": "moderatamente sfavorevole",
@@ -51,6 +51,7 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
+  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -59,16 +60,16 @@
   "nota": "informazioni in prova: non cambiano il bias finche' non le confermi",
   "intraday": {
    "tasso_reale_10y": {
-    "ultimo": 2.857,
-    "ora": "2026-12-22T21:48:36.000-0500",
+    "ultimo": 2.856,
+    "ora": "2026-12-22T22:15:43.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 0.3,
-    "var_4h": 0.8,
-    "var_24h": 0.8
+    "var_1h": -0.2,
+    "var_4h": 0.7,
+    "var_24h": 0.7
    },
    "tasso_10y": {
     "ultimo": 5.028,
-    "ora": "2026-12-22T21:55:38.000-0500",
+    "ora": "2026-12-22T22:09:51.000-0500",
     "unita_variazioni": "pb",
     "var_1h": 0.0,
     "var_4h": 0.8,
@@ -76,19 +77,19 @@
    },
    "tasso_2y": {
     "ultimo": 4.852,
-    "ora": "2026-12-22T21:59:18.000-0500",
+    "ora": "2026-12-22T22:12:01.000-0500",
     "unita_variazioni": "pb",
     "var_1h": 0.0,
     "var_4h": 0.0,
     "var_24h": 0.9
    },
    "dollaro_dxy": {
-    "ultimo": 106.197,
-    "ora": "2026-12-22T22:01:04.000-0500",
+    "ultimo": 106.211,
+    "ora": "2026-12-22T22:15:45.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.029,
-    "var_4h": 0.067,
-    "var_24h": 0.083
+    "var_1h": 0.04,
+    "var_4h": 0.08,
+    "var_24h": 0.096
    },
    "vix": {
     "ultimo": 17.35,
@@ -99,36 +100,36 @@
     "var_24h": 0.35
    },
    "oro_futures": {
-    "ultimo": 3621.4,
-    "ora": "2026-12-22T21:51:02.000-0500",
+    "ultimo": 3619.1,
+    "ora": "2026-12-22T22:05:35.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.252,
-    "var_4h": 0.391,
-    "var_24h": 0.391
+    "var_1h": 0.169,
+    "var_4h": 0.327,
+    "var_24h": 0.327
    },
    "argento": {
-    "ultimo": 41.765,
-    "ora": "2026-12-22T21:51:01.000-0500",
+    "ultimo": 41.64,
+    "ora": "2026-12-22T22:05:35.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.457,
-    "var_4h": 1.016,
-    "var_24h": 1.016
+    "var_1h": 0.048,
+    "var_4h": 0.714,
+    "var_24h": 0.714
    },
    "petrolio_wti": {
-    "ultimo": 84.12,
-    "ora": "2026-12-22T21:51:00.000-0500",
+    "ultimo": 84.09,
+    "ora": "2026-12-22T22:04:54.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.048,
-    "var_4h": -0.261,
-    "var_24h": -0.261
+    "var_1h": -0.071,
+    "var_4h": -0.296,
+    "var_24h": -0.296
    },
    "rame": {
-    "ultimo": 5.4665,
-    "ora": "2026-12-22T21:51:00.000-0500",
+    "ultimo": 5.461,
+    "ora": "2026-12-22T22:05:38.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.137,
-    "var_4h": 0.229,
-    "var_24h": 0.229
+    "var_1h": -0.392,
+    "var_4h": 0.128,
+    "var_24h": 0.128
    },
    "gld": {
     "ultimo": 329.68,
@@ -139,25 +140,25 @@
     "var_24h": 0.0
    },
    "usdcny": {
-    "ultimo": 6.7052,
-    "ora": "2026-12-22T22:01:00.000-0500",
+    "ultimo": 6.7056,
+    "ora": "2026-12-22T22:15:00.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.025,
-    "var_4h": -0.019,
-    "var_24h": -0.019
+    "var_1h": 0.022,
+    "var_4h": -0.013,
+    "var_24h": -0.013
    },
-   "punteggio_4h": -0.162,
-   "punteggio_24h": -0.106,
-   "rapporto_oro_argento": 86.71
+   "punteggio_4h": -0.171,
+   "punteggio_24h": -0.112,
+   "rapporto_oro_argento": 86.91
   },
   "etf": {
-   "gld_tonnellate_stimate": 1032.7,
+   "gld_tonnellate_stimate": 1033.3,
    "data": "2026-12-23",
    "giorni_di_storico": 45,
    "nota": "stima: azioni in circolazione x prezzo GLD / prezzo oro",
-   "flusso_5g_t": 12.4,
-   "flusso_20g_t": 0.9,
-   "punteggio": 0.036
+   "flusso_5g_t": 13.1,
+   "flusso_20g_t": 1.5,
+   "punteggio": 0.06
   },
   "nowcast_inflazione": {
    "fonte": "Cleveland Fed",
@@ -321,10 +322,6 @@
      "data": "2026-12-07"
     },
     {
-     "titolo": "China’s PBOC Adds Gold to Reserves in November as Prices Slump - Bloomberg.com",
-     "data": "2026-12-07"
-    },
-    {
      "titolo": "Central Banks Continue to Buy Gold in 2026. Should Your Retirement Account Follow? - Fortune",
      "data": "2026-12-10"
     },
@@ -333,24 +330,21 @@
      "data": "2026-12-07"
     },
     {
+     "titolo": "China’s Central Bank Buys Gold for 25th Straight Month in November - Yicai Global",
+     "data": "2026-12-08"
+    },
+    {
      "titolo": "In rare move, Australia's central bank pares gold reserves as others buy - Fort Worth Star-Telegram",
      "data": "2026-12-15"
     },
     {
-     "titolo": "China’s Central Bank Buys Gold for 25th Straight Month in November - Yicai Global",
-     "data": "2026-12-08"
+     "titolo": "In conversation with World Gold Council’s David Tait: What’s powering global gold demand - The Indian Express",
+     "data": "2026-12-21"
     }
    ],
    "pboc_mesi_di_acquisti": 25,
    "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
-  },
-  "geopolitica": {
-   "intensita_24h": 2.5041,
-   "media_30g": 2.6282,
-   "z": -0.22,
-   "allarme": false,
-   "punteggio": 0.0
   },
   "sintesi": "tagli Fed prezzati in calo"
  },
