@@ -11,7 +11,7 @@ Tutto e' calcolato da formule fisse, provate settimana per settimana dal 1990 (i
             P(S&P -5% entro 4 settimane)   = 1 / (1 + exp(2,230 - 0,639 * z))
             (stimate solo sul passato e controllate fuori campione: "detto 23%" -> vero 33%, "detto 41%" -> vero 44%)
   ALLARME   si accende con S&P 500 ad almeno -5% dal massimo storico e indice >= 70; si spegne con indice < 50
-  BUSSOLA   borsa = Nasdaq 100 contro la sua media di 50 sedute (73 giorni di calendario);
+  BUSSOLA   borsa = Nasdaq 100 contro la sua media di 50 sedute (73 giorni di calendario; borsa200: 200 sedute, 290 giorni);
             tassi = rendimento USA a 2 anni meno quello di 60 giorni prima (su / giu' oltre 0,20 punti, altrimenti fermi)
 
 L'indice NON annuncia il massimo della borsa (ai massimi era fra 27 e 59): dice se un calo gia' partito somiglia
@@ -20,6 +20,7 @@ a quelli che sono diventati crisi. Una fonte che manca non ferma nulla: finisce 
 from __future__ import annotations
 
 import json
+import logging
 import math
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -29,6 +30,7 @@ from zoneinfo import ZoneInfo
 import numpy as np
 import pandas as pd
 
+log = logging.getLogger("xau_macro")
 NY = ZoneInfo("America/New_York")
 TABELLE = Path(__file__).with_name("crisi_tabelle.json")
 BLOCCHI = {
@@ -48,7 +50,7 @@ NOMI = {
 SERIE_FRED = {"spx": "SP500", "vix": "VIXCLS", "vix3m": "VXVCLS", "baa": "BAA10Y", "curva": "T10Y3M", "ndx": "NASDAQ100", "y2": "DGS2"}
 SERIE_CNBC = {"spx": ".SPX", "ndx": ".NDX", "vix": ".VIX", "vix3m": ".VIX3M", "move": ".MOVE", "y2": "US2Y"}
 CALO_ALLARME, SOGLIA_SU, SOGLIA_GIU = -0.05, 70.0, 50.0
-SOGLIA_TASSI, GIORNI_TASSI, GIORNI_MEDIA = 0.20, 60, 73
+SOGLIA_TASSI, GIORNI_TASSI, GIORNI_MEDIA, GIORNI_MEDIA200 = 0.20, 60, 73, 290
 LOGIT_10, LOGIT_5 = (-2.461, 0.827), (-2.230, 0.639)
 INIZIO_STATO = "2024-01-02"          # l'ALLARME del 2023 era finito il 16 novembre: da qui si parte da "spento"
 AMPIEZZA = ((35, 2.0), (50, 2.5), (65, 3.9), (80, 4.7), (101, 6.3))   # escursione media dell'S&P in 4 settimane, per fascia
@@ -176,15 +178,18 @@ def bussola(ndx: pd.Series, y2: pd.Series, giorno: pd.Timestamp) -> dict:
         dopo += pd.Timedelta(days=1)
     rif = dopo - pd.Timedelta(days=1)
     n, y = calendario(ndx, rif), calendario(y2, rif)
-    out = {"bussola_borsa": 0, "bussola_tassi": 0, "bussola_ok": 0, "bussola_testo": "bussola non calcolata"}
-    if len(n) < GIORNI_MEDIA or len(y) <= GIORNI_TASSI or n.iloc[-1] != n.iloc[-1] or y.iloc[-1] != y.iloc[-1]:
+    out = {"bussola_borsa": 0, "bussola_borsa200": 0, "bussola_tassi": 0, "bussola_ok": 0, "bussola_testo": "bussola non calcolata"}
+    if len(n) >= GIORNI_MEDIA200 and n.iloc[-1] == n.iloc[-1]:      # la borsa serve anche quando mancano i tassi
+        out["bussola_borsa"] = -1 if n.iloc[-1] < n.iloc[-GIORNI_MEDIA:].mean() else 1
+        out["bussola_borsa200"] = -1 if n.iloc[-1] < n.iloc[-GIORNI_MEDIA200:].mean() else 1
+    if not out["bussola_borsa"] or len(y) <= GIORNI_TASSI or y.iloc[-1] != y.iloc[-1]:
         return out
     media, d = float(n.iloc[-GIORNI_MEDIA:].mean()), float(y.iloc[-1] - y.iloc[-1 - GIORNI_TASSI])
     if d != d:
         return out
-    borsa = -1 if n.iloc[-1] < media else 1
+    borsa = out["bussola_borsa"]
     tassi = -1 if d < -SOGLIA_TASSI else 1 if d > SOGLIA_TASSI else 0
-    return {"bussola_borsa": borsa, "bussola_tassi": tassi, "bussola_ok": 1, "bussola_testo": BUSSOLA_TESTO[(borsa, tassi)],
+    return {"bussola_borsa": borsa, "bussola_borsa200": out["bussola_borsa200"], "bussola_tassi": tassi, "bussola_ok": 1, "bussola_testo": BUSSOLA_TESTO[(borsa, tassi)],
             "nasdaq_su_media50_pct": round(100 * (float(n.iloc[-1]) / media - 1), 2), "tasso_2y": round(float(y.iloc[-1]), 3),
             "tasso_2y_var_60g": round(d, 3)}
 
@@ -200,11 +205,11 @@ def ultima_seduta_chiusa(now: datetime) -> date:
 
 
 def chiusure_cnbc(cnbc_fetch: Callable | None, vecchie: dict, now: datetime) -> tuple[dict, list[str]]:
-    """Chiusure di oggi da CNBC (solo dopo le 16:15 di New York), tenute 12 giorni finche' FRED non le pubblica."""
-    limite = (now - timedelta(days=12)).date().isoformat()
+    """Chiusura dell'ultima seduta da CNBC, tenuta 12 giorni finche' FRED non la pubblica.
+    Quota con la data dell'ultima seduta chiusa: vale l'ultimo prezzo. Quota piu' nuova (borsa aperta): vale la chiusura di ieri."""
+    limite, chiusa = (now - timedelta(days=12)).date().isoformat(), ultima_seduta_chiusa(now).isoformat()
     ok = {k: {g: v for g, v in (vecchie.get(k) or {}).items() if g >= limite} for k in SERIE_CNBC}
-    t = now.astimezone(NY)
-    if not cnbc_fetch or t.weekday() > 4 or (t.hour, t.minute) < (16, 15):
+    if not cnbc_fetch:
         return ok, []
     try:
         q = cnbc_fetch(list(SERIE_CNBC.values()))
@@ -212,8 +217,11 @@ def chiusure_cnbc(cnbc_fetch: Callable | None, vecchie: dict, now: datetime) -> 
         return ok, [f"CNBC: {type(e).__name__}"]
     for k, sym in SERIE_CNBC.items():
         r = q.get(sym) or {}
-        if r.get("last") and str(r.get("time", ""))[:10] == t.date().isoformat():
-            ok[k][t.date().isoformat()] = float(r["last"])
+        g = str(r.get("time") or "")[:10]
+        v = r.get("last") if g == chiusa else r.get("prev") if g > chiusa else None
+        if v:
+            ok[k][chiusa] = float(v)
+    log.info("indice di crisi, chiusure CNBC del %s: %s", chiusa, ", ".join(f"{k} {d[chiusa]}" for k, d in ok.items() if chiusa in d) or "nessuna")
     return ok, []
 
 
@@ -243,6 +251,8 @@ def unisci(ser: dict[str, pd.Series], cnbc: dict) -> dict[str, pd.Series]:
     for k, d in cnbc.items():
         base = out.get(k)
         if base is None or not len(base):
+            if k == "move" and d:        # del MOVE serve solo il livello: bastano le chiusure salvate
+                out[k] = pd.Series({pd.Timestamp(g): v for g, v in d.items() if 20 < v < 400}, dtype=float).sort_index()
             continue
         ult = float(base.iloc[-1])
         nuovi = {pd.Timestamp(g): v for g, v in d.items() if pd.Timestamp(g) > base.index[-1]

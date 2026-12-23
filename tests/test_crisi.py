@@ -95,6 +95,7 @@ class TestCalcola(unittest.TestCase):
         del s["y2"]
         r = crisi.calcola(s, ORA)
         self.assertEqual((r["bussola_ok"], r["bussola_tassi"]), (0, 0))
+        self.assertIn(r["bussola_borsa"], (-1, 1))
 
     def test_non_guarda_avanti(self):
         """Il numero di un giorno non cambia aggiungendo i giorni dopo."""
@@ -112,13 +113,19 @@ class TestDati(unittest.TestCase):
         self.assertEqual(f(2026, 12, 23, 21, 20), "2026-12-23")  # 16:20
         self.assertEqual(f(2026, 12, 21, 12), "2026-12-18")      # lunedi' mattina: venerdi'
 
-    def test_cnbc_solo_a_borsa_chiusa_e_solo_di_oggi(self):
-        q = lambda s: {".SPX": {"last": 7000.0, "time": "2026-12-23T16:10:00.000-0500"}, ".VIX": {"last": 17.0, "time": "2026-12-22T16:10:00"}}
-        prima, _ = crisi.chiusure_cnbc(q, {}, datetime(2026, 12, 23, 20, tzinfo=timezone.utc))
-        dopo, _ = crisi.chiusure_cnbc(q, {"spx": {"2026-12-22": 6990.0, "2026-11-01": 1.0}}, datetime(2026, 12, 23, 21, 20, tzinfo=timezone.utc))
-        self.assertEqual(prima["spx"], {})
-        self.assertEqual(dopo["spx"], {"2026-12-22": 6990.0, "2026-12-23": 7000.0})
-        self.assertEqual(dopo["vix"], {})
+    def test_chiusure_cnbc(self):
+        q = lambda s: {".SPX": {"last": 7000.0, "prev": 6990.0, "time": "2026-12-23T11:00:00.000-0500"},
+                       ".VIX": {"last": 17.0, "prev": 16.0, "time": "2026-12-22T16:10:00"}, ".NDX": {"last": 1.0, "time": "2026-12-18"}}
+        aperta, _ = crisi.chiusure_cnbc(q, {"spx": {"2026-11-01": 1.0}}, datetime(2026, 12, 23, 16, tzinfo=timezone.utc))
+        chiusa, _ = crisi.chiusure_cnbc(q, aperta, datetime(2026, 12, 23, 21, 20, tzinfo=timezone.utc))
+        self.assertEqual(aperta["spx"], {"2026-12-22": 6990.0})       # borsa aperta: vale la chiusura di ieri
+        self.assertEqual(aperta["vix"], {"2026-12-22": 17.0})         # quota di ieri: vale l'ultimo prezzo
+        self.assertEqual(aperta["ndx"], {})                           # quota vecchia: niente
+        self.assertEqual(chiusa["spx"], {"2026-12-22": 6990.0, "2026-12-23": 7000.0})
+
+    def test_move_solo_da_cnbc(self):
+        r = crisi.unisci({"spx": serie()["spx"]}, {"move": {"2026-12-22": 88.0, "2026-12-21": 9999.0}})
+        self.assertEqual(r["move"].tolist(), [88.0])
 
     def test_unisci(self):
         g = pd.bdate_range("2026-12-01", "2026-12-21")
