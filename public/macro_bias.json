@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-23T07:31:41Z",
+ "timestamp_utc": "2026-12-23T07:46:21Z",
  "bias": -0.275,
  "confidence": 0.35,
  "regime": "moderatamente sfavorevole",
@@ -51,46 +51,49 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
+  "CNBC @SI.1: assente",
+  "CNBC @CL.1: assente",
+  "CNBC @HG.1: assente",
+  "CNBC CNY=: assente",
   "notizie banche centrali: 429 Client Error: Too Many Requests for url: https://news.go",
-  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
-  "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
+  "premio Shanghai: manca il cambio USDCNY"
  ],
  "extra": {
   "peso_nel_bias": 0,
   "nota": "informazioni in prova: non cambiano il bias finche' non le confermi",
   "intraday": {
    "tasso_reale_10y": {
-    "ultimo": 2.85,
-    "ora": "2026-12-23T02:27:11.000-0500",
+    "ultimo": 2.845,
+    "ora": "2026-12-23T02:41:59.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 0.3,
-    "var_4h": -0.5,
-    "var_24h": 0.1
+    "var_1h": -0.1,
+    "var_4h": -0.9,
+    "var_24h": -0.4
    },
    "tasso_10y": {
-    "ultimo": 5.02,
-    "ora": "2026-12-23T02:30:52.000-0500",
+    "ultimo": 5.016,
+    "ora": "2026-12-23T02:45:41.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 0.7,
-    "var_4h": -0.6,
-    "var_24h": 0.9
+    "var_1h": 0.5,
+    "var_4h": -0.8,
+    "var_24h": 0.5
    },
    "tasso_2y": {
-    "ultimo": 4.85,
-    "ora": "2026-12-23T02:30:02.000-0500",
+    "ultimo": 4.848,
+    "ora": "2026-12-23T02:45:41.000-0500",
     "unita_variazioni": "pb",
     "var_1h": 0.6,
     "var_4h": 0.0,
-    "var_24h": 0.7
+    "var_24h": 0.5
    },
    "dollaro_dxy": {
-    "ultimo": 106.283,
-    "ora": "2026-12-23T02:30:53.000-0500",
+    "ultimo": 106.326,
+    "ora": "2026-12-23T02:46:01.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.037,
-    "var_4h": 0.076,
-    "var_24h": 0.164
+    "var_1h": 0.007,
+    "var_4h": 0.114,
+    "var_24h": 0.205
    },
    "vix": {
     "ultimo": 17.35,
@@ -101,36 +104,12 @@
     "var_24h": 0.0
    },
    "oro_futures": {
-    "ultimo": 3611.7,
-    "ora": "2026-12-23T02:20:45.000-0500",
+    "ultimo": 3615.2,
+    "ora": "2026-12-23T02:35:56.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.111,
-    "var_4h": -0.191,
-    "var_24h": 0.122
-   },
-   "argento": {
-    "ultimo": 41.36,
-    "ora": "2026-12-23T02:20:46.000-0500",
-    "unita_variazioni": "%",
-    "var_1h": 0.523,
-    "var_4h": -0.565,
-    "var_24h": 0.036
-   },
-   "petrolio_wti": {
-    "ultimo": 83.19,
-    "ora": "2026-12-23T02:20:45.000-0500",
-    "unita_variazioni": "%",
-    "var_1h": -0.633,
-    "var_4h": -1.059,
-    "var_24h": -1.364
-   },
-   "rame": {
-    "ultimo": 5.4475,
-    "ora": "2026-12-23T02:20:25.000-0500",
-    "unita_variazioni": "%",
-    "var_1h": 0.359,
-    "var_4h": -0.229,
-    "var_24h": -0.119
+    "var_1h": 0.219,
+    "var_4h": 0.086,
+    "var_24h": 0.219
    },
    "gld": {
     "ultimo": 329.68,
@@ -140,26 +119,17 @@
     "var_4h": 0.0,
     "var_24h": 0.0
    },
-   "usdcny": {
-    "ultimo": 6.705,
-    "ora": "2026-12-23T02:30:00.000-0500",
-    "unita_variazioni": "%",
-    "var_1h": -0.043,
-    "var_4h": -0.021,
-    "var_24h": -0.022
-   },
-   "punteggio_4h": -0.093,
-   "punteggio_24h": -0.167,
-   "rapporto_oro_argento": 87.32
+   "punteggio_4h": -0.054,
+   "punteggio_24h": -0.137
   },
   "etf": {
-   "gld_tonnellate_stimate": 1035.4,
+   "gld_tonnellate_stimate": 1034.4,
    "data": "2026-12-23",
    "giorni_di_storico": 45,
    "nota": "stima: azioni in circolazione x prezzo GLD / prezzo oro",
-   "flusso_5g_t": 15.2,
-   "flusso_20g_t": 3.6,
-   "punteggio": 0.143
+   "flusso_5g_t": 14.2,
+   "flusso_20g_t": 2.6,
+   "punteggio": 0.104
   },
   "nowcast_inflazione": {
    "fonte": "Cleveland Fed",
@@ -307,6 +277,13 @@
    "variazione_4sett_pct_oi": 2.1,
    "flusso_z": 0.53,
    "punteggio_flusso": 0.342
+  },
+  "geopolitica": {
+   "intensita_24h": 2.5041,
+   "media_30g": 2.6282,
+   "z": -0.22,
+   "allarme": false,
+   "punteggio": 0.0
   },
   "sintesi": "tagli Fed prezzati in calo"
  },
