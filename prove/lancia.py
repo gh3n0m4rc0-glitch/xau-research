@@ -1,2 +1,2 @@
 import subprocess, sys
-subprocess.run([sys.executable, "prove/sonda3.py"], stdout=open("prove/sonda3.txt", "w"), stderr=subprocess.STDOUT)
+subprocess.run([sys.executable, "prove/giro.py"], stdout=open("prove/giro.txt", "w"), stderr=subprocess.STDOUT)
