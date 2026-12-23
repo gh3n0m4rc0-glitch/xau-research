@@ -3,12 +3,11 @@
 Dati ufficiali SEC (Form 3/4/5, pubblico dominio), un pacchetto a trimestre. Stesso filtro del servizio: modulo 4, dirigente o
 consigliere, acquisti sul mercato (codice P) da almeno 25 mila dollari. Scrive i conti di ogni giorno, non i nomi.
 """
-import io, os, sys, time, zipfile
+import io, os, re, sys, time, zipfile
 from concurrent.futures import ThreadPoolExecutor
-from datetime import date
 import pandas as pd, requests
 
-BASE = "https://www.sec.gov/files/datastandardsinnovation/data/insider-transactions-data-sets/"
+PAGINA = "https://www.sec.gov/data-research/sec-markets-data/insider-transactions-data-sets"
 CONTATTO = os.environ.get("SEC_CONTATTO", "").strip()
 MINIMO = 25_000
 
@@ -32,9 +31,16 @@ def filtra(z: zipfile.ZipFile) -> pd.DataFrame:
     return x[["giorno", "azienda", "comprato", "venduto"]].reset_index(drop=True)
 
 
-def scarica(q: str) -> pd.DataFrame | None:
+def chiedi(u: str):
+    return requests.get(u, headers={"User-Agent": f"macro-data-service {CONTATTO}"}, timeout=90)
+
+
+def scarica(u: str) -> pd.DataFrame | None:
+    q = u.rsplit("/", 1)[-1][:6]
     for prova in range(3):
-        r = requests.get(BASE + q + "_form345.zip", headers={"User-Agent": f"macro-data-service {CONTATTO}"}, timeout=90)
+        r = chiedi(u)
+        if r.status_code == 404:
+            break
         if r.ok:
             x = filtra(zipfile.ZipFile(io.BytesIO(r.content)))
             print(q, len(r.content) // 10**6, "MB", len(x), flush=True)
@@ -57,8 +63,11 @@ def conti(x: pd.DataFrame, giorni: int = 14) -> pd.DataFrame:
 if __name__ == "__main__":
     if not CONTATTO:
         sys.exit("manca SEC_CONTATTO")
-    oggi = date.today()
-    trimestri = [f"{a}q{q}" for a in range(2006, oggi.year + 1) for q in range(1, 5) if (a, q) < (oggi.year, (oggi.month + 2) // 3)]
+    r = chiedi(PAGINA)
+    trimestri = sorted({"https://www.sec.gov" + u if u.startswith("/") else u for u in re.findall(r'href="([^"]+_form345\.zip)"', r.text)}, key=lambda u: u.rsplit("/", 1)[-1])
+    print("pagina", r.status_code, len(trimestri), "pacchetti", trimestri[:1], trimestri[-1:], flush=True)
+    if len(trimestri) < 40:
+        sys.exit("elenco non trovato")
     with ThreadPoolExecutor(3) as e:
         pezzi = [p for p in e.map(scarica, trimestri) if p is not None]
     x = pd.concat(pezzi, ignore_index=True)
