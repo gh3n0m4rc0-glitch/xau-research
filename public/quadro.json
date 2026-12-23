@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-23T22:16:52Z",
+ "timestamp_utc": "2026-12-23T22:32:09Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
  "sintesi": "Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale.",
@@ -42,7 +42,7 @@
      {
       "spinta": "dollaro",
       "su": true,
-      "punti": -0.37
+      "punti": -0.42
      },
      {
       "spinta": "inflazione attesa",
@@ -55,7 +55,7 @@
       "punti": 0.03
      }
     ],
-    "non_spiegato": -3.44,
+    "non_spiegato": -3.4,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
     "testo": "Oro -2,6% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
@@ -203,8 +203,8 @@
   },
   "EURUSD": {
    "nome": "euro",
-   "prezzo": 1.0685,
-   "var_1g_pct": 0.1,
+   "prezzo": 1.068,
+   "var_1g_pct": 0.06,
    "ampiezza": {
     "nome": "euro",
     "giorno": "2026-12-24",
@@ -221,13 +221,13 @@
     ],
     "solita_pct": 0.59,
     "livello": "normale",
-    "fatta_finora_pct": 0.1,
+    "fatta_finora_pct": 0.31,
     "eventi": [],
-    "testo": "Euro: attesi circa 63 pip fra massimo e minimo (0,59%), 8 volte su 10 fra 38 e 98; normale; già fatto 0,10%."
+    "testo": "Euro: attesi circa 63 pip fra massimo e minimo (0,59%), 8 volte su 10 fra 38 e 98; normale; già fatto 0,31%."
    },
    "perche": {
     "giorni": 5,
-    "movimento": -0.36,
+    "movimento": -0.4,
     "da": [
      {
       "spinta": "oro",
@@ -250,7 +250,7 @@
       "punti": -0.09
      }
     ],
-    "non_spiegato": -0.36,
+    "non_spiegato": -0.41,
     "quota_spiegata_di_solito": 0.19,
     "strano": false,
     "testo": "Euro -0,4% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (19%), si muove per conto suo."
@@ -270,7 +270,7 @@
   },
   "GBPUSD": {
    "nome": "sterlina",
-   "prezzo": 1.2756,
+   "prezzo": 1.2757,
    "var_1g_pct": 0.05,
    "ampiezza": {
     "nome": "sterlina",
@@ -288,9 +288,9 @@
     ],
     "solita_pct": 0.58,
     "livello": "normale",
-    "fatta_finora_pct": 0.08,
+    "fatta_finora_pct": 0.1,
     "eventi": [],
-    "testo": "Sterlina: attesi circa 71 pip fra massimo e minimo (0,56%), 8 volte su 10 fra 44 e 115; normale; già fatto 0,08%."
+    "testo": "Sterlina: attesi circa 71 pip fra massimo e minimo (0,56%), 8 volte su 10 fra 44 e 115; normale; già fatto 0,10%."
    },
    "perche": {
     "giorni": 5,
@@ -299,7 +299,7 @@
      {
       "spinta": "euro",
       "su": false,
-      "punti": -0.32
+      "punti": -0.36
      },
      {
       "spinta": "borse",
@@ -317,10 +317,10 @@
       "punti": 0.01
      }
     ],
-    "non_spiegato": -0.0,
+    "non_spiegato": 0.05,
     "quota_spiegata_di_solito": 0.76,
     "strano": false,
-    "testo": "Sterlina -0,2% in 5 giorni: -0,3 dall'euro giù, +0,1 dalle borse su, -0,0 da altro."
+    "testo": "Sterlina -0,2% in 5 giorni: -0,4 dall'euro giù, +0,1 dalle borse su, +0,0 da altro."
    },
    "vento": {
     "punteggio": -0.33,
@@ -337,8 +337,8 @@
   },
   "USDJPY": {
    "nome": "dollaro contro yen",
-   "prezzo": 161.77,
-   "var_1g_pct": -0.04,
+   "prezzo": 161.79,
+   "var_1g_pct": -0.02,
    "ampiezza": {
     "nome": "dollaro contro yen",
     "giorno": "2026-12-24",
@@ -355,13 +355,13 @@
     ],
     "solita_pct": 0.5,
     "livello": "più stretto del solito",
-    "fatta_finora_pct": null,
+    "fatta_finora_pct": 0.01,
     "eventi": [],
-    "testo": "Dollaro contro yen: attesi circa 66 pip fra massimo e minimo (0,41%), 8 volte su 10 fra 39 e 112; più stretto del solito."
+    "testo": "Dollaro contro yen: attesi circa 66 pip fra massimo e minimo (0,41%), 8 volte su 10 fra 39 e 112; più stretto del solito; già fatto 0,01%."
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.16,
+    "movimento": 0.17,
     "da": [
      {
       "spinta": "paura in borsa",
@@ -384,7 +384,7 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.24,
+    "non_spiegato": 0.25,
     "quota_spiegata_di_solito": 0.16,
     "strano": false,
     "testo": "Dollaro contro yen +0,2% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (16%), si muove per conto suo."
@@ -866,7 +866,7 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 127,
+  "titoli_letti": 126,
   "temi": [
    {
     "tema": "inflazione",
@@ -1028,9 +1028,9 @@
     "voce": "Oro: future contro spot",
     "valore": 3641.4,
     "fonte": "CNBC, Comex",
-    "secondo_valore": 3620.81,
+    "secondo_valore": 3617.9,
     "seconda_fonte": "CNBC, spot",
-    "differenza": 0.569,
+    "differenza": 0.65,
     "unita": "%",
     "ok": true,
     "nota": "il future vale un po' di più dello spot: è normale"
@@ -1175,9 +1175,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-23T22:16:52Z"
+   "letta": "2026-12-23T22:32:09Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 76.0
+ "secondi": 21.1
 }
