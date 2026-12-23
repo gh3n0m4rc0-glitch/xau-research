@@ -20,39 +20,14 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
-      # Dopo, a parte: i file dei bot sono gia' pubblicati e qui non si toccano. Se questo pezzo si rompe il giro resta buono.
-      # Le serie scaricate restano nella cache di Actions (.deposito), non nel repository: se sparisce si rifa' da sola.
-      - name: Riprendi il deposito del quadro
-        continue-on-error: true
-        uses: actions/cache/restore@v4
-        with:
-          path: .deposito
-          key: provaq-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: provaq-
-      - name: Quadro con tutte le altre fonti (peso zero nei bot)
-        id: quadro
-        continue-on-error: true
-        timeout-minutes: 4
+      - name: Conteggio degli acquisti dei dirigenti dal 2006 (dati ufficiali SEC, una volta sola)
+        timeout-minutes: 13
         env:
-          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
           SEC_CONTATTO: ${{ secrets.SEC_CONTATTO }}
-        run: python -m xau_macro.quadro
-      - name: Metti via il deposito
-        if: steps.quadro.outcome == 'success'
-        continue-on-error: true
-        uses: actions/cache/save@v4
-        with:
-          path: .deposito
-          key: provaq-${{ github.run_id }}-${{ github.run_attempt }}
-      - name: Pubblica il quadro
-        if: steps.quadro.outcome == 'success'
-        continue-on-error: true
+        run: python prove/sec_storia.py
+      - name: Pubblica i conti
         run: |
           git config user.name "ricerca-bot"
           git config user.email "ricerca-bot@users.noreply.github.com"
-          git add public
-          git diff --cached --quiet || git commit -m "quadro $(date -u +%FT%TZ)"
-          for i in 1 2 3; do
-            git pull --rebase --autostash && git push && break
-            sleep 5
-          done
+          git add prove/sec_conti.csv
+          git commit -m "conti SEC" && git pull --rebase --autostash && git push
