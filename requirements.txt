@@ -1,6 +1,7 @@
 requests>=2.31
 pandas>=2.0
 numpy>=1.24
+xlrd>=2.0           # indice delle tensioni di guerra (file .xls)
 anthropic>=0.40     # analisi news, pre-news e comitato AI (serve ANTHROPIC_API_KEY)
 # opzionali:
 # databento>=0.40   # order flow reale futures oro CME (serve DATABENTO_API_KEY)
