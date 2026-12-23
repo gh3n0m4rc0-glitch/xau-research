@@ -9,6 +9,7 @@ Uso:
 Scrive nella cartella dati del cBot:
     macro_bias.json       bias macro+news, confidenza, HALT, viste pre-news (pre_news)
     news_calendar.json    eventi USD rilevanti in UTC (tier 1/2/3)
+    crisi.json            indice di crisi 0-100, stato ALLARME e bussola macro (letto dai quattro bot)
     volume_levels.json    order flow reale futures CME (se DATABENTO_API_KEY)
     ai_committee.json     vista sintetica del comitato AI (se ANTHROPIC_API_KEY)
     committee_minutes.md  verbale leggibile dell'ultima riunione
@@ -27,7 +28,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from . import committee, engine, extra, knowledge, llm, news, orderflow, prenews, sources, terminale
+from . import committee, crisi, engine, extra, knowledge, llm, news, orderflow, prenews, sources, terminale
 
 log = logging.getLogger("xau_macro")
 HERE = Path(__file__).resolve().parent.parent
@@ -50,6 +51,7 @@ DEFAULT_CONFIG = {
     "extra_enabled": True,
     "extra_budget_seconds": 300,
     "terminale_enabled": True,          # terminale macro settimanale (knowledge/terminale.json), peso zero
+    "crisi_enabled": True,              # indice di crisi, stato ALLARME e bussola: public/crisi.json, letto dai quattro bot
     "terminale_refresh_hours": 2,       # COT, prezzi e FRED del terminale si riprendono al massimo ogni 2 ore
     # False = peso zero vero: il terminale va nel file e nel pannello dell'EA, ma NON agli analisti AI (che muovono il bias
     # con le news e il comitato). Metterlo a true solo quando la pagella del terminale regge per 8-12 settimane.
@@ -219,6 +221,15 @@ def run_once(cfg: dict, force_committee: bool = False) -> dict:
         except Exception as e:
             log.warning("terminale non calcolato: %s", type(e).__name__)
             term_missing = [f"terminale: errore {type(e).__name__}"]
+
+    # 2d) indice di crisi, stato ALLARME e bussola macro (file a parte, letto dai quattro bot)
+    if cfg.get("crisi_enabled", True):
+        try:
+            cr = crisi.run(out_dir / "crisi.json", now, sources.fetch_fred, extra.fetch_yahoo, extra.fetch_cnbc)
+            write_atomic(out_dir / "crisi.json", json.dumps(cr, ensure_ascii=False, indent=1))
+            log.info("Crisi: indice %.1f, fase %s, allarme %d, %s, mancanti %d", cr["indice_crisi"], cr["fase"], cr["allarme"], cr["bussola_testo"], len(cr["mancanti"]))
+        except Exception as e:     # resta l'ultimo file buono: i bot ne controllano la data
+            log.warning("indice di crisi non calcolato: %s", type(e).__name__)
 
     # 3) order flow CME (opzionale)
     of = read_json(out_dir / "volume_levels.json")
