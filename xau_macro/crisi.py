@@ -332,6 +332,9 @@ def run(out_path: Path, now: datetime, fred_fetch: Callable, yahoo_fetch: Callab
     inizio = (now - timedelta(days=3640)).strftime("%Y-%m-%d")
     ser, mancanti = raccogli(fred_fetch, yahoo_fetch, inizio)
     cnbc, m2 = chiusure_cnbc(cnbc_fetch, vecchio.get("chiusure_cnbc") or {}, now)
-    out = calcola(unisci(ser, cnbc), now, mancanti + m2)
+    tutte = unisci(ser, cnbc)
+    if "move" in tutte:                      # Yahoo ha detto di no ma la quota CNBC c'e'
+        mancanti = [m for m in mancanti if not m.startswith("MOVE")]
+    out = calcola(tutte, now, mancanti + m2)
     out["chiusure_cnbc"] = cnbc
     return out
