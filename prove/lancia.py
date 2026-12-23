@@ -1,2 +1,2 @@
 import runpy
-runpy.run_path("prove/sonda.py", run_name="__main__")
+runpy.run_path("prove/storici.py", run_name="__main__")
