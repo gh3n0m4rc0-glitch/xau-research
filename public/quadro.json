@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-23T21:33:35Z",
+ "timestamp_utc": "2026-12-23T21:46:40Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
  "sintesi": "Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, il resto normale.",
@@ -8,8 +8,8 @@
  "mercati": {
   "XAUUSD": {
    "nome": "oro",
-   "prezzo": 3638.3,
-   "var_1g_pct": 0.86,
+   "prezzo": 3637.8,
+   "var_1g_pct": 0.85,
    "ampiezza": {
     "nome": "oro",
     "giorno": "2026-12-23",
@@ -32,7 +32,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": -0.01,
+    "movimento": -0.03,
     "da": [
      {
       "spinta": "paura in borsa",
@@ -42,7 +42,7 @@
      {
       "spinta": "dollaro",
       "su": false,
-      "punti": 0.11
+      "punti": 0.1
      },
      {
       "spinta": "inflazione attesa",
@@ -204,8 +204,8 @@
   },
   "EURUSD": {
    "nome": "euro",
-   "prezzo": 1.0675,
-   "var_1g_pct": -0.21,
+   "prezzo": 1.0673,
+   "var_1g_pct": -0.23,
    "ampiezza": {
     "nome": "euro",
     "giorno": "2026-12-23",
@@ -228,7 +228,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.08,
+    "movimento": 0.07,
     "da": [
      {
       "spinta": "borse",
@@ -251,7 +251,7 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": -0.25,
+    "non_spiegato": -0.27,
     "quota_spiegata_di_solito": 0.18,
     "strano": false,
     "testo": "Euro +0,1% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (18%), si muove per conto suo."
@@ -271,7 +271,7 @@
   },
   "GBPUSD": {
    "nome": "sterlina",
-   "prezzo": 1.2751,
+   "prezzo": 1.2752,
    "var_1g_pct": -0.3,
    "ampiezza": {
     "nome": "sterlina",
@@ -310,7 +310,7 @@
      {
       "spinta": "euro",
       "su": true,
-      "punti": 0.08
+      "punti": 0.06
      },
      {
       "spinta": "differenza dei tassi",
@@ -318,7 +318,7 @@
       "punti": 0.01
      }
     ],
-    "non_spiegato": -0.34,
+    "non_spiegato": -0.32,
     "quota_spiegata_di_solito": 0.76,
     "strano": false,
     "testo": "Sterlina -0,0% in 5 giorni: +0,3 dalle borse su, -0,3 da altro."
@@ -338,8 +338,8 @@
   },
   "USDJPY": {
    "nome": "dollaro contro yen",
-   "prezzo": 161.81,
-   "var_1g_pct": 0.09,
+   "prezzo": 161.84,
+   "var_1g_pct": 0.11,
    "ampiezza": {
     "nome": "dollaro contro yen",
     "giorno": "2026-12-23",
@@ -362,7 +362,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": -0.25,
+    "movimento": -0.23,
     "da": [
      {
       "spinta": "paura in borsa",
@@ -385,10 +385,10 @@
       "punti": 0.08
      }
     ],
-    "non_spiegato": -0.4,
+    "non_spiegato": -0.38,
     "quota_spiegata_di_solito": 0.16,
     "strano": false,
-    "testo": "Dollaro contro yen -0,3% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (16%), si muove per conto suo."
+    "testo": "Dollaro contro yen -0,2% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (16%), si muove per conto suo."
    },
    "vento": {
     "punteggio": 1.06,
@@ -867,23 +867,15 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 126,
+  "titoli_letti": 125,
   "temi": [
    {
     "tema": "inflazione",
-    "titoli": 29,
-    "quota_pct": 23,
+    "titoli": 28,
+    "quota_pct": 22,
     "quota_solita_pct": null,
     "in_accelerazione": false,
     "esempio": "Spot gold slips below $3,600/oz as U.S. Core PCE rises 0.2% in November, final GDP rises 4.3% in Q3 - Kitco"
-   },
-   {
-    "tema": "guerra",
-    "titoli": 9,
-    "quota_pct": 7,
-    "quota_solita_pct": null,
-    "in_accelerazione": false,
-    "esempio": "Pakistani airstrike in Afghanistan kills 12, Taliban says, amid mine attack tensions - Reuters"
    },
    {
     "tema": "Fed severa",
@@ -892,6 +884,14 @@
     "quota_solita_pct": null,
     "in_accelerazione": false,
     "esempio": "Gold slides below $3,600 as US PCE data keeps Fed rate hike expectations intact - FXStreet"
+   },
+   {
+    "tema": "guerra",
+    "titoli": 8,
+    "quota_pct": 6,
+    "quota_solita_pct": null,
+    "in_accelerazione": false,
+    "esempio": "Pakistani airstrike in Afghanistan kills 12, Taliban says, amid mine attack tensions - Reuters"
    },
    {
     "tema": "petrolio",
@@ -1027,44 +1027,44 @@
    },
    {
     "voce": "Oro: future contro spot",
-    "valore": 3638.3,
+    "valore": 3637.8,
     "fonte": "CNBC, Comex",
-    "secondo_valore": 3622.86,
+    "secondo_valore": 3623.79,
     "seconda_fonte": "CNBC, spot",
-    "differenza": 0.426,
+    "differenza": 0.387,
     "unita": "%",
     "ok": true,
     "nota": "il future vale un po' di più dello spot: è normale"
    },
    {
     "voce": "Euro-dollaro",
-    "valore": 1.0675,
+    "valore": 1.0673,
     "fonte": "CNBC",
     "secondo_valore": 1.0678,
     "seconda_fonte": "BCE, fixing delle 14:15",
-    "differenza": -0.028,
+    "differenza": -0.047,
     "unita": "%",
     "ok": true,
     "nota": "orari diversi nella stessa giornata"
    },
    {
     "voce": "Sterlina-dollaro",
-    "valore": 1.2751,
+    "valore": 1.2752,
     "fonte": "CNBC",
     "secondo_valore": 1.2762,
     "seconda_fonte": "BCE, fixing delle 14:15",
-    "differenza": -0.086,
+    "differenza": -0.078,
     "unita": "%",
     "ok": true,
     "nota": "orari diversi nella stessa giornata"
    },
    {
     "voce": "Dollaro-yen",
-    "valore": 161.81,
+    "valore": 161.84,
     "fonte": "CNBC",
     "secondo_valore": 161.763,
     "seconda_fonte": "BCE, fixing delle 14:15",
-    "differenza": 0.029,
+    "differenza": 0.048,
     "unita": "%",
     "ok": true,
     "nota": "orari diversi nella stessa giornata"
@@ -1176,9 +1176,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-23T21:31:47Z"
+   "letta": "2026-12-23T21:46:40Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 2.4
+ "secondi": 34.1
 }
