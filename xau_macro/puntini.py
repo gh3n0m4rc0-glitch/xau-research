@@ -176,6 +176,27 @@ def leggi(g: pd.DataFrame, storia: dict | None = None) -> list[dict]:
     return out
 
 
+def ultimi(g: pd.DataFrame, giorni: int = 90, quanti: int = 6) -> list[dict]:
+    """Gli ultimi puntini che si sono accesi e poi spenti, e cosa ha fatto davvero il mercato nei 5 giorni dopo."""
+    a = attivi(misure(g))
+    out = []
+    for rid, m, _, titolo, _s in REGOLE:
+        c, p = a[rid].values, g[m]
+        for i in range(max(1, len(c) - giorni), len(c)):
+            if not c[i] or c[i - 1] or c[-1] and c[i:].all():          # solo il primo giorno; quelli ancora accesi stanno gia' in `leggi`
+                continue
+            j = i + 5
+            out.append({"id": rid, "mercato": NOMI[m], "titolo": titolo, "acceso": a.index[i].strftime("%Y-%m-%d"),
+                        "dopo_5g_pct": round(float(100 * (p.iloc[j] / p.iloc[i] - 1)), 2) if j < len(p) and p.iloc[i] == p.iloc[i] and p.iloc[j] == p.iloc[j] else None})
+    out.sort(key=lambda x: x["acceso"], reverse=True)
+    visti, uno = set(), []
+    for x in out:                                                      # di ogni regola solo l'ultima volta
+        if x["id"] not in visti:
+            visti.add(x["id"])
+            uno.append(x)
+    return uno[:quanti]
+
+
 # ------------------------------------------------------------------ perche' si e' mosso
 SPINTE = {
     "xau": {"dollaro": "dol", "tassi reali": "ry", "inflazione attesa": "be", "paura in borsa": "vix"},
@@ -220,10 +241,10 @@ def spiega(g: pd.DataFrame, giorni: int = 5, finestra: int = 252) -> dict[str, d
         tot = float(y.tail(giorni).sum())
         resto = tot - float(ult.sum())
         nomi = {v: k for k, v in sp.items()}
-        parti = sorted(({"spinta": nomi[c], "punti": round(float(v), 2)} for c, v in zip(cols, ult)), key=lambda p: -abs(p["punti"]))
+        parti = sorted(({"spinta": nomi[c], "su": bool(z > 0), "punti": round(float(v), 2)} for c, v, z in zip(cols, ult, x.tail(giorni).sum().values)), key=lambda p: -abs(p["punti"]))
         solito = float(y.iloc[prima].std() * giorni ** .5 * max(.1, 1 - r2) ** .5)
         out[m] = {"giorni": giorni, "movimento": round(tot, 2), "da": parti, "non_spiegato": round(resto, 2),
-                  "quota_spiegata_di_solito": round(float(r2), 2), "strano": bool(abs(resto) > 1.6 * solito), "testo": _testo(m, tot, parti, resto, solito, giorni)}
+                  "quota_spiegata_di_solito": round(float(r2), 2), "strano": bool(abs(resto) > 1.6 * solito), "testo": _testo(m, tot, parti, resto, solito, giorni, float(r2))}
     return out
 
 
@@ -231,8 +252,14 @@ def _it(x: float) -> str:
     return f"{x:+.1f}".replace(".", ",")
 
 
-def _testo(m: str, tot: float, parti: list[dict], resto: float, solito: float, giorni: int) -> str:
-    nome = NOMI[m][0].upper() + NOMI[m][1:]
-    forti = [f"{p['spinta']} {_it(p['punti'])}" for p in parti if abs(p["punti"]) >= .1][:3]
-    fine = f"il resto ({_it(resto)}) non si spiega con le solite cause" if abs(resto) > 1.6 * solito else f"altro {_it(resto)}"
-    return f"{nome} {_it(tot)}% in {giorni} giorni: " + ", ".join(forti + [fine]) + "."
+DA = {"dollaro": "dal dollaro", "tassi reali": "dai tassi reali", "inflazione attesa": "dall'inflazione attesa", "paura in borsa": "dalla paura in borsa", "differenza dei tassi": "dalla differenza dei tassi",
+      "borse": "dalle borse", "oro": "dall'oro", "euro": "dall'euro", "tassi USA a 10 anni": "dai tassi USA a 10 anni", "tassi USA a 2 anni": "dai tassi USA a 2 anni"}
+
+
+def _testo(m: str, tot: float, parti: list[dict], resto: float, solito: float, giorni: int, r2: float) -> str:
+    nome = f"{NOMI[m][0].upper() + NOMI[m][1:]} {_it(tot)}% in {giorni} giorni"
+    if r2 < .25:
+        return f"{nome}: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti ({round(100 * max(0.0, r2))}%), si muove per conto suo."
+    forti = [f"{_it(p['punti'])} {DA[p['spinta']]} {'su' if p['su'] else 'giu' + chr(39)}" for p in parti if abs(p["punti"]) >= .1][:3]
+    fine = f"{_it(resto)} non si spiega con le solite cause" if abs(resto) > 1.6 * solito else f"{_it(resto)} da altro"
+    return f"{nome}: " + ", ".join(forti + [fine]) + "."

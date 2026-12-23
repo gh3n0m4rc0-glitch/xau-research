@@ -710,6 +710,7 @@ def run(cartella: Path, now: datetime, fred: Callable | None = None, calendario:
     eventi = sicuro("calendario", lambda: prima_dei_dati(calendario or [], dati(f, "uscite") or [], now), [])
     amp = sicuro("ampiezza", lambda: ampiezza.prevedi(g, eventi_di_oggi(calendario or [], f, now), now, quote), {})
     pun = sicuro("puntini", lambda: puntini.leggi(g), []) if lunga else []
+    ult = sicuro("puntini passati", lambda: puntini.ultimi(g), []) if lunga else []
     spieg = sicuro("spiegazioni", lambda: puntini.spiega(g), {}) if lunga else {}
     ven = sicuro("vento", lambda: venti(mis), {}) if len(mis) else {}
     con = sicuro("controllo", lambda: controlla(quote, g, f, strada), {})
@@ -728,7 +729,7 @@ def run(cartella: Path, now: datetime, fred: Callable | None = None, calendario:
     gu, ep, po = dati(f, "guerra") or {}, dati(f, "incertezza") or {}, dati(f, "politica") or {}
     out = {
         "versione": 1, "timestamp_utc": fonti.iso(now), "peso_nei_bot": 0, "nota": "informazioni: nessun bot cambia i trade per questo file",
-        "sintesi": sintesi(strada, sol, amp, pun, camb, con), "cambiato": camb, "mercati": mercati, "puntini": pun, "strada_fed": strada,
+        "sintesi": sintesi(strada, sol, amp, pun, camb, con), "cambiato": camb, "mercati": mercati, "puntini": pun, "puntini_ultimi": ult, "strada_fed": strada,
         "altre_banche": {"scommesse": {b: v[:3] for b, v in (pol.get("banche") or {}).items() if b != "fed"},
                          "differenza_tassi_2a_pb": differenze, "ultime": ban},
         "soldi": sol, "chi_compra": chi, "stress": {k: v for k, v in (dati(f, "stress_ofr") or {}).items() if k != "serie"},
@@ -741,8 +742,22 @@ def run(cartella: Path, now: datetime, fred: Callable | None = None, calendario:
     return pulisci(out)
 
 
+ACCENTI = {"e'": "è", "piu'": "più", "giu'": "giù", "gia'": "già", "puo'": "può", "cosi'": "così", "perche'": "perché", "ne'": "né", "si'": "sì", "liquidita'": "liquidità", "difficolta'": "difficoltà",
+           "volatilita'": "volatilità", "meta'": "metà", "citta'": "città", "velocita'": "velocità", "sara'": "sarà", "finche'": "finché"}
+_ACC = re.compile(r"(?<![A-Za-zà-ù])(c')?(" + "|".join(ACCENTI) + r")(?![A-Za-z])", re.I)
+
+
+def accenti(t: str) -> str:
+    def cambia(m):
+        v = ACCENTI[m.group(2).lower()]
+        return (m.group(1) or "") + (v[0].upper() + v[1:] if m.group(2)[0].isupper() else v)
+    return _ACC.sub(cambia, t)
+
+
 def pulisci(x):
-    """Niente NaN nei file: chi legge il JSON non li accetta."""
+    """Niente NaN nei file (chi legge il JSON non li accetta) e accenti veri nei testi."""
+    if isinstance(x, str):
+        return accenti(x)
     if isinstance(x, dict):
         return {k: pulisci(v) for k, v in x.items()}
     if isinstance(x, (list, tuple)):
