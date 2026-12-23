@@ -42,7 +42,8 @@ jobs:
           git add public
           git diff --cached --quiet || git commit -m "aggiornamento $(date -u +%FT%TZ)"
           for i in 1 2 3; do
-            git pull --rebase --autostash && git push && break
+            git pull --rebase --autostash -X theirs && git push && break  # due giri insieme: vince il file piu' nuovo
+            git rebase --abort 2>/dev/null || true
             sleep 5
           done
  
@@ -80,6 +81,7 @@ jobs:
           git add public
           git diff --cached --quiet || git commit -m "quadro $(date -u +%FT%TZ)"
           for i in 1 2 3; do
-            git pull --rebase --autostash && git push && break
+            git pull --rebase --autostash -X theirs && git push && break  # due giri insieme: vince il file piu' nuovo
+            git rebase --abort 2>/dev/null || true
             sleep 5
           done

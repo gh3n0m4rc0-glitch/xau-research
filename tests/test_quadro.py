@@ -217,6 +217,12 @@ class TestQuadro(unittest.TestCase):
         self.assertEqual(ampiezza.numero(12345.678, 1), "12.345,7")
         self.assertEqual(quadro.pulisci(["E' giu', c'e' un po' di piu' liquidita'", "China's 'war' banks' talk"]), ["È giù, c'è un po' di più liquidità", "China's 'war' banks' talk"])
 
+    def test_dirigenti_contro_lo_stesso_periodo(self):
+        i = {"aziende": 125, "giorni": 14}
+        dic, mar = (quadro.giudizio_dirigenti(i, datetime(2026, m, 23, tzinfo=timezone.utc)) for m in (12, 3))
+        self.assertTrue(0 <= mar["percentile_storico"] < dic["percentile_storico"] <= 100)       # a marzo si compra sempre di piu' che a Natale
+        self.assertEqual(quadro.giudizio_dirigenti({"aziende": 125, "giorni": 7}), {})
+
     def test_dirigenti_solo_a_lettura_finita(self):
         i = {"giorni": 14, "acquisti": 90, "aziende": 60, "a_gruppi": [{"azienda": "Alfa"}]}
         self.assertEqual(quadro.chi_compra({"dirigenti": {"dati": {**i, "moduli_letti_pct": 40}}})["testo"], "")
