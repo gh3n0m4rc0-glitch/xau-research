@@ -17,6 +17,7 @@ import pandas as pd
 
 STORIA = Path(__file__).with_name("puntini_storia.json")
 NOMI = {"xau": "oro", "nas": "Nasdaq", "dow": "Dow", "spx": "S&P 500", "eur": "euro", "gbp": "sterlina", "jpy": "dollaro contro yen"}
+ARTICOLI = {"oro": "l'oro", "Nasdaq": "il Nasdaq", "Dow": "il Dow", "S&P 500": "l'S&P 500", "euro": "l'euro", "sterlina": "la sterlina", "dollaro contro yen": "il dollaro contro yen"}
 MERCATI = {"XAUUSD": "xau", "US100": "nas", "US30": "dow", "EURUSD": "eur", "GBPUSD": "gbp", "USDJPY": "jpy"}
 COLONNE = ("xau", "nas", "spx", "dow", "eur", "gbp", "jpy", "y2", "y10", "ry", "be", "vix", "vix3m", "gvz", "baa", "ofr",
            "ofr_credito", "nfci", "liq", "dix", "gex", "de2", "jp2", "gb2", "gpr", "tp")
@@ -152,7 +153,7 @@ def frase_storica(s: dict | None, nome: str) -> str:
         return "Pochi casi nel passato per dire altro."
     amp = s["ampiezza_5g"]
     a = "movimenti piu' larghi del solito" if amp >= 1.15 else "movimenti piu' stretti del solito" if amp <= .87 else "movimenti come al solito"
-    v = f"dopo 5 giorni {nome} era piu' in alto {s['su_5g']} volte su 100 (di solito {s['su_5g_normale']})"
+    v = f"dopo 5 giorni {ARTICOLI.get(nome, nome)} era piu' in alto {s['su_5g']} volte su 100 (di solito {s['su_5g_normale']})"
     fine = "nessun vantaggio sul verso" if abs(s.get("t_max", 0)) < 3 else "un indizio sul verso, da confermare"
     return f"{s['volte']} volte dal {s['dal']}: {v}, {a}. {fine[0].upper() + fine[1:]}."
 

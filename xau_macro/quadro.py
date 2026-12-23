@@ -559,7 +559,7 @@ def cambiato(ora: dict, cache: dict, now: datetime, poly: list[dict]) -> list[di
             d, u = 100 * (b / a - 1), "%"
         if abs(d) >= s:
             nome = "scommessa su un rialzo della Fed" if k == "chance Fed" else k
-            out.append({"cosa": nome, "variazione": round(d, 2), "unita": u, "peso": round(abs(d) / s, 1), "testo": f"{nome[0].upper() + nome[1:]} {'+' if d > 0 else ''}{d:.1f} {u}".replace(".", ",") + (f" in {da:.0f} ore" if abs(da - 24) > 6 else "")})
+            out.append({"cosa": nome, "variazione": round(d, 2), "unita": u, "peso": round(abs(d) / s, 1), "testo": f"{nome[0].upper() + nome[1:]} {'+' if d > 0 else ''}{d:.1f}{'' if u == '%' else ' '}{u}".replace(".", ",") + (f" in {da:.0f} ore" if abs(da - 24) > 6 else "")})
     for t in poly or []:
         if abs(t.get("var_24h_pct") or 0) >= 8:
             out.append({"cosa": t["domanda"], "variazione": t["var_24h_pct"], "unita": "punti", "peso": round(abs(t["var_24h_pct"]) / 8, 1), "testo": f"Scommesse: \"{t['domanda']}\" {t['var_24h_pct']:+.0f} punti, ora {t['chance_pct']:.0f}%"})
