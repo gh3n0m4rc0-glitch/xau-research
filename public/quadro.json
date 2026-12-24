@@ -1,16 +1,16 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-24T23:16:29Z",
+ "timestamp_utc": "2026-12-24T23:31:35Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
- "sintesi": "Nelle ultime 24 ore: bitcoin +4,2%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale. Da notare: la borsa sale ma fuori borsa si compra poco.",
+ "sintesi": "Nelle ultime 24 ore: bitcoin +4,1%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale. Da notare: la borsa sale ma fuori borsa si compra poco.",
  "cambiato": [
   {
    "cosa": "bitcoin",
-   "variazione": 4.2,
+   "variazione": 4.06,
    "unita": "%",
-   "peso": 1.1,
-   "testo": "Bitcoin +4,2%"
+   "peso": 1.0,
+   "testo": "Bitcoin +4,1%"
   }
  ],
  "mercati": {
@@ -50,7 +50,7 @@
      {
       "spinta": "dollaro",
       "su": false,
-      "punti": 0.31
+      "punti": 0.32
      },
      {
       "spinta": "inflazione attesa",
@@ -276,8 +276,8 @@
   },
   "GBPUSD": {
    "nome": "sterlina",
-   "prezzo": 1.2789,
-   "var_1g_pct": -0.01,
+   "prezzo": 1.279,
+   "var_1g_pct": 0.0,
    "ampiezza": {
     "nome": "sterlina",
     "giorno": "2026-12-25",
@@ -300,7 +300,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.14,
+    "movimento": 0.15,
     "da": [
      {
       "spinta": "euro",
@@ -390,13 +390,13 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.11,
+    "non_spiegato": 0.12,
     "quota_spiegata_di_solito": 0.16,
     "strano": false,
     "testo": "Dollaro contro yen +0,1% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (16%), si muove per conto suo."
    },
    "vento": {
-    "punteggio": 1.03,
+    "punteggio": 1.02,
     "verso": 1,
     "a_favore": [
      "stress finanziario"
@@ -591,7 +591,7 @@
   "differenza_tassi_2a_pb": {
    "USA-Germania": 175,
    "USA-Regno Unito": 21,
-   "USA-Giappone": 296
+   "USA-Giappone": 295
   },
   "ultime": {
    "BCE": [
@@ -959,35 +959,43 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 81,
+  "titoli_letti": 126,
   "temi": [
    {
     "tema": "Fed severa",
-    "titoli": 6,
-    "quota_pct": 7,
+    "titoli": 11,
+    "quota_pct": 9,
     "quota_solita_pct": null,
     "in_accelerazione": false,
     "esempio": "Gold gains ground above $3,600 but hawkish Fed outlook remains a headwind - FXStreet"
    },
    {
-    "tema": "guerra",
-    "titoli": 5,
-    "quota_pct": 6,
-    "quota_solita_pct": null,
-    "in_accelerazione": false,
-    "esempio": "WTI slips to near $80.50 as US restraints Iran strikes, rising crude stocks - FXStreet"
-   },
-   {
     "tema": "inflazione",
-    "titoli": 3,
-    "quota_pct": 4,
+    "titoli": 7,
+    "quota_pct": 6,
     "quota_solita_pct": null,
     "in_accelerazione": false,
     "esempio": "Gold price falls as US rate-hike bets persist despite soft inflation data - Mining.com"
    },
    {
+    "tema": "guerra",
+    "titoli": 5,
+    "quota_pct": 4,
+    "quota_solita_pct": null,
+    "in_accelerazione": false,
+    "esempio": "WTI slips to near $80.50 as US restraints Iran strikes, rising crude stocks - FXStreet"
+   },
+   {
+    "tema": "borse e IA",
+    "titoli": 4,
+    "quota_pct": 3,
+    "quota_solita_pct": null,
+    "in_accelerazione": false,
+    "esempio": "The Morning Risk Report: Nvidia’s China Boom Relied on Compliance Shortcuts, Lax Oversight - WSJ"
+   },
+   {
     "tema": "petrolio",
-    "titoli": 2,
+    "titoli": 3,
     "quota_pct": 2,
     "quota_solita_pct": null,
     "in_accelerazione": false,
@@ -995,11 +1003,11 @@
    },
    {
     "tema": "recessione",
-    "titoli": 1,
-    "quota_pct": 1,
+    "titoli": 2,
+    "quota_pct": 2,
     "quota_solita_pct": null,
     "in_accelerazione": false,
-    "esempio": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?"
+    "esempio": "Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week - Kitco"
    },
    {
     "tema": "oro da record",
@@ -1012,16 +1020,7 @@
   ],
   "giorni_di_confronto": 1
  },
- "prima_dei_dati": [
-  {
-   "ora_utc": "2026-12-24T23:30:00Z",
-   "valuta": "JPY",
-   "evento": "Tokyo Core CPI y/y",
-   "peso": "medio",
-   "previsione": "3.2%",
-   "prima": "2.9%"
-  }
- ],
+ "prima_dei_dati": [],
  "aste": [],
  "controllo_numeri": {
   "controllati": 16,
@@ -1163,11 +1162,11 @@
    },
    {
     "voce": "Tasso Giappone a 2 anni",
-    "valore": 1.889,
+    "valore": 1.898,
     "fonte": "CNBC",
     "secondo_valore": 1.883,
     "seconda_fonte": "Ministero delle finanze",
-    "differenza": 0.006,
+    "differenza": 0.015,
     "unita": "punti",
     "ok": true
    },
@@ -1269,9 +1268,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-24T23:16:29Z"
+   "letta": "2026-12-24T23:31:35Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 2.6
+ "secondi": 1.5
 }
