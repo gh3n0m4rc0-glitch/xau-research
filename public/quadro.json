@@ -1,10 +1,18 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-24T22:46:25Z",
+ "timestamp_utc": "2026-12-24T23:02:42Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
- "sintesi": "Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale. Da notare: la borsa sale ma fuori borsa si compra poco.",
- "cambiato": [],
+ "sintesi": "Nelle ultime 24 ore: bitcoin +4,0%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale. Da notare: la borsa sale ma fuori borsa si compra poco.",
+ "cambiato": [
+  {
+   "cosa": "bitcoin",
+   "variazione": 4.05,
+   "unita": "%",
+   "peso": 1.0,
+   "testo": "Bitcoin +4,0%"
+  }
+ ],
  "mercati": {
   "XAUUSD": {
    "nome": "oro",
@@ -26,9 +34,9 @@
     ],
     "solita_pct": 2.06,
     "livello": "normale",
-    "fatta_finora_pct": null,
+    "fatta_finora_pct": 1.54,
     "eventi": [],
-    "testo": "Oro: attesi circa 71 $ fra massimo e minimo (1,93%), 8 volte su 10 fra 45 e 123; normale."
+    "testo": "Oro: attesi circa 71 $ fra massimo e minimo (1,93%), 8 volte su 10 fra 45 e 123; normale; già fatto 1,54%."
    },
    "perche": {
     "giorni": 5,
@@ -268,8 +276,8 @@
   },
   "GBPUSD": {
    "nome": "sterlina",
-   "prezzo": 1.2786,
-   "var_1g_pct": -0.03,
+   "prezzo": 1.2789,
+   "var_1g_pct": -0.01,
    "ampiezza": {
     "nome": "sterlina",
     "giorno": "2026-12-25",
@@ -292,7 +300,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.12,
+    "movimento": 0.14,
     "da": [
      {
       "spinta": "euro",
@@ -315,10 +323,10 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": -0.27,
+    "non_spiegato": -0.24,
     "quota_spiegata_di_solito": 0.75,
     "strano": false,
-    "testo": "Sterlina +0,1% in 5 giorni: +0,3 dall'euro su, -0,3 da altro."
+    "testo": "Sterlina +0,1% in 5 giorni: +0,3 dall'euro su, -0,2 da altro."
    },
    "vento": {
     "punteggio": -0.12,
@@ -335,8 +343,8 @@
   },
   "USDJPY": {
    "nome": "dollaro contro yen",
-   "prezzo": 161.97,
-   "var_1g_pct": 0.02,
+   "prezzo": 161.96,
+   "var_1g_pct": 0.01,
    "ampiezza": {
     "nome": "dollaro contro yen",
     "giorno": "2026-12-25",
@@ -353,13 +361,13 @@
     ],
     "solita_pct": 0.49,
     "livello": "più stretto del solito",
-    "fatta_finora_pct": 0.02,
+    "fatta_finora_pct": 0.04,
     "eventi": [],
-    "testo": "Dollaro contro yen: attesi circa 54 pip fra massimo e minimo (0,34%), 8 volte su 10 fra 32 e 92; più stretto del solito; già fatto 0,02%."
+    "testo": "Dollaro contro yen: attesi circa 54 pip fra massimo e minimo (0,34%), 8 volte su 10 fra 32 e 92; più stretto del solito; già fatto 0,04%."
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.12,
+    "movimento": 0.11,
     "da": [
      {
       "spinta": "paura in borsa",
@@ -382,7 +390,7 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.12,
+    "non_spiegato": 0.11,
     "quota_spiegata_di_solito": 0.16,
     "strano": false,
     "testo": "Dollaro contro yen +0,1% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (16%), si muove per conto suo."
@@ -951,7 +959,7 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 128,
+  "titoli_letti": 127,
   "temi": [
    {
     "tema": "Fed severa",
@@ -1049,11 +1057,11 @@
    },
    {
     "voce": "Tasso reale a 10 anni",
-    "valore": 2.84,
+    "valore": 2.858,
     "fonte": "CNBC",
-    "secondo_valore": 2.84,
+    "secondo_valore": 2.86,
     "seconda_fonte": "FRED",
-    "differenza": 0.0,
+    "differenza": -0.002,
     "unita": "punti",
     "ok": true
    },
@@ -1163,11 +1171,11 @@
    },
    {
     "voce": "Tasso Giappone a 2 anni",
-    "valore": 1.883,
+    "valore": 1.889,
     "fonte": "CNBC",
     "secondo_valore": 1.883,
     "seconda_fonte": "Ministero delle finanze",
-    "differenza": 0.0,
+    "differenza": 0.006,
     "unita": "punti",
     "ok": true
    },
@@ -1269,9 +1277,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-24T22:46:25Z"
+   "letta": "2026-12-24T23:02:42Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 0.5
+ "secondi": 0.7
 }
