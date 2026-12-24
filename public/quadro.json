@@ -1,23 +1,23 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-24T20:02:04Z",
+ "timestamp_utc": "2026-12-24T20:17:02Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
- "sintesi": "Nelle ultime 24 ore: scommesse: \"Shipping targeted in Hormuz on December 25, 2026?\" +15 punti, ora 74%; dow +1,1%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, il resto normale.",
+ "sintesi": "Nelle ultime 24 ore: dow +1,1%; scommesse: \"Shipping targeted in Hormuz on December 25, 2026?\" +8 punti, ora 74%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, il resto normale.",
  "cambiato": [
-  {
-   "cosa": "Shipping targeted in Hormuz on December 25, 2026?",
-   "variazione": 15.0,
-   "unita": "punti",
-   "peso": 1.9,
-   "testo": "Scommesse: \"Shipping targeted in Hormuz on December 25, 2026?\" +15 punti, ora 74%"
-  },
   {
    "cosa": "Dow",
    "variazione": 1.06,
    "unita": "%",
    "peso": 1.1,
    "testo": "Dow +1,1%"
+  },
+  {
+   "cosa": "Shipping targeted in Hormuz on December 25, 2026?",
+   "variazione": 8.0,
+   "unita": "punti",
+   "peso": 1.0,
+   "testo": "Scommesse: \"Shipping targeted in Hormuz on December 25, 2026?\" +8 punti, ora 74%"
   }
  ],
  "mercati": {
@@ -57,7 +57,7 @@
      {
       "spinta": "dollaro",
       "su": true,
-      "punti": -0.19
+      "punti": -0.21
      },
      {
       "spinta": "inflazione attesa",
@@ -70,7 +70,7 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": -3.48,
+    "non_spiegato": -3.47,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
     "testo": "Oro -2,3% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
@@ -218,8 +218,8 @@
   },
   "EURUSD": {
    "nome": "euro",
-   "prezzo": 1.0704,
-   "var_1g_pct": 0.28,
+   "prezzo": 1.0703,
+   "var_1g_pct": 0.27,
    "ampiezza": {
     "nome": "euro",
     "giorno": "2026-12-24",
@@ -242,7 +242,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": -0.18,
+    "movimento": -0.19,
     "da": [
      {
       "spinta": "paura in borsa",
@@ -265,7 +265,7 @@
       "punti": -0.05
      }
     ],
-    "non_spiegato": -0.3,
+    "non_spiegato": -0.31,
     "quota_spiegata_di_solito": 0.19,
     "strano": false,
     "testo": "Euro -0,2% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (19%), si muove per conto suo."
@@ -285,8 +285,8 @@
   },
   "GBPUSD": {
    "nome": "sterlina",
-   "prezzo": 1.2792,
-   "var_1g_pct": 0.33,
+   "prezzo": 1.2788,
+   "var_1g_pct": 0.3,
    "ampiezza": {
     "nome": "sterlina",
     "giorno": "2026-12-24",
@@ -309,12 +309,12 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.05,
+    "movimento": 0.02,
     "da": [
      {
       "spinta": "euro",
       "su": false,
-      "punti": -0.16
+      "punti": -0.17
      },
      {
       "spinta": "borse",
@@ -332,7 +332,7 @@
       "punti": 0.01
      }
     ],
-    "non_spiegato": 0.09,
+    "non_spiegato": 0.07,
     "quota_spiegata_di_solito": 0.76,
     "strano": false,
     "testo": "Sterlina +0,0% in 5 giorni: -0,2 dall'euro giù, +0,1 dalle borse su, +0,1 da altro."
@@ -669,7 +669,7 @@
   "sofr": 4.19,
   "effr": 4.14,
   "prestiti_urgenza_mld": 0.0,
-  "parcheggio_fed_mld": 1.42,
+  "parcheggio_fed_mld": 0.85,
   "dollari_a_banche_estere_mln": 346.5,
   "tensioni": [],
   "testo": "I soldi nel sistema sono fermi (+10 miliardi in tre mesi, +24 miliardi nell'ultimo). Nessuna tensione nei prestiti di una notte."
@@ -762,63 +762,63 @@
   },
   "scommesse": [
    {
-    "domanda": "Russia x Ukraine ceasefire by December 31, 2026?",
-    "chance_pct": 2.8,
-    "scambi_24h": 214657,
-    "var_24h_pct": -1.5
-   },
-   {
     "domanda": "US x Iran effective ceasefire continues through December 31, 2026?",
-    "chance_pct": 83.5,
-    "scambi_24h": 207051,
-    "var_24h_pct": 6.5
+    "chance_pct": 81.5,
+    "scambi_24h": 213479,
+    "var_24h_pct": 4.0
    },
    {
     "domanda": "Will the U.S. invade Cuba in 2026?",
-    "chance_pct": 3.5,
-    "scambi_24h": 147887,
-    "var_24h_pct": -1.1
+    "chance_pct": 3.6,
+    "scambi_24h": 147412,
+    "var_24h_pct": -3.5
    },
    {
-    "domanda": "Israel x Iran ceasefire continues through March 31, 2027?",
-    "chance_pct": 65.0,
-    "scambi_24h": 121143,
-    "var_24h_pct": 0.5
+    "domanda": "Russia x Ukraine ceasefire by December 31, 2026?",
+    "chance_pct": 2.8,
+    "scambi_24h": 140613,
+    "var_24h_pct": -1.9
    },
    {
     "domanda": "Cuban regime falls by June 30, 2027?",
     "chance_pct": 25.5,
-    "scambi_24h": 108908,
-    "var_24h_pct": 0
+    "scambi_24h": 104567,
+    "var_24h_pct": -2.0
    },
    {
-    "domanda": "Israel x Iran ceasefire continues through December 28?",
-    "chance_pct": 96.9,
-    "scambi_24h": 77728,
-    "var_24h_pct": 0
+    "domanda": "Israel x Iran ceasefire continues through March 31, 2027?",
+    "chance_pct": 62.5,
+    "scambi_24h": 92455,
+    "var_24h_pct": -4.0
    },
    {
-    "domanda": "US announces end of Iranian blockade by January 31, 2027?",
-    "chance_pct": 9.5,
-    "scambi_24h": 64851,
-    "var_24h_pct": 0
+    "domanda": "Israel x Iran ceasefire continues through December 31?",
+    "chance_pct": 93.5,
+    "scambi_24h": 86817,
+    "var_24h_pct": -1.0
+   },
+   {
+    "domanda": "US announces end of Iranian blockade by February 28, 2027?",
+    "chance_pct": 16.5,
+    "scambi_24h": 57775,
+    "var_24h_pct": -1.0
    },
    {
     "domanda": "Will Russia invade another country by December 31, 2027?",
     "chance_pct": 20.5,
-    "scambi_24h": 34153,
+    "scambi_24h": 33775,
     "var_24h_pct": 0
    },
    {
     "domanda": "NATO x Russia military clash by December 31, 2026?",
-    "chance_pct": 2.8,
-    "scambi_24h": 28662,
+    "chance_pct": 2.6,
+    "scambi_24h": 29289,
     "var_24h_pct": -1.8
    },
    {
     "domanda": "Will the Iranian regime fall before 2028?",
     "chance_pct": 15.5,
-    "scambi_24h": 16254,
+    "scambi_24h": 16249,
     "var_24h_pct": -1.0
    },
    {
@@ -830,8 +830,8 @@
    {
     "domanda": "Shipping targeted in Hormuz on December 25, 2026?",
     "chance_pct": 73.5,
-    "scambi_24h": 9865,
-    "var_24h_pct": 15.0
+    "scambi_24h": 8877,
+    "var_24h_pct": 8.0
    }
   ],
   "fonte_scommesse": "Polymarket",
@@ -944,28 +944,28 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 113,
+  "titoli_letti": 122,
   "temi": [
    {
-    "tema": "inflazione",
-    "titoli": 11,
-    "quota_pct": 10,
-    "quota_solita_pct": null,
-    "in_accelerazione": false,
-    "esempio": "Gold price falls as US rate-hike bets persist despite soft inflation data - Mining.com"
-   },
-   {
     "tema": "Fed severa",
-    "titoli": 9,
-    "quota_pct": 8,
+    "titoli": 11,
+    "quota_pct": 9,
     "quota_solita_pct": null,
     "in_accelerazione": false,
     "esempio": "Gold gains ground above $3,600 but hawkish Fed outlook remains a headwind - FXStreet"
    },
    {
+    "tema": "inflazione",
+    "titoli": 11,
+    "quota_pct": 9,
+    "quota_solita_pct": null,
+    "in_accelerazione": false,
+    "esempio": "Gold price falls as US rate-hike bets persist despite soft inflation data - Mining.com"
+   },
+   {
     "tema": "guerra",
-    "titoli": 5,
-    "quota_pct": 4,
+    "titoli": 6,
+    "quota_pct": 5,
     "quota_solita_pct": null,
     "in_accelerazione": false,
     "esempio": "WTI slips to near $80.50 as US restraints Iran strikes, rising crude stocks - FXStreet"
@@ -985,6 +985,14 @@
     "quota_solita_pct": null,
     "in_accelerazione": false,
     "esempio": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?"
+   },
+   {
+    "tema": "oro da record",
+    "titoli": 1,
+    "quota_pct": 1,
+    "quota_solita_pct": null,
+    "in_accelerazione": false,
+    "esempio": "Gold, silver in 2026: From record highs to sharp correction; outlook for 2027 - CNBC TV18"
    }
   ],
   "giorni_di_confronto": 1
@@ -1136,12 +1144,12 @@
   {
    "fonte": "polymarket",
    "stato": "ok",
-   "letta": "2026-12-24T19:16:30Z"
+   "letta": "2026-12-24T20:17:02Z"
   },
   {
    "fonte": "politica",
    "stato": "ok",
-   "letta": "2026-12-24T19:16:30Z"
+   "letta": "2026-12-24T20:17:02Z"
   },
   {
    "fonte": "riunioni_fed",
@@ -1151,7 +1159,7 @@
   {
    "fonte": "fed_new_york",
    "stato": "ok",
-   "letta": "2026-12-24T16:16:33Z"
+   "letta": "2026-12-24T20:17:02Z"
   },
   {
    "fonte": "banche_centrali",
@@ -1202,9 +1210,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-24T20:02:04Z"
+   "letta": "2026-12-24T20:17:02Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 1.5
+ "secondi": 3.2
 }
