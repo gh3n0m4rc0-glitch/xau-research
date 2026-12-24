@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-24T21:29:02Z",
+ "timestamp_utc": "2026-12-24T21:32:28Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
  "sintesi": "Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, il resto normale.",
@@ -203,8 +203,8 @@
   },
   "EURUSD": {
    "nome": "euro",
-   "prezzo": 1.0702,
-   "var_1g_pct": 0.26,
+   "prezzo": 1.0703,
+   "var_1g_pct": 0.27,
    "ampiezza": {
     "nome": "euro",
     "giorno": "2026-12-24",
@@ -227,7 +227,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": -0.2,
+    "movimento": -0.19,
     "da": [
      {
       "spinta": "paura in borsa",
@@ -250,7 +250,7 @@
       "punti": -0.05
      }
     ],
-    "non_spiegato": -0.32,
+    "non_spiegato": -0.31,
     "quota_spiegata_di_solito": 0.19,
     "strano": false,
     "testo": "Euro -0,2% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (19%), si muove per conto suo."
@@ -270,8 +270,8 @@
   },
   "GBPUSD": {
    "nome": "sterlina",
-   "prezzo": 1.279,
-   "var_1g_pct": 0.31,
+   "prezzo": 1.2787,
+   "var_1g_pct": 0.29,
    "ampiezza": {
     "nome": "sterlina",
     "giorno": "2026-12-24",
@@ -294,12 +294,12 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.03,
+    "movimento": 0.01,
     "da": [
      {
       "spinta": "euro",
       "su": false,
-      "punti": -0.18
+      "punti": -0.17
      },
      {
       "spinta": "borse",
@@ -317,7 +317,7 @@
       "punti": 0.01
      }
     ],
-    "non_spiegato": 0.1,
+    "non_spiegato": 0.06,
     "quota_spiegata_di_solito": 0.76,
     "strano": false,
     "testo": "Sterlina +0,0% in 5 giorni: -0,2 dall'euro giù, +0,1 dalle borse su, +0,1 da altro."
@@ -337,8 +337,8 @@
   },
   "USDJPY": {
    "nome": "dollaro contro yen",
-   "prezzo": 161.92,
-   "var_1g_pct": 0.06,
+   "prezzo": 161.94,
+   "var_1g_pct": 0.07,
    "ampiezza": {
     "nome": "dollaro contro yen",
     "giorno": "2026-12-24",
@@ -361,7 +361,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.25,
+    "movimento": 0.27,
     "da": [
      {
       "spinta": "paura in borsa",
@@ -384,7 +384,7 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.39,
+    "non_spiegato": 0.4,
     "quota_spiegata_di_solito": 0.16,
     "strano": false,
     "testo": "Dollaro contro yen +0,3% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (16%), si muove per conto suo."
@@ -929,7 +929,7 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 123,
+  "titoli_letti": 124,
   "temi": [
    {
     "tema": "inflazione",
@@ -1207,5 +1207,5 @@
   }
  ],
  "pezzi_guasti": [],
- "secondi": 0.5
+ "secondi": 0.8
 }
