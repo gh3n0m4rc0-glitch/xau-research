@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-24T19:31:50Z",
+ "timestamp_utc": "2026-12-24T19:46:31Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
  "sintesi": "Nelle ultime 24 ore: scommesse: \"Shipping targeted in Hormuz on December 25, 2026?\" +15 punti, ora 74%; dow +1,1%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, il resto normale.",
@@ -57,7 +57,7 @@
      {
       "spinta": "dollaro",
       "su": true,
-      "punti": -0.19
+      "punti": -0.18
      },
      {
       "spinta": "inflazione attesa",
@@ -70,7 +70,7 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": -3.48,
+    "non_spiegato": -3.5,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
     "testo": "Oro -2,3% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
@@ -218,8 +218,8 @@
   },
   "EURUSD": {
    "nome": "euro",
-   "prezzo": 1.0704,
-   "var_1g_pct": 0.28,
+   "prezzo": 1.0706,
+   "var_1g_pct": 0.3,
    "ampiezza": {
     "nome": "euro",
     "giorno": "2026-12-24",
@@ -242,7 +242,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": -0.18,
+    "movimento": -0.16,
     "da": [
      {
       "spinta": "paura in borsa",
@@ -265,7 +265,7 @@
       "punti": -0.05
      }
     ],
-    "non_spiegato": -0.3,
+    "non_spiegato": -0.28,
     "quota_spiegata_di_solito": 0.19,
     "strano": false,
     "testo": "Euro -0,2% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (19%), si muove per conto suo."
@@ -285,8 +285,8 @@
   },
   "GBPUSD": {
    "nome": "sterlina",
-   "prezzo": 1.2793,
-   "var_1g_pct": 0.34,
+   "prezzo": 1.2792,
+   "var_1g_pct": 0.33,
    "ampiezza": {
     "nome": "sterlina",
     "giorno": "2026-12-24",
@@ -312,14 +312,14 @@
     "movimento": 0.05,
     "da": [
      {
-      "spinta": "euro",
-      "su": false,
-      "punti": -0.16
-     },
-     {
       "spinta": "borse",
       "su": true,
       "punti": 0.15
+     },
+     {
+      "spinta": "euro",
+      "su": false,
+      "punti": -0.14
      },
      {
       "spinta": "paura in borsa",
@@ -332,10 +332,10 @@
       "punti": 0.01
      }
     ],
-    "non_spiegato": 0.1,
+    "non_spiegato": 0.08,
     "quota_spiegata_di_solito": 0.76,
     "strano": false,
-    "testo": "Sterlina +0,1% in 5 giorni: -0,2 dall'euro giù, +0,1 dalle borse su, +0,1 da altro."
+    "testo": "Sterlina +0,0% in 5 giorni: +0,1 dalle borse su, -0,1 dall'euro giù, +0,1 da altro."
    },
    "vento": {
     "punteggio": -0.38,
@@ -352,8 +352,8 @@
   },
   "USDJPY": {
    "nome": "dollaro contro yen",
-   "prezzo": 161.9,
-   "var_1g_pct": 0.04,
+   "prezzo": 161.91,
+   "var_1g_pct": 0.05,
    "ampiezza": {
     "nome": "dollaro contro yen",
     "giorno": "2026-12-24",
@@ -376,7 +376,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.24,
+    "movimento": 0.25,
     "da": [
      {
       "spinta": "paura in borsa",
@@ -399,7 +399,7 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.38,
+    "non_spiegato": 0.39,
     "quota_spiegata_di_solito": 0.16,
     "strano": false,
     "testo": "Dollaro contro yen +0,2% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (16%), si muove per conto suo."
@@ -944,7 +944,7 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 98,
+  "titoli_letti": 100,
   "temi": [
    {
     "tema": "inflazione",
@@ -1210,7 +1210,7 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-24T19:31:50Z"
+   "letta": "2026-12-24T19:46:31Z"
   }
  ],
  "pezzi_guasti": [],
