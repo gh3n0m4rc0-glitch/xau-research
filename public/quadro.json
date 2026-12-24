@@ -1,18 +1,10 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-24T22:31:51Z",
+ "timestamp_utc": "2026-12-24T22:46:25Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
- "sintesi": "Nelle ultime 24 ore: bitcoin +4,8%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale. Da notare: la borsa sale ma fuori borsa si compra poco.",
- "cambiato": [
-  {
-   "cosa": "bitcoin",
-   "variazione": 4.78,
-   "unita": "%",
-   "peso": 1.2,
-   "testo": "Bitcoin +4,8%"
-  }
- ],
+ "sintesi": "Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale. Da notare: la borsa sale ma fuori borsa si compra poco.",
+ "cambiato": [],
  "mercati": {
   "XAUUSD": {
    "nome": "oro",
@@ -50,7 +42,7 @@
      {
       "spinta": "dollaro",
       "su": false,
-      "punti": 0.32
+      "punti": 0.31
      },
      {
       "spinta": "inflazione attesa",
@@ -63,7 +55,7 @@
       "punti": -0.02
      }
     ],
-    "non_spiegato": -1.69,
+    "non_spiegato": -1.68,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
     "testo": "Oro -0,7% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
@@ -276,8 +268,8 @@
   },
   "GBPUSD": {
    "nome": "sterlina",
-   "prezzo": 1.2797,
-   "var_1g_pct": 0.05,
+   "prezzo": 1.2786,
+   "var_1g_pct": -0.03,
    "ampiezza": {
     "nome": "sterlina",
     "giorno": "2026-12-25",
@@ -300,7 +292,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.2,
+    "movimento": 0.12,
     "da": [
      {
       "spinta": "euro",
@@ -323,10 +315,10 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": -0.18,
+    "non_spiegato": -0.27,
     "quota_spiegata_di_solito": 0.75,
     "strano": false,
-    "testo": "Sterlina +0,2% in 5 giorni: +0,3 dall'euro su, -0,2 da altro."
+    "testo": "Sterlina +0,1% in 5 giorni: +0,3 dall'euro su, -0,3 da altro."
    },
    "vento": {
     "punteggio": -0.12,
@@ -343,7 +335,7 @@
   },
   "USDJPY": {
    "nome": "dollaro contro yen",
-   "prezzo": 161.98,
+   "prezzo": 161.97,
    "var_1g_pct": 0.02,
    "ampiezza": {
     "nome": "dollaro contro yen",
@@ -959,12 +951,12 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 105,
+  "titoli_letti": 128,
   "temi": [
    {
     "tema": "Fed severa",
     "titoli": 10,
-    "quota_pct": 10,
+    "quota_pct": 8,
     "quota_solita_pct": null,
     "in_accelerazione": false,
     "esempio": "Gold gains ground above $3,600 but hawkish Fed outlook remains a headwind - FXStreet"
@@ -972,7 +964,7 @@
    {
     "tema": "inflazione",
     "titoli": 9,
-    "quota_pct": 9,
+    "quota_pct": 7,
     "quota_solita_pct": null,
     "in_accelerazione": false,
     "esempio": "Gold price falls as US rate-hike bets persist despite soft inflation data - Mining.com"
@@ -980,7 +972,23 @@
    {
     "tema": "guerra",
     "titoli": 5,
-    "quota_pct": 5,
+    "quota_pct": 4,
+    "quota_solita_pct": null,
+    "in_accelerazione": false,
+    "esempio": "WTI slips to near $80.50 as US restraints Iran strikes, rising crude stocks - FXStreet"
+   },
+   {
+    "tema": "borse e IA",
+    "titoli": 4,
+    "quota_pct": 3,
+    "quota_solita_pct": null,
+    "in_accelerazione": false,
+    "esempio": "The Morning Risk Report: Nvidia’s China Boom Relied on Compliance Shortcuts, Lax Oversight - WSJ"
+   },
+   {
+    "tema": "petrolio",
+    "titoli": 3,
+    "quota_pct": 2,
     "quota_solita_pct": null,
     "in_accelerazione": false,
     "esempio": "WTI slips to near $80.50 as US restraints Iran strikes, rising crude stocks - FXStreet"
@@ -992,14 +1000,6 @@
     "quota_solita_pct": null,
     "in_accelerazione": false,
     "esempio": "Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week - Kitco"
-   },
-   {
-    "tema": "petrolio",
-    "titoli": 2,
-    "quota_pct": 2,
-    "quota_solita_pct": null,
-    "in_accelerazione": false,
-    "esempio": "WTI slips to near $80.50 as US restraints Iran strikes, rising crude stocks - FXStreet"
    },
    {
     "tema": "oro da record",
@@ -1269,9 +1269,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-24T22:31:51Z"
+   "letta": "2026-12-24T22:46:25Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 0.7
+ "secondi": 0.5
 }
