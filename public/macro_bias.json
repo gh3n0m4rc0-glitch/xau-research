@@ -1,7 +1,7 @@
 {
- "timestamp_utc": "2026-12-24T17:46:29Z",
+ "timestamp_utc": "2026-12-24T18:02:33Z",
  "bias": -0.217,
- "confidence": 0.277,
+ "confidence": 0.276,
  "regime": "moderatamente sfavorevole",
  "summary": "Macro ribassista (bias -0.22, conf 0.28): VIX contro oro (-0.90); dollaro contro oro (-0.65); inflazione attesa pro oro (+0.41); tasso 2y (Fed) contro oro (-0.40) | reale 10y 2.86%",
  "components": {
@@ -21,7 +21,7 @@
  "pre_news": [],
  "upcoming_events": [],
  "fonti": {
-  "real_yield_10y": "FRED",
+  "real_yield_10y": "Tesoro USA",
   "dollar_broad": "FRED",
   "nominal_2y": "FRED",
   "breakeven_10y": "FRED",
@@ -32,7 +32,6 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
-  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -42,83 +41,83 @@
   "intraday": {
    "tasso_reale_10y": {
     "ultimo": 2.861,
-    "ora": "2026-12-24T12:39:46.000-0500",
+    "ora": "2026-12-24T13:01:27.000-0500",
     "unita_variazioni": "pb",
     "var_1h": -0.1,
-    "var_4h": 1.4,
+    "var_4h": 1.8,
     "var_24h": 2.1
    },
    "tasso_10y": {
-    "ultimo": 5.03,
-    "ora": "2026-12-24T12:45:42.000-0500",
+    "ultimo": 5.032,
+    "ora": "2026-12-24T13:01:33.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 0.0,
-    "var_4h": 0.0,
-    "var_24h": 0.2
+    "var_1h": 0.2,
+    "var_4h": 0.6,
+    "var_24h": 0.4
    },
    "tasso_2y": {
     "ultimo": 4.858,
-    "ora": "2026-12-24T12:45:43.000-0500",
+    "ora": "2026-12-24T13:01:02.000-0500",
     "unita_variazioni": "pb",
     "var_1h": -0.4,
-    "var_4h": -0.8,
+    "var_4h": -0.4,
     "var_24h": -0.7
    },
    "dollaro_dxy": {
-    "ultimo": 106.048,
-    "ora": "2026-12-24T12:45:43.000-0500",
+    "ultimo": 106.055,
+    "ora": "2026-12-24T13:01:40.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.044,
-    "var_4h": -0.125,
-    "var_24h": -0.298
+    "var_1h": -0.038,
+    "var_4h": -0.127,
+    "var_24h": -0.291
    },
    "vix": {
-    "ultimo": 15.07,
-    "ora": "2026-12-24T12:45:31.000-0500",
+    "ultimo": 14.73,
+    "ora": "2026-12-24T13:01:31.000-0500",
     "unita_variazioni": "punti",
-    "var_1h": 0.03,
-    "var_4h": -0.44,
-    "var_24h": -0.61
+    "var_1h": -0.31,
+    "var_4h": -0.69,
+    "var_24h": -0.95
    },
    "oro_futures": {
-    "ultimo": 3647.7,
-    "ora": "2026-12-24T12:35:39.000-0500",
+    "ultimo": 3643.8,
+    "ora": "2026-12-24T12:51:35.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.066,
-    "var_4h": -0.164,
-    "var_24h": 0.804
+    "var_1h": -0.173,
+    "var_4h": -0.429,
+    "var_24h": 0.696
    },
    "argento": {
-    "ultimo": 42.76,
-    "ora": "2026-12-24T12:35:16.000-0500",
+    "ultimo": 42.64,
+    "ora": "2026-12-24T12:51:36.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.198,
-    "var_4h": 0.223,
-    "var_24h": 2.28
+    "var_1h": -0.478,
+    "var_4h": -0.478,
+    "var_24h": 1.992
    },
    "petrolio_wti": {
-    "ultimo": 81.02,
-    "ora": "2026-12-24T12:35:40.000-0500",
+    "ultimo": 80.7,
+    "ora": "2026-12-24T12:51:41.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.185,
-    "var_4h": 0.471,
-    "var_24h": -0.332
+    "var_1h": -0.21,
+    "var_4h": 0.025,
+    "var_24h": -0.726
    },
    "rame": {
-    "ultimo": 5.515,
-    "ora": "2026-12-24T12:35:42.000-0500",
+    "ultimo": 5.5125,
+    "ora": "2026-12-24T12:51:19.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.1,
-    "var_4h": -0.082,
-    "var_24h": 0.795
+    "var_1h": -0.145,
+    "var_4h": -0.307,
+    "var_24h": 0.749
    },
    "gld": {
-    "ultimo": 332.55,
-    "ora": "2026-12-24T12:45:42.907-0500",
+    "ultimo": 332.44,
+    "ora": "2026-12-24T13:00:00.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.06,
-    "var_4h": 0.374,
-    "var_24h": 0.374
+    "var_1h": 0.027,
+    "var_4h": 0.341,
+    "var_24h": 0.341
    },
    "usdcny": {
     "ultimo": 6.6785,
@@ -128,18 +127,18 @@
     "var_4h": -0.001,
     "var_24h": -0.38
    },
-   "punteggio_4h": 0.04,
-   "punteggio_24h": 0.064,
-   "rapporto_oro_argento": 85.31
+   "punteggio_4h": -0.031,
+   "punteggio_24h": 0.035,
+   "rapporto_oro_argento": 85.45
   },
   "etf": {
-   "gld_tonnellate_stimate": 1032.7,
+   "gld_tonnellate_stimate": 1033.5,
    "data": "2026-12-24",
    "giorni_di_storico": 46,
    "nota": "stima: azioni in circolazione x prezzo GLD / prezzo oro",
-   "flusso_5g_t": 5.9,
-   "flusso_20g_t": 2.2,
-   "punteggio": 0.088
+   "flusso_5g_t": 6.7,
+   "flusso_20g_t": 3.0,
+   "punteggio": 0.119
   },
   "dati_usciti": [
    {
@@ -342,13 +341,20 @@
      "data": "2026-12-08"
     },
     {
-     "titolo": "In conversation with World Gold Council’s David Tait: What’s powering global gold demand - The Indian Express",
-     "data": "2026-12-21"
+     "titolo": "The missing tonnes: how the World Gold Council estimates central-bank gold nobody reported - Kitco",
+     "data": "2026-12-07"
     }
    ],
    "pboc_mesi_di_acquisti": 25,
    "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
+  },
+  "geopolitica": {
+   "intensita_24h": 2.8207,
+   "media_30g": 2.6303,
+   "z": 0.33,
+   "allarme": false,
+   "punteggio": 0.165
   },
   "sintesi": "tagli Fed prezzati in calo"
  },
@@ -623,15 +629,6 @@
    "Date da segnare (ora italiana): martedì 16 fiducia dei consumatori USA; mercoledì 14:30 PCE, PIL e beni durevoli USA; giovedì notte Ueda (orario da confermare) e alle 19 chiusura anticipata di Wall Street; venerdì 25 Natale, all'alba l'inflazione di Tokyo; lunedì 28 la sintesi delle opinioni BoJ."
   ],
   "prossimi_eventi": [
-   {
-    "quando": "2026-12-24T18:00:00Z",
-    "evento": "Vigilia di Natale: Wall Street chiude alle 13 di New York, Germania chiusa",
-    "impatto": "basso",
-    "previsione": "",
-    "precedente": "",
-    "perche": "volumi bassi, i movimenti possono essere esagerati in tutti e due i versi; la pagella della settimana si chiude con questi prezzi",
-    "mercati": "XAUUSD US100 US30 EURUSD GBPUSD USDJPY"
-   },
    {
     "quando": "2026-12-24T23:30:00Z",
     "evento": "Inflazione di Tokyo (dicembre)",
