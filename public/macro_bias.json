@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-24T23:16:25Z",
+ "timestamp_utc": "2026-12-24T23:31:31Z",
  "bias": -0.217,
  "confidence": 0.277,
  "regime": "moderatamente sfavorevole",
@@ -32,7 +32,6 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
-  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -65,12 +64,12 @@
     "var_24h": -1.0
    },
    "dollaro_dxy": {
-    "ultimo": 106.124,
-    "ora": "2026-12-24T18:04:34.000-0500",
+    "ultimo": 106.064,
+    "ora": "2026-12-24",
     "unita_variazioni": "%",
-    "var_1h": 0.002,
-    "var_4h": 0.051,
-    "var_24h": -0.227
+    "var_1h": -0.056,
+    "var_4h": -0.009,
+    "var_24h": 0.0
    },
    "vix": {
     "ultimo": 14.82,
@@ -128,8 +127,8 @@
     "var_4h": 0.0,
     "var_24h": 0.0
    },
-   "punteggio_4h": -0.041,
-   "punteggio_24h": 0.094,
+   "punteggio_4h": 0.028,
+   "punteggio_24h": -0.054,
    "rapporto_oro_argento": 85.3
   },
   "etf": {
@@ -349,6 +348,13 @@
    "pboc_mesi_di_acquisti": 25,
    "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
+  },
+  "geopolitica": {
+   "intensita_24h": 2.8207,
+   "media_30g": 2.6303,
+   "z": 0.33,
+   "allarme": false,
+   "punteggio": 0.165
   },
   "sintesi": "tagli Fed prezzati in calo"
  },
@@ -623,15 +629,6 @@
    "Date da segnare (ora italiana): martedì 16 fiducia dei consumatori USA; mercoledì 14:30 PCE, PIL e beni durevoli USA; giovedì notte Ueda (orario da confermare) e alle 19 chiusura anticipata di Wall Street; venerdì 25 Natale, all'alba l'inflazione di Tokyo; lunedì 28 la sintesi delle opinioni BoJ."
   ],
   "prossimi_eventi": [
-   {
-    "quando": "2026-12-24T23:30:00Z",
-    "evento": "Inflazione di Tokyo (dicembre)",
-    "impatto": "medio",
-    "previsione": "core 3,2%",
-    "precedente": "2,9%",
-    "perche": "anticipa l'inflazione giapponese: sopra le attese = altri rialzi BoJ più vicini, yen su; in linea = poco effetto; sotto = yen giù",
-    "mercati": "USDJPY"
-   },
    {
     "quando": "2026-12-25T00:55:00Z",
     "evento": "Natale (mercati USA ed europei chiusi); gotobi a Tokyo, fixing alle 9:55",
