@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-24T04:46:29Z",
+ "timestamp_utc": "2026-12-24T05:02:12Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
  "sintesi": "Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, il resto normale.",
@@ -8,8 +8,8 @@
  "mercati": {
   "XAUUSD": {
    "nome": "oro",
-   "prezzo": 3653.3,
-   "var_1g_pct": 0.96,
+   "prezzo": 3655.8,
+   "var_1g_pct": 1.03,
    "ampiezza": {
     "nome": "oro",
     "giorno": "2026-12-24",
@@ -42,26 +42,26 @@
      {
       "spinta": "dollaro",
       "su": true,
-      "punti": -0.37
+      "punti": -0.38
+     },
+     {
+      "spinta": "inflazione attesa",
+      "su": true,
+      "punti": -0.04
      },
      {
       "spinta": "tassi reali",
       "su": false,
       "punti": 0.03
-     },
-     {
-      "spinta": "inflazione attesa",
-      "su": true,
-      "punti": -0.03
      }
     ],
-    "non_spiegato": -3.02,
+    "non_spiegato": -3.01,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
     "testo": "Oro -2,2% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
    },
    "vento": {
-    "punteggio": -0.17,
+    "punteggio": -0.16,
     "verso": 0,
     "a_favore": [
      "inflazione attesa",
@@ -78,7 +78,7 @@
   "US100": {
    "nome": "Nasdaq",
    "prezzo": 27865.042,
-   "var_1g_pct": 1.22,
+   "var_1g_pct": 0.0,
    "ampiezza": {
     "nome": "Nasdaq",
     "giorno": "2026-12-24",
@@ -141,7 +141,7 @@
   "US30": {
    "nome": "Dow",
    "prezzo": 50106.46,
-   "var_1g_pct": 0.65,
+   "var_1g_pct": 0.0,
    "ampiezza": {
     "nome": "Dow",
     "giorno": "2026-12-24",
@@ -174,7 +174,7 @@
      {
       "spinta": "tassi USA a 10 anni",
       "su": true,
-      "punti": -0.12
+      "punti": -0.13
      },
      {
       "spinta": "tassi USA a 2 anni",
@@ -182,7 +182,7 @@
       "punti": 0.08
      }
     ],
-    "non_spiegato": 0.37,
+    "non_spiegato": 0.38,
     "quota_spiegata_di_solito": 0.61,
     "strano": false,
     "testo": "Dow +2,3% in 5 giorni: +2,0 dalla paura in borsa giù, -0,1 dai tassi USA a 10 anni su, +0,4 da altro."
@@ -270,8 +270,8 @@
   },
   "GBPUSD": {
    "nome": "sterlina",
-   "prezzo": 1.2769,
-   "var_1g_pct": 0.15,
+   "prezzo": 1.2767,
+   "var_1g_pct": 0.13,
    "ampiezza": {
     "nome": "sterlina",
     "giorno": "2026-12-24",
@@ -294,7 +294,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": -0.13,
+    "movimento": -0.15,
     "da": [
      {
       "spinta": "euro",
@@ -317,7 +317,7 @@
       "punti": 0.01
      }
     ],
-    "non_spiegato": 0.11,
+    "non_spiegato": 0.09,
     "quota_spiegata_di_solito": 0.76,
     "strano": false,
     "testo": "Sterlina -0,1% in 5 giorni: -0,3 dall'euro giù, +0,1 dalle borse su, +0,1 da altro."
@@ -337,8 +337,8 @@
   },
   "USDJPY": {
    "nome": "dollaro contro yen",
-   "prezzo": 161.81,
-   "var_1g_pct": -0.01,
+   "prezzo": 161.84,
+   "var_1g_pct": 0.01,
    "ampiezza": {
     "nome": "dollaro contro yen",
     "giorno": "2026-12-24",
@@ -361,7 +361,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.19,
+    "movimento": 0.2,
     "da": [
      {
       "spinta": "paura in borsa",
@@ -384,13 +384,13 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.28,
+    "non_spiegato": 0.3,
     "quota_spiegata_di_solito": 0.16,
     "strano": false,
     "testo": "Dollaro contro yen +0,2% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (16%), si muove per conto suo."
    },
    "vento": {
-    "punteggio": 1.04,
+    "punteggio": 1.03,
     "verso": 1,
     "a_favore": [
      "differenza dei tassi col Giappone",
@@ -933,8 +933,8 @@
   "temi": [
    {
     "tema": "inflazione",
-    "titoli": 28,
-    "quota_pct": 22,
+    "titoli": 27,
+    "quota_pct": 21,
     "quota_solita_pct": null,
     "in_accelerazione": false,
     "esempio": "Spot gold slips below $3,600/oz as U.S. Core PCE rises 0.2% in November, final GDP rises 4.3% in Q3 - Kitco"
@@ -957,7 +957,7 @@
    },
    {
     "tema": "petrolio",
-    "titoli": 3,
+    "titoli": 2,
     "quota_pct": 2,
     "quota_solita_pct": null,
     "in_accelerazione": false,
@@ -1002,16 +1002,16 @@
  ],
  "aste": [],
  "controllo_numeri": {
-  "controllati": 16,
+  "controllati": 10,
   "discordi": 0,
   "righe": [
    {
     "voce": "Tasso USA a 2 anni",
     "valore": 4.865,
     "fonte": "CNBC",
-    "secondo_valore": 4.86,
+    "secondo_valore": 4.861,
     "seconda_fonte": "FRED",
-    "differenza": 0.005,
+    "differenza": 0.004,
     "unita": "punti",
     "ok": true
    },
@@ -1029,79 +1029,19 @@
     "voce": "Tasso reale a 10 anni",
     "valore": 2.84,
     "fonte": "CNBC",
-    "secondo_valore": 2.86,
-    "seconda_fonte": "FRED",
-    "differenza": -0.02,
-    "unita": "punti",
-    "ok": true
-   },
-   {
-    "voce": "VIX",
-    "valore": 17.35,
-    "fonte": "CNBC",
-    "secondo_valore": 17.35,
+    "secondo_valore": 2.84,
     "seconda_fonte": "FRED",
     "differenza": 0.0,
     "unita": "punti",
-    "ok": true
-   },
-   {
-    "voce": "VIX a 3 mesi",
-    "valore": 20.13,
-    "fonte": "CNBC",
-    "secondo_valore": 20.13,
-    "seconda_fonte": "FRED",
-    "differenza": 0.0,
-    "unita": "punti",
-    "ok": true
-   },
-   {
-    "voce": "Paura sull'oro (GVZ)",
-    "valore": 27.8,
-    "fonte": "CNBC",
-    "secondo_valore": 27.8,
-    "seconda_fonte": "FRED",
-    "differenza": 0.0,
-    "unita": "punti",
-    "ok": true
-   },
-   {
-    "voce": "S&P 500",
-    "valore": 7318.07,
-    "fonte": "CNBC",
-    "secondo_valore": 7318.07,
-    "seconda_fonte": "FRED",
-    "differenza": 0.0,
-    "unita": "%",
-    "ok": true
-   },
-   {
-    "voce": "Nasdaq 100",
-    "valore": 27528.256,
-    "fonte": "CNBC",
-    "secondo_valore": 27528.3,
-    "seconda_fonte": "FRED",
-    "differenza": -0.0,
-    "unita": "%",
-    "ok": true
-   },
-   {
-    "voce": "Dow",
-    "valore": 49781.23,
-    "fonte": "CNBC",
-    "secondo_valore": 49781.2,
-    "seconda_fonte": "FRED",
-    "differenza": 0.0,
-    "unita": "%",
     "ok": true
    },
    {
     "voce": "Oro: future contro spot",
-    "valore": 3653.3,
+    "valore": 3655.8,
     "fonte": "CNBC, Comex",
-    "secondo_valore": 3637.87,
+    "secondo_valore": 3643.51,
     "seconda_fonte": "CNBC, spot",
-    "differenza": 0.424,
+    "differenza": 0.337,
     "unita": "%",
     "ok": true,
     "nota": "il future vale un po' di più dello spot: è normale"
@@ -1171,7 +1111,7 @@
     "ok": true
    }
   ],
-  "testo": "16 numeri controllati con una seconda fonte: tutti d'accordo."
+  "testo": "10 numeri controllati con una seconda fonte: tutti d'accordo."
  },
  "pagella": {
   "giorni": 0,
@@ -1246,9 +1186,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-24T04:46:29Z"
+   "letta": "2026-12-24T05:02:12Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 20.8
+ "secondi": 0.8
 }
