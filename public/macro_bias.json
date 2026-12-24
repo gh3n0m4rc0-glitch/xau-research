@@ -1,13 +1,13 @@
 {
- "timestamp_utc": "2026-12-24T23:02:38Z",
- "bias": -0.225,
- "confidence": 0.286,
+ "timestamp_utc": "2026-12-24T23:16:25Z",
+ "bias": -0.217,
+ "confidence": 0.277,
  "regime": "moderatamente sfavorevole",
- "summary": "Macro ribassista (bias -0.23, conf 0.29): VIX contro oro (-0.90); dollaro contro oro (-0.65); tasso 2y (Fed) contro oro (-0.45); inflazione attesa pro oro (+0.41) | reale 10y 2.86%",
+ "summary": "Macro ribassista (bias -0.22, conf 0.28): VIX contro oro (-0.90); dollaro contro oro (-0.65); inflazione attesa pro oro (+0.41); tasso 2y (Fed) contro oro (-0.40) | reale 10y 2.86%",
  "components": {
   "real_yield_10y": 0.029,
   "dollar_broad": -0.654,
-  "nominal_2y": -0.447,
+  "nominal_2y": -0.396,
   "breakeven_10y": 0.405,
   "vix": -0.898,
   "cot": 0.0
@@ -23,7 +23,7 @@
  "fonti": {
   "real_yield_10y": "FRED",
   "dollar_broad": "FRED",
-  "nominal_2y": "Tesoro USA",
+  "nominal_2y": "FRED",
   "breakeven_10y": "FRED",
   "vix": "FRED",
   "cot": "CFTC",
@@ -45,7 +45,7 @@
     "ora": "2026-12-24T14:30:00.000-0500",
     "unita_variazioni": "pb",
     "var_1h": 0.0,
-    "var_4h": 0.0,
+    "var_4h": -0.2,
     "var_24h": 0.0
    },
    "tasso_10y": {
@@ -53,7 +53,7 @@
     "ora": "2026-12-24T14:30:00.000-0500",
     "unita_variazioni": "pb",
     "var_1h": 0.0,
-    "var_4h": 0.0,
+    "var_4h": -0.2,
     "var_24h": 0.0
    },
    "tasso_2y": {
@@ -65,12 +65,12 @@
     "var_24h": -1.0
    },
    "dollaro_dxy": {
-    "ultimo": 106.126,
-    "ora": "2026-12-24T18:01:33.000-0500",
+    "ultimo": 106.124,
+    "ora": "2026-12-24T18:04:34.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.012,
-    "var_4h": 0.042,
-    "var_24h": -0.225
+    "var_1h": 0.002,
+    "var_4h": 0.051,
+    "var_24h": -0.227
    },
    "vix": {
     "ultimo": 14.82,
@@ -82,31 +82,31 @@
    },
    "oro_futures": {
     "ultimo": 3651.5,
-    "ora": "2026-12-24T17:40:12.000-0500",
+    "ora": "2026-12-24T18:01:18.000-0500",
     "unita_variazioni": "%",
     "var_1h": 0.0,
-    "var_4h": -0.068,
+    "var_4h": 0.0,
     "var_24h": 0.909
    },
    "argento": {
     "ultimo": 42.81,
-    "ora": "2026-12-24T17:40:25.000-0500",
+    "ora": "2026-12-24T18:01:08.000-0500",
     "unita_variazioni": "%",
     "var_1h": 0.0,
-    "var_4h": -0.012,
+    "var_4h": 0.0,
     "var_24h": 2.399
    },
    "petrolio_wti": {
     "ultimo": 80.63,
-    "ora": "2026-12-24T17:39:56.000-0500",
+    "ora": "2026-12-24T18:01:32.000-0500",
     "unita_variazioni": "%",
     "var_1h": 0.0,
-    "var_4h": -0.186,
+    "var_4h": 0.0,
     "var_24h": -0.812
    },
    "rame": {
     "ultimo": 5.5125,
-    "ora": "2026-12-24T17:39:48.000-0500",
+    "ora": "2026-12-24T18:01:08.000-0500",
     "unita_variazioni": "%",
     "var_1h": 0.0,
     "var_4h": 0.0,
@@ -128,8 +128,8 @@
     "var_4h": 0.0,
     "var_24h": 0.0
    },
-   "punteggio_4h": -0.059,
-   "punteggio_24h": 0.093,
+   "punteggio_4h": -0.041,
+   "punteggio_24h": 0.094,
    "rapporto_oro_argento": 85.3
   },
   "etf": {
@@ -365,7 +365,7 @@
     "frase": "Trend giornaliero in giù (sotto le medie a 20, 50 e 200 giorni), dollaro ai massimi da 21 mesi e rialzo Fed a gennaio all'85%: più probabile un'altra settimana debole. La settimana corta di Natale e i minimi vicini (3.610-3.570 $) tengono la lettura bassa.",
     "cosa_lo_smentisce": "chiusura di giovedì 24 sopra 3.760 $ (sopra la media a 20 giorni) oppure PCE core sotto le attese (0,1% o meno)",
     "ultimo_prezzo": 3651.5,
-    "ultimo_prezzo_data": "2026-12-24",
+    "ultimo_prezzo_data": "2026-12-25",
     "da_venerdi_pct": -0.5,
     "cot": {
      "data": "2026-12-21",
@@ -420,7 +420,7 @@
     "frase": "Euro al minimo da 21 mesi e chiusura sui minimi, sotto tutte le medie: la Fed vuole alzare ancora, la BCE non promette altri rialzi e i PMI europei sono sotto le attese. Più probabile ancora giù; i fondi cortissimi e la settimana di Natale (l'euro di solito resta fermo o sale: giù di almeno 0,5% solo 4 volte su 22) tengono la lettura molto bassa.",
     "cosa_lo_smentisce": "chiusura di giovedì 24 sopra 1,0790 (sopra la chiusura di lunedì 14)",
     "ultimo_prezzo": 1.0703,
-    "ultimo_prezzo_data": "2026-12-24",
+    "ultimo_prezzo_data": "2026-12-25",
     "da_venerdi_pct": 0.32,
     "cot": {
      "data": "2026-12-21",
@@ -438,9 +438,9 @@
     "convinzione": 25,
     "frase": "La valuta più debole delle quattro: BoE ferma a sorpresa, inflazione e PMI sotto le attese, rendimenti inglesi in calo. Contro un dollaro forte, più probabile ancora giù; lettura bassa perché giovedì sui cali sono entrati compratori.",
     "cosa_lo_smentisce": "chiusura di giovedì 24 sopra 1,2920 (sopra la chiusura di lunedì 14)",
-    "ultimo_prezzo": 1.279,
-    "ultimo_prezzo_data": "2026-12-24",
-    "da_venerdi_pct": 0.13,
+    "ultimo_prezzo": 1.2789,
+    "ultimo_prezzo_data": "2026-12-25",
+    "da_venerdi_pct": 0.12,
     "cot": {
      "data": "2026-12-21",
      "netto": -1667,
@@ -457,9 +457,9 @@
     "convinzione": 10,
     "frase": "Il rialzo BoJ era nei prezzi e Ueda non ha dato date: lo yen si è indebolito e il cambio è sopra tutte le medie. Più probabile ancora alto, ma verso 162 il Giappone può intervenire, anche nei mercati sottili di Natale: convinzione minima.",
     "cosa_lo_smentisce": "chiusura di giovedì 24 sotto 160,50 (intervento o yen che si rafforza dopo Ueda)",
-    "ultimo_prezzo": 161.93,
-    "ultimo_prezzo_data": "2026-12-24",
-    "da_venerdi_pct": 0.09,
+    "ultimo_prezzo": 161.96,
+    "ultimo_prezzo_data": "2026-12-25",
+    "da_venerdi_pct": 0.11,
     "cot": {
      "data": "2026-12-21",
      "netto": 18220,
@@ -537,7 +537,7 @@
     "mercato": "XAUUSD",
     "atteso": "giu",
     "dal": "2026-12-04",
-    "fino_a": "2026-12-24",
+    "fino_a": "2026-12-25",
     "da_allora_pct": -4.13,
     "esito": "conferma"
    },
@@ -564,7 +564,7 @@
     "mercato": "EURUSD",
     "atteso": "giu",
     "dal": "2026-12-04",
-    "fino_a": "2026-12-24",
+    "fino_a": "2026-12-25",
     "da_allora_pct": -1.15,
     "esito": "conferma"
    },
@@ -573,7 +573,7 @@
     "mercato": "GBPUSD",
     "atteso": "giu",
     "dal": "2026-12-04",
-    "fino_a": "2026-12-24",
+    "fino_a": "2026-12-25",
     "da_allora_pct": -1.52,
     "esito": "conferma"
    },
@@ -582,8 +582,8 @@
     "mercato": "USDJPY",
     "atteso": "su",
     "dal": "2026-12-04",
-    "fino_a": "2026-12-24",
-    "da_allora_pct": 0.79,
+    "fino_a": "2026-12-25",
+    "da_allora_pct": 0.81,
     "esito": "conferma"
    },
    {
@@ -591,7 +591,7 @@
     "mercato": "EURUSD",
     "atteso": "su",
     "dal": "2026-12-11",
-    "fino_a": "2026-12-24",
+    "fino_a": "2026-12-25",
     "da_allora_pct": -0.75,
     "esito": "smentisce"
    },
@@ -600,8 +600,8 @@
     "mercato": "GBPUSD",
     "atteso": "su",
     "dal": "2026-10-30",
-    "fino_a": "2026-12-24",
-    "da_allora_pct": -4.54,
+    "fino_a": "2026-12-25",
+    "da_allora_pct": -4.55,
     "esito": "smentisce"
    },
    {
@@ -609,8 +609,8 @@
     "mercato": "USDJPY",
     "atteso": "giu",
     "dal": "2026-12-11",
-    "fino_a": "2026-12-24",
-    "da_allora_pct": 0.35,
+    "fino_a": "2026-12-25",
+    "da_allora_pct": 0.37,
     "esito": "neutro"
    }
   ],
@@ -650,9 +650,9 @@
    "GBPUSD": "FRED+CNBC",
    "USDJPY": "FRED+CNBC"
   },
-  "dati_presi_utc": "2026-12-24T21:15:35Z",
+  "dati_presi_utc": "2026-12-24T23:15:36Z",
   "sintesi": "Terminale: oro ribassista 25/100",
-  "testo_analisti": "Terminale settimanale 21-24 dicembre 2026 (scritto il 2026-12-18, peso zero). XAUUSD: ribassista 25/100, da venerdi' -0.50%, COT fondi 26° pct. US100: rialzista 25/100, da venerdi' +0.64%, COT fondi 83° pct. US30: rialzista 15/100, da venerdi' +1.95%, COT fondi 84° pct. EURUSD: ribassista 10/100, da venerdi' +0.32%, COT fondi 1° pct. GBPUSD: ribassista 25/100, da venerdi' +0.13%, COT fondi 4° pct. USDJPY: rialzista 10/100, da venerdi' +0.09%, COT fondi 28° pct. Fed falco (ultima 2026-12-09, prossima 2027-01-27): grafico XAUUSD conferma, US100 smentisce, US30 neutro, EURUSD conferma, GBPUSD conferma, USDJPY conferma. BCE falco (ultima 2026-12-17, prossima 2027-03-18): grafico EURUSD smentisce. BoE falco (ultima 2026-11-05, prossima 2027-02-04): grafico GBPUSD smentisce. BoJ falco (ultima 2026-12-18, prossima 2027-01-22): grafico USDJPY neutro.",
+  "testo_analisti": "Terminale settimanale 21-24 dicembre 2026 (scritto il 2026-12-18, peso zero). XAUUSD: ribassista 25/100, da venerdi' -0.50%, COT fondi 26° pct. US100: rialzista 25/100, da venerdi' +0.64%, COT fondi 83° pct. US30: rialzista 15/100, da venerdi' +1.95%, COT fondi 84° pct. EURUSD: ribassista 10/100, da venerdi' +0.32%, COT fondi 1° pct. GBPUSD: ribassista 25/100, da venerdi' +0.12%, COT fondi 4° pct. USDJPY: rialzista 10/100, da venerdi' +0.11%, COT fondi 28° pct. Fed falco (ultima 2026-12-09, prossima 2027-01-27): grafico XAUUSD conferma, US100 smentisce, US30 neutro, EURUSD conferma, GBPUSD conferma, USDJPY conferma. BCE falco (ultima 2026-12-17, prossima 2027-03-18): grafico EURUSD smentisce. BoE falco (ultima 2026-11-05, prossima 2027-02-04): grafico GBPUSD smentisce. BoJ falco (ultima 2026-12-18, prossima 2027-01-22): grafico USDJPY neutro.",
   "agli_analisti": false
  },
  "news_giudicate": false,
