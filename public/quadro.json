@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-25T15:02:15Z",
+ "timestamp_utc": "2026-12-25T15:16:19Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
  "sintesi": "Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale.",
@@ -545,15 +545,6 @@
  },
  "altre_banche": {
   "scommesse": {
-   "bce": [
-    {
-     "riunione": "2027-02-04",
-     "rialzo": 5,
-     "ferma": 94,
-     "taglio": 1,
-     "scambi": 114105
-    }
-   ],
    "boj": [
     {
      "riunione": "2027-03-18",
@@ -561,6 +552,15 @@
      "ferma": 35,
      "taglio": 2,
      "scambi": 46327
+    }
+   ],
+   "bce": [
+    {
+     "riunione": "2027-02-04",
+     "rialzo": 5,
+     "ferma": 95,
+     "taglio": 1,
+     "scambi": 114105
     }
    ]
   },
@@ -755,68 +755,68 @@
    {
     "domanda": "US x Iran effective ceasefire continues through December 31, 2026?",
     "chance_pct": 87.5,
-    "scambi_24h": 162941,
+    "scambi_24h": 163291,
     "var_24h_pct": 3.0
    },
    {
     "domanda": "Israel x Iran ceasefire continues through December 28?",
-    "chance_pct": 95.5,
-    "scambi_24h": 145429,
-    "var_24h_pct": -1.5
+    "chance_pct": 95.8,
+    "scambi_24h": 146499,
+    "var_24h_pct": -0.9
    },
    {
     "domanda": "US announces end of Iranian blockade by January 31, 2027?",
     "chance_pct": 9.5,
-    "scambi_24h": 109132,
+    "scambi_24h": 105072,
     "var_24h_pct": 0
    },
    {
     "domanda": "Russia x Ukraine ceasefire by December 31, 2026?",
     "chance_pct": 2.9,
-    "scambi_24h": 85388,
-    "var_24h_pct": 0
+    "scambi_24h": 88336,
+    "var_24h_pct": 0.2
    },
    {
     "domanda": "Will the U.S. invade Cuba in 2026?",
-    "chance_pct": 2.6,
-    "scambi_24h": 80786,
-    "var_24h_pct": -1.0
+    "chance_pct": 2.4,
+    "scambi_24h": 80435,
+    "var_24h_pct": -1.2
    },
    {
     "domanda": "Israel x Iran ceasefire continues through January 31, 2027?",
     "chance_pct": 82.5,
-    "scambi_24h": 67602,
+    "scambi_24h": 67644,
     "var_24h_pct": -1.0
    },
    {
     "domanda": "Will Russia invade another country by December 31, 2027?",
     "chance_pct": 17.5,
-    "scambi_24h": 62977,
+    "scambi_24h": 62713,
     "var_24h_pct": -4.0
    },
    {
     "domanda": "NATO x Russia military clash by December 31, 2026?",
-    "chance_pct": 5.1,
-    "scambi_24h": 47289,
-    "var_24h_pct": 2.6
+    "chance_pct": 4.3,
+    "scambi_24h": 48671,
+    "var_24h_pct": 1.8
    },
    {
     "domanda": "Cuban regime falls by June 30, 2027?",
     "chance_pct": 27.5,
-    "scambi_24h": 28703,
+    "scambi_24h": 28349,
     "var_24h_pct": 2.5
    },
    {
     "domanda": "Will the Iranian regime fall before 2028?",
     "chance_pct": 15.5,
-    "scambi_24h": 15088,
+    "scambi_24h": 15194,
     "var_24h_pct": -2.0
    },
    {
-    "domanda": "Will the U.S. invade Iran by March 31, 2027?",
-    "chance_pct": 7.5,
-    "scambi_24h": 10389,
-    "var_24h_pct": -1.5
+    "domanda": "Syrian troops enter Yemen by December 31, 2026?",
+    "chance_pct": 6.2,
+    "scambi_24h": 10959,
+    "var_24h_pct": 1.8
    },
    {
     "domanda": "Will China invade Taiwan by December 31, 2027?",
@@ -939,19 +939,19 @@
   "temi": [
    {
     "tema": "guerra",
-    "titoli": 9,
-    "quota_pct": 9,
+    "titoli": 8,
+    "quota_pct": 8,
     "quota_solita_pct": null,
     "in_accelerazione": false,
-    "esempio": "Cuba Is Bracing for Possible U.S. Strike With Air-Raid Sirens and School Drills - WSJ"
+    "esempio": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins"
    },
    {
     "tema": "Fed severa",
-    "titoli": 5,
-    "quota_pct": 5,
+    "titoli": 4,
+    "quota_pct": 4,
     "quota_solita_pct": null,
     "in_accelerazione": false,
-    "esempio": "Gold Retreats Nearly 39% for the Year as Rate-Hike Endpoint Remains Elusive; Rebound Still a Repair, Not a Reversal - BigGo Finance"
+    "esempio": "Gold gains ground above $3,600 but hawkish Fed outlook remains a headwind - FXStreet"
    },
    {
     "tema": "inflazione",
@@ -962,22 +962,6 @@
     "esempio": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path - Bloomberg.com"
    },
    {
-    "tema": "borse e IA",
-    "titoli": 2,
-    "quota_pct": 2,
-    "quota_solita_pct": null,
-    "in_accelerazione": false,
-    "esempio": "Gold, silver prices | AI bubble burst: Where are MCX gold, silver rates in India headed in 2027? Experts' views, targets - Livemint"
-   },
-   {
-    "tema": "petrolio",
-    "titoli": 2,
-    "quota_pct": 2,
-    "quota_solita_pct": null,
-    "in_accelerazione": false,
-    "esempio": "December 25 Financial Briefing: Thin trading during the Christmas holiday; gold prices record third consecutive weekly decline; geopolitical risk premium on oil prices resurges as…"
-   },
-   {
     "tema": "oro da record",
     "titoli": 2,
     "quota_pct": 2,
@@ -986,12 +970,36 @@
     "esempio": "Year-ender 2026: Gold’s record-breaking rally, sharp correction set stage for volatile 2027 - Fortune India"
    },
    {
+    "tema": "banche centrali e oro",
+    "titoli": 1,
+    "quota_pct": 1,
+    "quota_solita_pct": null,
+    "in_accelerazione": false,
+    "esempio": "Gold Reserves by Country 2026: Top 20 Countries Ranked - www.equiti.com"
+   },
+   {
     "tema": "recessione",
     "titoli": 1,
     "quota_pct": 1,
     "quota_solita_pct": null,
     "in_accelerazione": false,
     "esempio": "Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week - Kitco"
+   },
+   {
+    "tema": "borse e IA",
+    "titoli": 1,
+    "quota_pct": 1,
+    "quota_solita_pct": null,
+    "in_accelerazione": false,
+    "esempio": "Gold, silver prices | AI bubble burst: Where are MCX gold, silver rates in India headed in 2027? Experts' views, targets - Livemint"
+   },
+   {
+    "tema": "petrolio",
+    "titoli": 1,
+    "quota_pct": 1,
+    "quota_solita_pct": null,
+    "in_accelerazione": false,
+    "esempio": "Oil prices, corporate flows push rupee to sharpest weekly fall in sixteen - Kitco"
    }
   ],
   "giorni_di_confronto": 2
@@ -1118,12 +1126,12 @@
   {
    "fonte": "polymarket",
    "stato": "ok",
-   "letta": "2026-12-25T14:16:24Z"
+   "letta": "2026-12-25T15:16:19Z"
   },
   {
    "fonte": "politica",
    "stato": "ok",
-   "letta": "2026-12-25T14:16:24Z"
+   "letta": "2026-12-25T15:16:19Z"
   },
   {
    "fonte": "riunioni_fed",
@@ -1184,9 +1192,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-25T15:02:15Z"
+   "letta": "2026-12-25T15:16:19Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 1.9
+ "secondi": 2.7
 }
