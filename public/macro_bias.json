@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-25T00:46:40Z",
+ "timestamp_utc": "2026-12-25T01:01:56Z",
  "bias": -0.217,
  "confidence": 0.277,
  "regime": "moderatamente sfavorevole",
@@ -32,7 +32,6 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
-  "notizie banche centrali: 429 Client Error: Too Many Requests for url: https://news.go",
   "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
@@ -312,6 +311,45 @@
    "flusso_z": 0.53,
    "punteggio_flusso": 0.339
   },
+  "banche_centrali": {
+   "titoli_45g": [
+    {
+     "titolo": "Central bank gold buying marches on in October | Post by Marissa Salim | Insights - World Gold Council",
+     "data": "2026-12-03"
+    },
+    {
+     "titolo": "China extends gold-buying streak to 25 months as central bank demand remains strong - Kitco",
+     "data": "2026-12-07"
+    },
+    {
+     "titolo": "World Gold Council: Global central bank gold buying momentum continued in October, with China emerging as the largest buyer. - Moomoo",
+     "data": "2026-12-17"
+    },
+    {
+     "titolo": "China’s PBOC Adds Gold to Reserves in November as Prices Slump - Bloomberg.com",
+     "data": "2026-12-07"
+    },
+    {
+     "titolo": "China Buys the Dips in Gold to Overtake France and Italy in Central Bank Reserves - BullionVault",
+     "data": "2026-12-07"
+    },
+    {
+     "titolo": "China’s Central Bank Buys Gold for 25th Straight Month in November - Yicai Global",
+     "data": "2026-12-08"
+    },
+    {
+     "titolo": "China Keeps Buying Gold – Could Its Reserves Eventually Rival America’s? - CoinWeek",
+     "data": "2026-12-08"
+    },
+    {
+     "titolo": "The missing tonnes: how the World Gold Council estimates central-bank gold nobody reported - Kitco",
+     "data": "2026-12-07"
+    }
+   ],
+   "pboc_mesi_di_acquisti": 25,
+   "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
+   "nota": "regime di fondo, mensile: informativo"
+  },
   "sintesi": "tagli Fed prezzati in calo"
  },
  "terminale": {
@@ -584,17 +622,7 @@
    "Banche: la BoE si è fermata al 4% con 5 voti a 4 (sterlina giù e poi recuperata in giornata), la BCE ha alzato al 2,75% come atteso, la BoJ ha alzato all'1,5% senza date per il prossimo e lo yen si è indebolito. Sulla settimana il grafico non premia i toni duri: euro -1,1%, sterlina -1,1%, dollaro/yen +0,3%.",
    "Date da segnare (ora italiana): martedì 16 fiducia dei consumatori USA; mercoledì 14:30 PCE, PIL e beni durevoli USA; giovedì notte Ueda (orario da confermare) e alle 19 chiusura anticipata di Wall Street; venerdì 25 Natale, all'alba l'inflazione di Tokyo; lunedì 28 la sintesi delle opinioni BoJ."
   ],
-  "prossimi_eventi": [
-   {
-    "quando": "2026-12-25T00:55:00Z",
-    "evento": "Natale (mercati USA ed europei chiusi); gotobi a Tokyo, fixing alle 9:55",
-    "impatto": "basso",
-    "previsione": "",
-    "precedente": "",
-    "perche": "Tokyo è aperta ma con pochissimi scambi; nello studio indici il cambio tende a scendere fino alle 10:20 di Tokyo",
-    "mercati": "USDJPY"
-   }
-  ],
+  "prossimi_eventi": [],
   "fonti_prezzi": {
    "XAUUSD": "Yahoo+CNBC",
    "US100": "FRED+CNBC",
