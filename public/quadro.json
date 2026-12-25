@@ -1,16 +1,16 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-25T05:46:28Z",
+ "timestamp_utc": "2026-12-25T06:02:05Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
- "sintesi": "Nelle ultime 24 ore: bitcoin +5,5%; scommesse: \"Cho Jung-tai announced resignation or removal by March 31, 2027?\" -10 punti, ora 43%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale.",
+ "sintesi": "Nelle ultime 24 ore: tasso UK a 2 anni +27,8 pb; scommesse: \"Cho Jung-tai announced resignation or removal by March 31, 2027?\" -10 punti, ora 43%; bitcoin +4,3%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale.",
  "cambiato": [
   {
-   "cosa": "bitcoin",
-   "variazione": 5.48,
-   "unita": "%",
-   "peso": 1.4,
-   "testo": "Bitcoin +5,5%"
+   "cosa": "tasso UK a 2 anni",
+   "variazione": 27.84,
+   "unita": "pb",
+   "peso": 4.0,
+   "testo": "Tasso UK a 2 anni +27,8 pb"
   },
   {
    "cosa": "Cho Jung-tai announced resignation or removal by March 31, 2027?",
@@ -18,6 +18,13 @@
    "unita": "punti",
    "peso": 1.3,
    "testo": "Scommesse: \"Cho Jung-tai announced resignation or removal by March 31, 2027?\" -10 punti, ora 43%"
+  },
+  {
+   "cosa": "bitcoin",
+   "variazione": 4.27,
+   "unita": "%",
+   "peso": 1.1,
+   "testo": "Bitcoin +4,3%"
   }
  ],
  "mercati": {
@@ -70,7 +77,7 @@
       "punti": -0.02
      }
     ],
-    "non_spiegato": -1.64,
+    "non_spiegato": -1.65,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
     "testo": "Oro -0,7% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
@@ -283,13 +290,13 @@
   },
   "GBPUSD": {
    "nome": "sterlina",
-   "prezzo": 1.2775,
-   "var_1g_pct": -0.12,
+   "prezzo": 1.2783,
+   "var_1g_pct": -0.05,
    "ampiezza": {
     "nome": "sterlina",
     "giorno": "2026-12-25",
     "attesa_pct": 0.54,
-    "attesa_punti": 68.0,
+    "attesa_punti": 69.0,
     "unita": "pip",
     "fascia_pct": [
      0.33,
@@ -303,11 +310,11 @@
     "livello": "normale",
     "fatta_finora_pct": 0.22,
     "eventi": [],
-    "testo": "Sterlina: attesi circa 68 pip fra massimo e minimo (0,54%), 8 volte su 10 fra 42 e 110; normale; già fatto 0,22%."
+    "testo": "Sterlina: attesi circa 69 pip fra massimo e minimo (0,54%), 8 volte su 10 fra 42 e 110; normale; già fatto 0,22%."
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.03,
+    "movimento": 0.09,
     "da": [
      {
       "spinta": "euro",
@@ -330,10 +337,10 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": -0.33,
+    "non_spiegato": -0.27,
     "quota_spiegata_di_solito": 0.75,
     "strano": false,
-    "testo": "Sterlina +0,0% in 5 giorni: +0,3 dall'euro su, -0,3 da altro."
+    "testo": "Sterlina +0,1% in 5 giorni: +0,3 dall'euro su, -0,3 da altro."
    },
    "vento": {
     "punteggio": -0.12,
@@ -350,8 +357,8 @@
   },
   "USDJPY": {
    "nome": "dollaro contro yen",
-   "prezzo": 161.9,
-   "var_1g_pct": -0.02,
+   "prezzo": 161.97,
+   "var_1g_pct": 0.02,
    "ampiezza": {
     "nome": "dollaro contro yen",
     "giorno": "2026-12-25",
@@ -374,7 +381,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.07,
+    "movimento": 0.12,
     "da": [
      {
       "spinta": "paura in borsa",
@@ -397,7 +404,7 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.08,
+    "non_spiegato": 0.12,
     "quota_spiegata_di_solito": 0.16,
     "strano": false,
     "testo": "Dollaro contro yen +0,1% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (16%), si muove per conto suo."
@@ -941,11 +948,11 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 122,
+  "titoli_letti": 104,
   "temi": [
    {
     "tema": "guerra",
-    "titoli": 8,
+    "titoli": 7,
     "quota_pct": 7,
     "quota_solita_pct": null,
     "in_accelerazione": false,
@@ -953,35 +960,35 @@
    },
    {
     "tema": "Fed severa",
-    "titoli": 6,
-    "quota_pct": 5,
+    "titoli": 4,
+    "quota_pct": 4,
     "quota_solita_pct": null,
     "in_accelerazione": false,
     "esempio": "Gold gains ground above $3,600 but hawkish Fed outlook remains a headwind - FXStreet"
    },
    {
+    "tema": "borse e IA",
+    "titoli": 4,
+    "quota_pct": 4,
+    "quota_solita_pct": null,
+    "in_accelerazione": false,
+    "esempio": "Beyond Fed Rate Hikes: Why Gold ETFs Are Still Worth Buying - Nasdaq"
+   },
+   {
     "tema": "petrolio",
     "titoli": 4,
-    "quota_pct": 3,
+    "quota_pct": 4,
     "quota_solita_pct": null,
     "in_accelerazione": false,
     "esempio": "WTI slips to near $80.50 as US restraints Iran strikes, rising crude stocks - FXStreet"
    },
    {
     "tema": "inflazione",
-    "titoli": 2,
-    "quota_pct": 2,
+    "titoli": 1,
+    "quota_pct": 1,
     "quota_solita_pct": null,
     "in_accelerazione": false,
     "esempio": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path - Bloomberg.com"
-   },
-   {
-    "tema": "borse e IA",
-    "titoli": 2,
-    "quota_pct": 2,
-    "quota_solita_pct": null,
-    "in_accelerazione": false,
-    "esempio": "The Morning Risk Report: Nvidia’s China Boom Relied on Compliance Shortcuts, Lax Oversight - WSJ"
    },
    {
     "tema": "recessione",
@@ -1190,9 +1197,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-25T05:46:28Z"
+   "letta": "2026-12-25T06:02:05Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 2.4
+ "secondi": 0.7
 }
