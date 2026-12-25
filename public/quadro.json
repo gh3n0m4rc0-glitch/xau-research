@@ -1,15 +1,15 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-25T09:46:30Z",
+ "timestamp_utc": "2026-12-25T10:02:03Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
  "sintesi": "Nelle ultime 24 ore: bitcoin +4,6%; scommesse: \"US x Iran effective ceasefire continues through December 31, 2026?\" +8 punti, ora 88%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale.",
  "cambiato": [
   {
    "cosa": "bitcoin",
-   "variazione": 4.56,
+   "variazione": 4.64,
    "unita": "%",
-   "peso": 1.1,
+   "peso": 1.2,
    "testo": "Bitcoin +4,6%"
   },
   {
@@ -57,7 +57,7 @@
      {
       "spinta": "dollaro",
       "su": false,
-      "punti": 0.31
+      "punti": 0.29
      },
      {
       "spinta": "inflazione attesa",
@@ -70,7 +70,7 @@
       "punti": -0.02
      }
     ],
-    "non_spiegato": -1.68,
+    "non_spiegato": -1.65,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
     "testo": "Oro -0,7% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
@@ -216,8 +216,8 @@
   },
   "EURUSD": {
    "nome": "euro",
-   "prezzo": 1.0699,
-   "var_1g_pct": -0.04,
+   "prezzo": 1.0696,
+   "var_1g_pct": -0.07,
    "ampiezza": {
     "nome": "euro",
     "giorno": "2026-12-25",
@@ -240,7 +240,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.32,
+    "movimento": 0.29,
     "da": [
      {
       "spinta": "borse",
@@ -263,7 +263,7 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.22,
+    "non_spiegato": 0.19,
     "quota_spiegata_di_solito": 0.19,
     "strano": false,
     "testo": "Euro +0,3% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (19%), si muove per conto suo."
@@ -312,7 +312,7 @@
      {
       "spinta": "euro",
       "su": true,
-      "punti": 0.28
+      "punti": 0.26
      },
      {
       "spinta": "borse",
@@ -330,10 +330,10 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": -0.16,
+    "non_spiegato": -0.14,
     "quota_spiegata_di_solito": 0.75,
     "strano": false,
-    "testo": "Sterlina +0,2% in 5 giorni: +0,3 dall'euro su, -0,2 da altro."
+    "testo": "Sterlina +0,2% in 5 giorni: +0,3 dall'euro su, -0,1 da altro."
    },
    "vento": {
     "punteggio": -0.12,
@@ -950,36 +950,36 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 127,
+  "titoli_letti": 108,
   "temi": [
    {
-    "tema": "Fed severa",
-    "titoli": 8,
+    "tema": "guerra",
+    "titoli": 7,
     "quota_pct": 6,
+    "quota_solita_pct": null,
+    "in_accelerazione": false,
+    "esempio": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins"
+   },
+   {
+    "tema": "Fed severa",
+    "titoli": 5,
+    "quota_pct": 5,
     "quota_solita_pct": null,
     "in_accelerazione": false,
     "esempio": "Gold gains ground above $3,600 but hawkish Fed outlook remains a headwind - FXStreet"
    },
    {
-    "tema": "guerra",
-    "titoli": 8,
-    "quota_pct": 6,
-    "quota_solita_pct": null,
-    "in_accelerazione": false,
-    "esempio": "U.S. Stocks Fall as AI, War Worries Return - WSJ"
-   },
-   {
     "tema": "borse e IA",
-    "titoli": 6,
+    "titoli": 5,
     "quota_pct": 5,
     "quota_solita_pct": null,
     "in_accelerazione": false,
-    "esempio": "Gold, silver prices | AI bubble burst: Where are MCX gold, silver rates in India headed in 2027? Experts' views, targets - Livemint"
+    "esempio": "Beyond Fed Rate Hikes: Why Gold ETFs Are Still Worth Buying - Nasdaq"
    },
    {
     "tema": "petrolio",
     "titoli": 3,
-    "quota_pct": 2,
+    "quota_pct": 3,
     "quota_solita_pct": null,
     "in_accelerazione": false,
     "esempio": "Indian Rupee continues to decline due to recovery in oil prices - FXStreet"
@@ -1199,9 +1199,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-25T09:46:30Z"
+   "letta": "2026-12-25T10:02:03Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 0.6
+ "secondi": 1.7
 }
