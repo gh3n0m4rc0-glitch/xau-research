@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-25T09:02:00Z",
+ "timestamp_utc": "2026-12-25T09:16:23Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
  "sintesi": "Nelle ultime 24 ore: scommesse: \"US x Iran effective ceasefire continues through December 31, 2026?\" +8 punti, ora 88%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale.",
@@ -50,7 +50,7 @@
      {
       "spinta": "dollaro",
       "su": false,
-      "punti": 0.32
+      "punti": 0.3
      },
      {
       "spinta": "inflazione attesa",
@@ -63,7 +63,7 @@
       "punti": -0.02
      }
     ],
-    "non_spiegato": -1.69,
+    "non_spiegato": -1.67,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
     "testo": "Oro -0,7% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
@@ -209,8 +209,8 @@
   },
   "EURUSD": {
    "nome": "euro",
-   "prezzo": 1.07,
-   "var_1g_pct": -0.03,
+   "prezzo": 1.0698,
+   "var_1g_pct": -0.05,
    "ampiezza": {
     "nome": "euro",
     "giorno": "2026-12-25",
@@ -233,7 +233,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.33,
+    "movimento": 0.31,
     "da": [
      {
       "spinta": "borse",
@@ -256,7 +256,7 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.23,
+    "non_spiegato": 0.21,
     "quota_spiegata_di_solito": 0.19,
     "strano": false,
     "testo": "Euro +0,3% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (19%), si muove per conto suo."
@@ -305,7 +305,7 @@
      {
       "spinta": "euro",
       "su": true,
-      "punti": 0.29
+      "punti": 0.28
      },
      {
       "spinta": "borse",
@@ -323,7 +323,7 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": -0.17,
+    "non_spiegato": -0.16,
     "quota_spiegata_di_solito": 0.75,
     "strano": false,
     "testo": "Sterlina +0,2% in 5 giorni: +0,3 dall'euro su, -0,2 da altro."
@@ -468,7 +468,7 @@
      "verso": "rialzo"
     },
     "polymarket": {
-     "rialzo": 88,
+     "rialzo": 89,
      "ferma": 11,
      "taglio": 1
     }
@@ -556,7 +556,7 @@
    "bce": [
     {
      "riunione": "2027-02-04",
-     "rialzo": 4,
+     "rialzo": 5,
      "ferma": 95,
      "taglio": 1,
      "scambi": 113013
@@ -762,56 +762,56 @@
   "scommesse": [
    {
     "domanda": "US x Iran effective ceasefire continues through December 31, 2026?",
-    "chance_pct": 88.5,
-    "scambi_24h": 186721,
+    "chance_pct": 88.0,
+    "scambi_24h": 181961,
     "var_24h_pct": 8.0
    },
    {
     "domanda": "Israel x Iran ceasefire continues through December 31?",
     "chance_pct": 95.0,
-    "scambi_24h": 129095,
+    "scambi_24h": 132082,
     "var_24h_pct": -0.5
    },
    {
     "domanda": "US announces end of Iranian blockade by January 31, 2027?",
     "chance_pct": 9.5,
-    "scambi_24h": 117642,
+    "scambi_24h": 117631,
     "var_24h_pct": 0
    },
    {
     "domanda": "Russia x Ukraine ceasefire by December 31, 2026?",
     "chance_pct": 3.5,
-    "scambi_24h": 115666,
-    "var_24h_pct": -0.9
-   },
-   {
-    "domanda": "Will the U.S. invade Cuba in 2026?",
-    "chance_pct": 3.5,
-    "scambi_24h": 63546,
-    "var_24h_pct": -0.1
+    "scambi_24h": 115772,
+    "var_24h_pct": -0.8
    },
    {
     "domanda": "Israel x Iran ceasefire continues through January 31, 2027?",
     "chance_pct": 82.5,
-    "scambi_24h": 63546,
+    "scambi_24h": 63362,
     "var_24h_pct": -1.0
    },
    {
-    "domanda": "Cuban regime falls by June 30, 2027?",
-    "chance_pct": 27.5,
-    "scambi_24h": 58922,
-    "var_24h_pct": 0
+    "domanda": "Will the U.S. invade Cuba in 2026?",
+    "chance_pct": 3.6,
+    "scambi_24h": 61516,
+    "var_24h_pct": -0.1
+   },
+   {
+    "domanda": "Cuban regime falls by December 31, 2027?",
+    "chance_pct": 37.5,
+    "scambi_24h": 57343,
+    "var_24h_pct": -3.5
    },
    {
     "domanda": "Will Russia invade another country by December 31, 2027?",
     "chance_pct": 16.5,
-    "scambi_24h": 50206,
+    "scambi_24h": 51053,
     "var_24h_pct": -4.0
    },
    {
     "domanda": "NATO x Russia military clash by December 31, 2026?",
     "chance_pct": 2.2,
-    "scambi_24h": 15005,
+    "scambi_24h": 15000,
     "var_24h_pct": -0.9
    },
    {
@@ -823,7 +823,7 @@
    {
     "domanda": "Will China invade Taiwan by December 31, 2027?",
     "chance_pct": 6.5,
-    "scambi_24h": 12153,
+    "scambi_24h": 12204,
     "var_24h_pct": 0
    },
    {
@@ -943,35 +943,35 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 126,
+  "titoli_letti": 106,
   "temi": [
-   {
-    "tema": "Fed severa",
-    "titoli": 8,
-    "quota_pct": 6,
-    "quota_solita_pct": null,
-    "in_accelerazione": false,
-    "esempio": "Gold gains ground above $3,600 but hawkish Fed outlook remains a headwind - FXStreet"
-   },
    {
     "tema": "guerra",
     "titoli": 8,
-    "quota_pct": 6,
+    "quota_pct": 8,
     "quota_solita_pct": null,
     "in_accelerazione": false,
     "esempio": "U.S. Stocks Fall as AI, War Worries Return - WSJ"
    },
    {
-    "tema": "borse e IA",
-    "titoli": 6,
+    "tema": "Fed severa",
+    "titoli": 5,
     "quota_pct": 5,
     "quota_solita_pct": null,
     "in_accelerazione": false,
-    "esempio": "Gold, silver prices | AI bubble burst: Where are MCX gold, silver rates in India headed in 2027? Experts' views, targets - Livemint"
+    "esempio": "Gold gains ground above $3,600 but hawkish Fed outlook remains a headwind - FXStreet"
+   },
+   {
+    "tema": "borse e IA",
+    "titoli": 5,
+    "quota_pct": 5,
+    "quota_solita_pct": null,
+    "in_accelerazione": false,
+    "esempio": "Beyond Fed Rate Hikes: Why Gold ETFs Are Still Worth Buying - Nasdaq"
    },
    {
     "tema": "petrolio",
-    "titoli": 4,
+    "titoli": 3,
     "quota_pct": 3,
     "quota_solita_pct": null,
     "in_accelerazione": false,
@@ -992,14 +992,6 @@
     "quota_solita_pct": null,
     "in_accelerazione": false,
     "esempio": "Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week - Kitco"
-   },
-   {
-    "tema": "oro da record",
-    "titoli": 1,
-    "quota_pct": 1,
-    "quota_solita_pct": null,
-    "in_accelerazione": false,
-    "esempio": "December 25 Financial Briefing: Thin trading during the Christmas holiday; gold prices record third consecutive weekly decline; geopolitical risk premium on oil prices resurges as…"
    }
   ],
   "giorni_di_confronto": 2
@@ -1126,12 +1118,12 @@
   {
    "fonte": "polymarket",
    "stato": "ok",
-   "letta": "2026-12-25T08:16:30Z"
+   "letta": "2026-12-25T09:16:23Z"
   },
   {
    "fonte": "politica",
    "stato": "ok",
-   "letta": "2026-12-25T08:16:30Z"
+   "letta": "2026-12-25T09:16:23Z"
   },
   {
    "fonte": "riunioni_fed",
@@ -1192,9 +1184,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-25T08:56:35Z"
+   "letta": "2026-12-25T09:16:23Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 0.8
+ "secondi": 3.0
 }
