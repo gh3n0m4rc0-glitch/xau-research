@@ -1,16 +1,16 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-25T02:32:18Z",
+ "timestamp_utc": "2026-12-25T02:46:07Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
- "sintesi": "Nelle ultime 24 ore: bitcoin +5,1%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale. Da notare: la borsa sale ma fuori borsa si compra poco.",
+ "sintesi": "Nelle ultime 24 ore: bitcoin +5,0%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale. Da notare: la borsa sale ma fuori borsa si compra poco.",
  "cambiato": [
   {
    "cosa": "bitcoin",
-   "variazione": 5.1,
+   "variazione": 5.03,
    "unita": "%",
    "peso": 1.3,
-   "testo": "Bitcoin +5,1%"
+   "testo": "Bitcoin +5,0%"
   }
  ],
  "mercati": {
@@ -50,7 +50,7 @@
      {
       "spinta": "dollaro",
       "su": false,
-      "punti": 0.24
+      "punti": 0.29
      },
      {
       "spinta": "inflazione attesa",
@@ -63,13 +63,13 @@
       "punti": -0.02
      }
     ],
-    "non_spiegato": -1.61,
+    "non_spiegato": -1.66,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
     "testo": "Oro -0,7% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
    },
    "vento": {
-    "punteggio": -0.11,
+    "punteggio": -0.1,
     "verso": 0,
     "a_favore": [
      "tensioni di guerra"
@@ -209,8 +209,8 @@
   },
   "EURUSD": {
    "nome": "euro",
-   "prezzo": 1.0695,
-   "var_1g_pct": -0.07,
+   "prezzo": 1.0701,
+   "var_1g_pct": -0.02,
    "ampiezza": {
     "nome": "euro",
     "giorno": "2026-12-25",
@@ -223,17 +223,17 @@
     ],
     "fascia_punti": [
      34.0,
-     88.0
+     89.0
     ],
     "solita_pct": 0.58,
     "livello": "normale",
-    "fatta_finora_pct": 0.08,
+    "fatta_finora_pct": 0.09,
     "eventi": [],
-    "testo": "Euro: attesi circa 57 pip fra massimo e minimo (0,53%), 8 volte su 10 fra 34 e 88; normale; già fatto 0,08%."
+    "testo": "Euro: attesi circa 57 pip fra massimo e minimo (0,53%), 8 volte su 10 fra 34 e 89; normale; già fatto 0,09%."
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.28,
+    "movimento": 0.34,
     "da": [
      {
       "spinta": "borse",
@@ -256,7 +256,7 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": 0.17,
+    "non_spiegato": 0.23,
     "quota_spiegata_di_solito": 0.19,
     "strano": false,
     "testo": "Euro +0,3% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (19%), si muove per conto suo."
@@ -276,7 +276,7 @@
   },
   "GBPUSD": {
    "nome": "sterlina",
-   "prezzo": 1.2778,
+   "prezzo": 1.2779,
    "var_1g_pct": -0.09,
    "ampiezza": {
     "nome": "sterlina",
@@ -300,12 +300,12 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.05,
+    "movimento": 0.06,
     "da": [
      {
       "spinta": "euro",
       "su": true,
-      "punti": 0.25
+      "punti": 0.3
      },
      {
       "spinta": "borse",
@@ -323,10 +323,10 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": -0.26,
+    "non_spiegato": -0.31,
     "quota_spiegata_di_solito": 0.75,
     "strano": false,
-    "testo": "Sterlina +0,1% in 5 giorni: +0,2 dall'euro su, -0,3 da altro."
+    "testo": "Sterlina +0,1% in 5 giorni: +0,3 dall'euro su, -0,3 da altro."
    },
    "vento": {
     "punteggio": -0.12,
@@ -959,7 +959,7 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 126,
+  "titoli_letti": 127,
   "temi": [
    {
     "tema": "Fed severa",
@@ -1268,9 +1268,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-25T02:32:18Z"
+   "letta": "2026-12-25T02:46:07Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 1.2
+ "secondi": 1.3
 }
