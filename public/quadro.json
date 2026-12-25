@@ -1,16 +1,16 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-25T05:32:01Z",
+ "timestamp_utc": "2026-12-25T05:46:28Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
- "sintesi": "Nelle ultime 24 ore: bitcoin +5,3%; scommesse: \"Cho Jung-tai announced resignation or removal by March 31, 2027?\" -10 punti, ora 43%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale.",
+ "sintesi": "Nelle ultime 24 ore: bitcoin +5,5%; scommesse: \"Cho Jung-tai announced resignation or removal by March 31, 2027?\" -10 punti, ora 43%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale.",
  "cambiato": [
   {
    "cosa": "bitcoin",
-   "variazione": 5.29,
+   "variazione": 5.48,
    "unita": "%",
-   "peso": 1.3,
-   "testo": "Bitcoin +5,3%"
+   "peso": 1.4,
+   "testo": "Bitcoin +5,5%"
   },
   {
    "cosa": "Cho Jung-tai announced resignation or removal by March 31, 2027?",
@@ -57,7 +57,7 @@
      {
       "spinta": "dollaro",
       "su": false,
-      "punti": 0.27
+      "punti": 0.28
      },
      {
       "spinta": "inflazione attesa",
@@ -70,7 +70,7 @@
       "punti": -0.02
      }
     ],
-    "non_spiegato": -1.63,
+    "non_spiegato": -1.64,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
     "testo": "Oro -0,7% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
@@ -216,8 +216,8 @@
   },
   "EURUSD": {
    "nome": "euro",
-   "prezzo": 1.0698,
-   "var_1g_pct": -0.05,
+   "prezzo": 1.07,
+   "var_1g_pct": -0.03,
    "ampiezza": {
     "nome": "euro",
     "giorno": "2026-12-25",
@@ -240,7 +240,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.31,
+    "movimento": 0.33,
     "da": [
      {
       "spinta": "borse",
@@ -263,7 +263,7 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": 0.2,
+    "non_spiegato": 0.22,
     "quota_spiegata_di_solito": 0.19,
     "strano": false,
     "testo": "Euro +0,3% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (19%), si muove per conto suo."
@@ -283,13 +283,13 @@
   },
   "GBPUSD": {
    "nome": "sterlina",
-   "prezzo": 1.2784,
-   "var_1g_pct": -0.05,
+   "prezzo": 1.2775,
+   "var_1g_pct": -0.12,
    "ampiezza": {
     "nome": "sterlina",
     "giorno": "2026-12-25",
     "attesa_pct": 0.54,
-    "attesa_punti": 69.0,
+    "attesa_punti": 68.0,
     "unita": "pip",
     "fascia_pct": [
      0.33,
@@ -303,16 +303,16 @@
     "livello": "normale",
     "fatta_finora_pct": 0.22,
     "eventi": [],
-    "testo": "Sterlina: attesi circa 69 pip fra massimo e minimo (0,54%), 8 volte su 10 fra 42 e 110; normale; già fatto 0,22%."
+    "testo": "Sterlina: attesi circa 68 pip fra massimo e minimo (0,54%), 8 volte su 10 fra 42 e 110; normale; già fatto 0,22%."
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.1,
+    "movimento": 0.03,
     "da": [
      {
       "spinta": "euro",
       "su": true,
-      "punti": 0.28
+      "punti": 0.29
      },
      {
       "spinta": "borse",
@@ -330,10 +330,10 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": -0.24,
+    "non_spiegato": -0.33,
     "quota_spiegata_di_solito": 0.75,
     "strano": false,
-    "testo": "Sterlina +0,1% in 5 giorni: +0,3 dall'euro su, -0,2 da altro."
+    "testo": "Sterlina +0,0% in 5 giorni: +0,3 dall'euro su, -0,3 da altro."
    },
    "vento": {
     "punteggio": -0.12,
@@ -350,8 +350,8 @@
   },
   "USDJPY": {
    "nome": "dollaro contro yen",
-   "prezzo": 161.95,
-   "var_1g_pct": 0.01,
+   "prezzo": 161.9,
+   "var_1g_pct": -0.02,
    "ampiezza": {
     "nome": "dollaro contro yen",
     "giorno": "2026-12-25",
@@ -374,7 +374,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.11,
+    "movimento": 0.07,
     "da": [
      {
       "spinta": "paura in borsa",
@@ -397,7 +397,7 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.11,
+    "non_spiegato": 0.08,
     "quota_spiegata_di_solito": 0.16,
     "strano": false,
     "testo": "Dollaro contro yen +0,1% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (16%), si muove per conto suo."
@@ -941,23 +941,23 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 124,
+  "titoli_letti": 122,
   "temi": [
    {
-    "tema": "Fed severa",
-    "titoli": 7,
-    "quota_pct": 6,
-    "quota_solita_pct": null,
-    "in_accelerazione": false,
-    "esempio": "Gold gains ground above $3,600 but hawkish Fed outlook remains a headwind - FXStreet"
-   },
-   {
     "tema": "guerra",
-    "titoli": 7,
-    "quota_pct": 6,
+    "titoli": 8,
+    "quota_pct": 7,
     "quota_solita_pct": null,
     "in_accelerazione": false,
     "esempio": "WTI slips to near $80.50 as US restraints Iran strikes, rising crude stocks - FXStreet"
+   },
+   {
+    "tema": "Fed severa",
+    "titoli": 6,
+    "quota_pct": 5,
+    "quota_solita_pct": null,
+    "in_accelerazione": false,
+    "esempio": "Gold gains ground above $3,600 but hawkish Fed outlook remains a headwind - FXStreet"
    },
    {
     "tema": "petrolio",
@@ -969,7 +969,7 @@
    },
    {
     "tema": "inflazione",
-    "titoli": 3,
+    "titoli": 2,
     "quota_pct": 2,
     "quota_solita_pct": null,
     "in_accelerazione": false,
@@ -977,7 +977,7 @@
    },
    {
     "tema": "borse e IA",
-    "titoli": 3,
+    "titoli": 2,
     "quota_pct": 2,
     "quota_solita_pct": null,
     "in_accelerazione": false,
@@ -1190,9 +1190,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-25T05:32:01Z"
+   "letta": "2026-12-25T05:46:28Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 1.2
+ "secondi": 2.4
 }
