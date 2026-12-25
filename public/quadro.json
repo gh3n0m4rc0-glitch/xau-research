@@ -1,16 +1,16 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-25T02:46:07Z",
+ "timestamp_utc": "2026-12-25T03:01:28Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
- "sintesi": "Nelle ultime 24 ore: bitcoin +5,0%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale. Da notare: la borsa sale ma fuori borsa si compra poco.",
+ "sintesi": "Nelle ultime 24 ore: bitcoin +4,4%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale. Da notare: la borsa sale ma fuori borsa si compra poco.",
  "cambiato": [
   {
    "cosa": "bitcoin",
-   "variazione": 5.03,
+   "variazione": 4.36,
    "unita": "%",
-   "peso": 1.3,
-   "testo": "Bitcoin +5,0%"
+   "peso": 1.1,
+   "testo": "Bitcoin +4,4%"
   }
  ],
  "mercati": {
@@ -50,7 +50,7 @@
      {
       "spinta": "dollaro",
       "su": false,
-      "punti": 0.29
+      "punti": 0.27
      },
      {
       "spinta": "inflazione attesa",
@@ -63,7 +63,7 @@
       "punti": -0.02
      }
     ],
-    "non_spiegato": -1.66,
+    "non_spiegato": -1.63,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
     "testo": "Oro -0,7% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
@@ -209,8 +209,8 @@
   },
   "EURUSD": {
    "nome": "euro",
-   "prezzo": 1.0701,
-   "var_1g_pct": -0.02,
+   "prezzo": 1.0698,
+   "var_1g_pct": -0.05,
    "ampiezza": {
     "nome": "euro",
     "giorno": "2026-12-25",
@@ -233,7 +233,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.34,
+    "movimento": 0.31,
     "da": [
      {
       "spinta": "borse",
@@ -256,7 +256,7 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": 0.23,
+    "non_spiegato": 0.2,
     "quota_spiegata_di_solito": 0.19,
     "strano": false,
     "testo": "Euro +0,3% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (19%), si muove per conto suo."
@@ -305,7 +305,7 @@
      {
       "spinta": "euro",
       "su": true,
-      "punti": 0.3
+      "punti": 0.28
      },
      {
       "spinta": "borse",
@@ -323,7 +323,7 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": -0.31,
+    "non_spiegato": -0.28,
     "quota_spiegata_di_solito": 0.75,
     "strano": false,
     "testo": "Sterlina +0,1% in 5 giorni: +0,3 dall'euro su, -0,3 da altro."
@@ -343,8 +343,8 @@
   },
   "USDJPY": {
    "nome": "dollaro contro yen",
-   "prezzo": 161.89,
-   "var_1g_pct": -0.03,
+   "prezzo": 161.9,
+   "var_1g_pct": -0.02,
    "ampiezza": {
     "nome": "dollaro contro yen",
     "giorno": "2026-12-25",
@@ -390,7 +390,7 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.06,
+    "non_spiegato": 0.07,
     "quota_spiegata_di_solito": 0.16,
     "strano": false,
     "testo": "Dollaro contro yen +0,1% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (16%), si muove per conto suo."
@@ -959,11 +959,11 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 127,
+  "titoli_letti": 102,
   "temi": [
    {
     "tema": "Fed severa",
-    "titoli": 9,
+    "titoli": 7,
     "quota_pct": 7,
     "quota_solita_pct": null,
     "in_accelerazione": false,
@@ -971,7 +971,7 @@
    },
    {
     "tema": "guerra",
-    "titoli": 7,
+    "titoli": 6,
     "quota_pct": 6,
     "quota_solita_pct": null,
     "in_accelerazione": false,
@@ -979,7 +979,7 @@
    },
    {
     "tema": "inflazione",
-    "titoli": 5,
+    "titoli": 4,
     "quota_pct": 4,
     "quota_solita_pct": null,
     "in_accelerazione": false,
@@ -987,19 +987,11 @@
    },
    {
     "tema": "petrolio",
-    "titoli": 4,
-    "quota_pct": 3,
-    "quota_solita_pct": null,
-    "in_accelerazione": false,
-    "esempio": "WTI slips to near $80.50 as US restraints Iran strikes, rising crude stocks - FXStreet"
-   },
-   {
-    "tema": "borse e IA",
-    "titoli": 3,
+    "titoli": 2,
     "quota_pct": 2,
     "quota_solita_pct": null,
     "in_accelerazione": false,
-    "esempio": "The Morning Risk Report: Nvidia’s China Boom Relied on Compliance Shortcuts, Lax Oversight - WSJ"
+    "esempio": "WTI slips to near $80.50 as US restraints Iran strikes, rising crude stocks - FXStreet"
    },
    {
     "tema": "recessione",
@@ -1268,9 +1260,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-25T02:46:07Z"
+   "letta": "2026-12-25T03:01:28Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 1.3
+ "secondi": 1.0
 }
