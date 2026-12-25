@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-25T07:16:33Z",
+ "timestamp_utc": "2026-12-25T07:32:04Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
  "sintesi": "Nelle ultime 24 ore: tasso UK a 2 anni +27,8 pb; scommesse: \"Cho Jung-tai announced resignation or removal by March 31, 2027?\" -11 punti, ora 42%; scommesse: \"US x Iran effective ceasefire continues through December 31, 2026?\" +10 punti, ora 88%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale.",
@@ -25,13 +25,6 @@
    "unita": "punti",
    "peso": 1.2,
    "testo": "Scommesse: \"US x Iran effective ceasefire continues through December 31, 2026?\" +10 punti, ora 88%"
-  },
-  {
-   "cosa": "bitcoin",
-   "variazione": 4.33,
-   "unita": "%",
-   "peso": 1.1,
-   "testo": "Bitcoin +4,3%"
   }
  ],
  "mercati": {
@@ -71,7 +64,7 @@
      {
       "spinta": "dollaro",
       "su": false,
-      "punti": 0.3
+      "punti": 0.29
      },
      {
       "spinta": "inflazione attesa",
@@ -84,7 +77,7 @@
       "punti": -0.02
      }
     ],
-    "non_spiegato": -1.67,
+    "non_spiegato": -1.66,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
     "testo": "Oro -0,7% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
@@ -230,8 +223,8 @@
   },
   "EURUSD": {
    "nome": "euro",
-   "prezzo": 1.0701,
-   "var_1g_pct": -0.02,
+   "prezzo": 1.0697,
+   "var_1g_pct": -0.06,
    "ampiezza": {
     "nome": "euro",
     "giorno": "2026-12-25",
@@ -254,7 +247,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.34,
+    "movimento": 0.3,
     "da": [
      {
       "spinta": "borse",
@@ -277,7 +270,7 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.24,
+    "non_spiegato": 0.2,
     "quota_spiegata_di_solito": 0.19,
     "strano": false,
     "testo": "Euro +0,3% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (19%), si muove per conto suo."
@@ -297,8 +290,8 @@
   },
   "GBPUSD": {
    "nome": "sterlina",
-   "prezzo": 1.2784,
-   "var_1g_pct": -0.05,
+   "prezzo": 1.2797,
+   "var_1g_pct": 0.05,
    "ampiezza": {
     "nome": "sterlina",
     "giorno": "2026-12-25",
@@ -321,12 +314,12 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.1,
+    "movimento": 0.2,
     "da": [
      {
       "spinta": "euro",
       "su": true,
-      "punti": 0.3
+      "punti": 0.27
      },
      {
       "spinta": "borse",
@@ -344,10 +337,10 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": -0.27,
+    "non_spiegato": -0.13,
     "quota_spiegata_di_solito": 0.75,
     "strano": false,
-    "testo": "Sterlina +0,1% in 5 giorni: +0,3 dall'euro su, -0,3 da altro."
+    "testo": "Sterlina +0,2% in 5 giorni: +0,3 dall'euro su, -0,1 da altro."
    },
    "vento": {
     "punteggio": -0.12,
@@ -364,8 +357,8 @@
   },
   "USDJPY": {
    "nome": "dollaro contro yen",
-   "prezzo": 161.87,
-   "var_1g_pct": -0.04,
+   "prezzo": 161.84,
+   "var_1g_pct": -0.06,
    "ampiezza": {
     "nome": "dollaro contro yen",
     "giorno": "2026-12-25",
@@ -388,7 +381,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.06,
+    "movimento": 0.04,
     "da": [
      {
       "spinta": "paura in borsa",
@@ -411,10 +404,10 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.06,
+    "non_spiegato": 0.04,
     "quota_spiegata_di_solito": 0.16,
     "strano": false,
-    "testo": "Dollaro contro yen +0,1% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (16%), si muove per conto suo."
+    "testo": "Dollaro contro yen +0,0% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (16%), si muove per conto suo."
    },
    "vento": {
     "punteggio": 1.02,
@@ -1213,9 +1206,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-25T07:16:33Z"
+   "letta": "2026-12-25T07:32:04Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 2.9
+ "secondi": 1.5
 }
