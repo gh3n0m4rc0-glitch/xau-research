@@ -1,9 +1,9 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-25T06:16:35Z",
+ "timestamp_utc": "2026-12-25T06:31:56Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
- "sintesi": "Nelle ultime 24 ore: tasso UK a 2 anni +27,8 pb; scommesse: \"Cho Jung-tai announced resignation or removal by March 31, 2027?\" -11 punti, ora 42%; bitcoin +4,2%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale.",
+ "sintesi": "Nelle ultime 24 ore: tasso UK a 2 anni +27,8 pb; scommesse: \"Cho Jung-tai announced resignation or removal by March 31, 2027?\" -11 punti, ora 42%; bitcoin +4,3%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale.",
  "cambiato": [
   {
    "cosa": "tasso UK a 2 anni",
@@ -21,10 +21,10 @@
   },
   {
    "cosa": "bitcoin",
-   "variazione": 4.24,
+   "variazione": 4.33,
    "unita": "%",
    "peso": 1.1,
-   "testo": "Bitcoin +4,2%"
+   "testo": "Bitcoin +4,3%"
   }
  ],
  "mercati": {
@@ -64,7 +64,7 @@
      {
       "spinta": "dollaro",
       "su": false,
-      "punti": 0.3
+      "punti": 0.27
      },
      {
       "spinta": "inflazione attesa",
@@ -77,7 +77,7 @@
       "punti": -0.02
      }
     ],
-    "non_spiegato": -1.67,
+    "non_spiegato": -1.64,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
     "testo": "Oro -0,7% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
@@ -223,8 +223,8 @@
   },
   "EURUSD": {
    "nome": "euro",
-   "prezzo": 1.0702,
-   "var_1g_pct": -0.01,
+   "prezzo": 1.0698,
+   "var_1g_pct": -0.05,
    "ampiezza": {
     "nome": "euro",
     "giorno": "2026-12-25",
@@ -247,7 +247,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.35,
+    "movimento": 0.31,
     "da": [
      {
       "spinta": "borse",
@@ -270,7 +270,7 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": 0.24,
+    "non_spiegato": 0.2,
     "quota_spiegata_di_solito": 0.19,
     "strano": false,
     "testo": "Euro +0,3% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (19%), si muove per conto suo."
@@ -290,7 +290,7 @@
   },
   "GBPUSD": {
    "nome": "sterlina",
-   "prezzo": 1.2784,
+   "prezzo": 1.2783,
    "var_1g_pct": -0.05,
    "ampiezza": {
     "nome": "sterlina",
@@ -314,12 +314,12 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.1,
+    "movimento": 0.09,
     "da": [
      {
       "spinta": "euro",
       "su": true,
-      "punti": 0.31
+      "punti": 0.28
      },
      {
       "spinta": "borse",
@@ -337,10 +337,10 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": -0.28,
+    "non_spiegato": -0.25,
     "quota_spiegata_di_solito": 0.75,
     "strano": false,
-    "testo": "Sterlina +0,1% in 5 giorni: +0,3 dall'euro su, -0,3 da altro."
+    "testo": "Sterlina +0,1% in 5 giorni: +0,3 dall'euro su, -0,2 da altro."
    },
    "vento": {
     "punteggio": -0.12,
@@ -357,8 +357,8 @@
   },
   "USDJPY": {
    "nome": "dollaro contro yen",
-   "prezzo": 161.95,
-   "var_1g_pct": 0.01,
+   "prezzo": 161.92,
+   "var_1g_pct": -0.01,
    "ampiezza": {
     "nome": "dollaro contro yen",
     "giorno": "2026-12-25",
@@ -381,7 +381,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.11,
+    "movimento": 0.09,
     "da": [
      {
       "spinta": "paura in borsa",
@@ -404,7 +404,7 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.11,
+    "non_spiegato": 0.09,
     "quota_spiegata_di_solito": 0.16,
     "strano": false,
     "testo": "Dollaro contro yen +0,1% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (16%), si muove per conto suo."
@@ -976,20 +976,20 @@
     "esempio": "Gold gains ground above $3,600 but hawkish Fed outlook remains a headwind - FXStreet"
    },
    {
+    "tema": "petrolio",
+    "titoli": 5,
+    "quota_pct": 4,
+    "quota_solita_pct": null,
+    "in_accelerazione": false,
+    "esempio": "WTI slips to near $80.50 as US restraints Iran strikes, rising crude stocks - FXStreet"
+   },
+   {
     "tema": "borse e IA",
     "titoli": 4,
     "quota_pct": 3,
     "quota_solita_pct": null,
     "in_accelerazione": false,
     "esempio": "Beyond Fed Rate Hikes: Why Gold ETFs Are Still Worth Buying - Nasdaq"
-   },
-   {
-    "tema": "petrolio",
-    "titoli": 4,
-    "quota_pct": 3,
-    "quota_solita_pct": null,
-    "in_accelerazione": false,
-    "esempio": "WTI slips to near $80.50 as US restraints Iran strikes, rising crude stocks - FXStreet"
    },
    {
     "tema": "inflazione",
@@ -1206,9 +1206,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-25T06:16:35Z"
+   "letta": "2026-12-25T06:31:56Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 2.9
+ "secondi": 1.1
 }
