@@ -1,10 +1,17 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-25T09:16:23Z",
+ "timestamp_utc": "2026-12-25T09:31:48Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
- "sintesi": "Nelle ultime 24 ore: scommesse: \"US x Iran effective ceasefire continues through December 31, 2026?\" +8 punti, ora 88%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale.",
+ "sintesi": "Nelle ultime 24 ore: bitcoin +4,1%; scommesse: \"US x Iran effective ceasefire continues through December 31, 2026?\" +8 punti, ora 88%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale.",
  "cambiato": [
+  {
+   "cosa": "bitcoin",
+   "variazione": 4.09,
+   "unita": "%",
+   "peso": 1.0,
+   "testo": "Bitcoin +4,1%"
+  },
   {
    "cosa": "US x Iran effective ceasefire continues through December 31, 2026?",
    "variazione": 8.0,
@@ -50,7 +57,7 @@
      {
       "spinta": "dollaro",
       "su": false,
-      "punti": 0.3
+      "punti": 0.31
      },
      {
       "spinta": "inflazione attesa",
@@ -63,7 +70,7 @@
       "punti": -0.02
      }
     ],
-    "non_spiegato": -1.67,
+    "non_spiegato": -1.68,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
     "testo": "Oro -0,7% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
@@ -209,8 +216,8 @@
   },
   "EURUSD": {
    "nome": "euro",
-   "prezzo": 1.0698,
-   "var_1g_pct": -0.05,
+   "prezzo": 1.0699,
+   "var_1g_pct": -0.04,
    "ampiezza": {
     "nome": "euro",
     "giorno": "2026-12-25",
@@ -233,7 +240,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.31,
+    "movimento": 0.32,
     "da": [
      {
       "spinta": "borse",
@@ -256,7 +263,7 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.21,
+    "non_spiegato": 0.22,
     "quota_spiegata_di_solito": 0.19,
     "strano": false,
     "testo": "Euro +0,3% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (19%), si muove per conto suo."
@@ -943,7 +950,7 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 106,
+  "titoli_letti": 103,
   "temi": [
    {
     "tema": "guerra",
@@ -955,27 +962,19 @@
    },
    {
     "tema": "Fed severa",
-    "titoli": 5,
-    "quota_pct": 5,
+    "titoli": 6,
+    "quota_pct": 6,
     "quota_solita_pct": null,
     "in_accelerazione": false,
-    "esempio": "Gold gains ground above $3,600 but hawkish Fed outlook remains a headwind - FXStreet"
+    "esempio": "Gold Retreats Nearly 39% for the Year as Rate-Hike Endpoint Remains Elusive; Rebound Still a Repair, Not a Reversal - BigGo Finance"
    },
    {
     "tema": "borse e IA",
-    "titoli": 5,
-    "quota_pct": 5,
+    "titoli": 6,
+    "quota_pct": 6,
     "quota_solita_pct": null,
     "in_accelerazione": false,
-    "esempio": "Beyond Fed Rate Hikes: Why Gold ETFs Are Still Worth Buying - Nasdaq"
-   },
-   {
-    "tema": "petrolio",
-    "titoli": 3,
-    "quota_pct": 3,
-    "quota_solita_pct": null,
-    "in_accelerazione": false,
-    "esempio": "Indian Rupee continues to decline due to recovery in oil prices - FXStreet"
+    "esempio": "Gold, silver prices | AI bubble burst: Where are MCX gold, silver rates in India headed in 2027? Experts' views, targets - Livemint"
    },
    {
     "tema": "inflazione",
@@ -986,12 +985,12 @@
     "esempio": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path - Bloomberg.com"
    },
    {
-    "tema": "recessione",
+    "tema": "petrolio",
     "titoli": 1,
     "quota_pct": 1,
     "quota_solita_pct": null,
     "in_accelerazione": false,
-    "esempio": "Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week - Kitco"
+    "esempio": "Gold Settles Higher as Oil Prices, Dollar Slip - WSJ"
    }
   ],
   "giorni_di_confronto": 2
@@ -1184,9 +1183,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-25T09:16:23Z"
+   "letta": "2026-12-25T09:31:48Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 3.0
+ "secondi": 0.7
 }
