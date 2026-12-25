@@ -1,16 +1,16 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-24T23:46:53Z",
+ "timestamp_utc": "2026-12-25T00:01:59Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
- "sintesi": "Nelle ultime 24 ore: bitcoin +4,5%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale. Da notare: la borsa sale ma fuori borsa si compra poco.",
+ "sintesi": "Nelle ultime 24 ore: bitcoin +4,2%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale. Da notare: la borsa sale ma fuori borsa si compra poco.",
  "cambiato": [
   {
    "cosa": "bitcoin",
-   "variazione": 4.52,
+   "variazione": 4.23,
    "unita": "%",
    "peso": 1.1,
-   "testo": "Bitcoin +4,5%"
+   "testo": "Bitcoin +4,2%"
   }
  ],
  "mercati": {
@@ -50,7 +50,7 @@
      {
       "spinta": "dollaro",
       "su": false,
-      "punti": 0.34
+      "punti": 0.31
      },
      {
       "spinta": "inflazione attesa",
@@ -63,7 +63,7 @@
       "punti": -0.02
      }
     ],
-    "non_spiegato": -1.7,
+    "non_spiegato": -1.68,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
     "testo": "Oro -0,7% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
@@ -209,8 +209,8 @@
   },
   "EURUSD": {
    "nome": "euro",
-   "prezzo": 1.0705,
-   "var_1g_pct": 0.02,
+   "prezzo": 1.0704,
+   "var_1g_pct": 0.01,
    "ampiezza": {
     "nome": "euro",
     "giorno": "2026-12-25",
@@ -256,7 +256,7 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": 0.27,
+    "non_spiegato": 0.26,
     "quota_spiegata_di_solito": 0.19,
     "strano": false,
     "testo": "Euro +0,4% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (19%), si muove per conto suo."
@@ -276,8 +276,8 @@
   },
   "GBPUSD": {
    "nome": "sterlina",
-   "prezzo": 1.279,
-   "var_1g_pct": 0.0,
+   "prezzo": 1.2782,
+   "var_1g_pct": -0.06,
    "ampiezza": {
     "nome": "sterlina",
     "giorno": "2026-12-25",
@@ -300,7 +300,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.15,
+    "movimento": 0.09,
     "da": [
      {
       "spinta": "euro",
@@ -323,7 +323,7 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": -0.25,
+    "non_spiegato": -0.31,
     "quota_spiegata_di_solito": 0.75,
     "strano": false,
     "testo": "Sterlina +0,1% in 5 giorni: +0,3 dall'euro su, -0,3 da altro."
@@ -343,8 +343,8 @@
   },
   "USDJPY": {
    "nome": "dollaro contro yen",
-   "prezzo": 161.93,
-   "var_1g_pct": -0.01,
+   "prezzo": 161.95,
+   "var_1g_pct": 0.01,
    "ampiezza": {
     "nome": "dollaro contro yen",
     "giorno": "2026-12-25",
@@ -367,7 +367,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.09,
+    "movimento": 0.11,
     "da": [
      {
       "spinta": "paura in borsa",
@@ -390,7 +390,7 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.1,
+    "non_spiegato": 0.12,
     "quota_spiegata_di_solito": 0.16,
     "strano": false,
     "testo": "Dollaro contro yen +0,1% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (16%), si muove per conto suo."
@@ -693,11 +693,11 @@
   "nota": "solo dati pubblici: acquisti dichiarati per legge dai dirigenti, scambi fuori borsa, posizioni dichiarate",
   "dirigenti": {
    "giorni": 14,
-   "acquisti": 481,
-   "aziende": 281,
-   "acquisti_dei_capi": 175,
-   "aziende_con_3_o_piu_persone": 21,
-   "valore_mln": 673.2,
+   "acquisti": 428,
+   "aziende": 259,
+   "acquisti_dei_capi": 158,
+   "aziende_con_3_o_piu_persone": 17,
+   "valore_mln": 641.5,
    "moduli_letti_pct": 100,
    "a_gruppi": [
     {
@@ -737,7 +737,7 @@
      "valore_mln": 1.31
     }
    ],
-   "percentile_storico": 85,
+   "percentile_storico": 81,
    "di_solito": 170
   },
   "fuori_borsa": {
@@ -747,7 +747,7 @@
    "freno_opzioni_mld": 6.28,
    "freno_percentile_2anni": 61
   },
-  "testo": "I dirigenti USA in 14 giorni hanno fatto 481 acquisti da oltre 25 mila dollari in 281 aziende, molti per questo periodo dell'anno (85° posto su 100 dal 2006); a gruppi in Sixth Street Lending Partners, Creative Media & Community Trust Corp. Fuori borsa si compra come al solito (34° posto su 100 in due anni). Le opzioni frenano la borsa come al solito."
+  "testo": "I dirigenti USA in 14 giorni hanno fatto 428 acquisti da oltre 25 mila dollari in 259 aziende, molti per questo periodo dell'anno (81° posto su 100 dal 2006); a gruppi in Sixth Street Lending Partners, Creative Media & Community Trust Corp. Fuori borsa si compra come al solito (34° posto su 100 in due anni). Le opzioni frenano la borsa come al solito."
  },
  "stress": {
   "data": "2026-12-22",
@@ -959,12 +959,12 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 126,
+  "titoli_letti": 104,
   "temi": [
    {
     "tema": "Fed severa",
     "titoli": 12,
-    "quota_pct": 10,
+    "quota_pct": 12,
     "quota_solita_pct": null,
     "in_accelerazione": false,
     "esempio": "Gold gains ground above $3,600 but hawkish Fed outlook remains a headwind - FXStreet"
@@ -972,31 +972,15 @@
    {
     "tema": "inflazione",
     "titoli": 7,
-    "quota_pct": 6,
+    "quota_pct": 7,
     "quota_solita_pct": null,
     "in_accelerazione": false,
     "esempio": "Gold price falls as US rate-hike bets persist despite soft inflation data - Mining.com"
    },
    {
     "tema": "guerra",
-    "titoli": 6,
+    "titoli": 5,
     "quota_pct": 5,
-    "quota_solita_pct": null,
-    "in_accelerazione": false,
-    "esempio": "WTI slips to near $80.50 as US restraints Iran strikes, rising crude stocks - FXStreet"
-   },
-   {
-    "tema": "borse e IA",
-    "titoli": 3,
-    "quota_pct": 2,
-    "quota_solita_pct": null,
-    "in_accelerazione": false,
-    "esempio": "The Morning Risk Report: Nvidia’s China Boom Relied on Compliance Shortcuts, Lax Oversight - WSJ"
-   },
-   {
-    "tema": "petrolio",
-    "titoli": 3,
-    "quota_pct": 2,
     "quota_solita_pct": null,
     "in_accelerazione": false,
     "esempio": "WTI slips to near $80.50 as US restraints Iran strikes, rising crude stocks - FXStreet"
@@ -1010,6 +994,14 @@
     "esempio": "Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week - Kitco"
    },
    {
+    "tema": "petrolio",
+    "titoli": 2,
+    "quota_pct": 2,
+    "quota_solita_pct": null,
+    "in_accelerazione": false,
+    "esempio": "WTI slips to near $80.50 as US restraints Iran strikes, rising crude stocks - FXStreet"
+   },
+   {
     "tema": "oro da record",
     "titoli": 1,
     "quota_pct": 1,
@@ -1018,7 +1010,7 @@
     "esempio": "Gold, silver in 2026: From record highs to sharp correction; outlook for 2027 - CNBC TV18"
    }
   ],
-  "giorni_di_confronto": 1
+  "giorni_di_confronto": 2
  },
  "prima_dei_dati": [],
  "aste": [],
@@ -1268,9 +1260,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-24T23:46:53Z"
+   "letta": "2026-12-25T00:01:59Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 0.6
+ "secondi": 1.5
 }
