@@ -1,16 +1,16 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-25T03:31:51Z",
+ "timestamp_utc": "2026-12-25T03:46:28Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
- "sintesi": "Nelle ultime 24 ore: bitcoin +4,4%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale. Da notare: la borsa sale ma fuori borsa si compra poco.",
+ "sintesi": "Nelle ultime 24 ore: bitcoin +4,7%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale. Da notare: la borsa sale ma fuori borsa si compra poco.",
  "cambiato": [
   {
    "cosa": "bitcoin",
-   "variazione": 4.36,
+   "variazione": 4.66,
    "unita": "%",
-   "peso": 1.1,
-   "testo": "Bitcoin +4,4%"
+   "peso": 1.2,
+   "testo": "Bitcoin +4,7%"
   }
  ],
  "mercati": {
@@ -50,7 +50,7 @@
      {
       "spinta": "dollaro",
       "su": false,
-      "punti": 0.26
+      "punti": 0.29
      },
      {
       "spinta": "inflazione attesa",
@@ -63,7 +63,7 @@
       "punti": -0.02
      }
     ],
-    "non_spiegato": -1.63,
+    "non_spiegato": -1.65,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
     "testo": "Oro -0,7% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
@@ -209,8 +209,8 @@
   },
   "EURUSD": {
    "nome": "euro",
-   "prezzo": 1.0697,
-   "var_1g_pct": -0.06,
+   "prezzo": 1.07,
+   "var_1g_pct": -0.03,
    "ampiezza": {
     "nome": "euro",
     "giorno": "2026-12-25",
@@ -233,7 +233,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.3,
+    "movimento": 0.33,
     "da": [
      {
       "spinta": "borse",
@@ -256,7 +256,7 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": 0.19,
+    "non_spiegato": 0.22,
     "quota_spiegata_di_solito": 0.19,
     "strano": false,
     "testo": "Euro +0,3% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (19%), si muove per conto suo."
@@ -276,8 +276,8 @@
   },
   "GBPUSD": {
    "nome": "sterlina",
-   "prezzo": 1.2778,
-   "var_1g_pct": -0.09,
+   "prezzo": 1.2776,
+   "var_1g_pct": -0.11,
    "ampiezza": {
     "nome": "sterlina",
     "giorno": "2026-12-25",
@@ -300,12 +300,12 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.05,
+    "movimento": 0.04,
     "da": [
      {
       "spinta": "euro",
       "su": true,
-      "punti": 0.27
+      "punti": 0.29
      },
      {
       "spinta": "borse",
@@ -323,10 +323,10 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": -0.28,
+    "non_spiegato": -0.32,
     "quota_spiegata_di_solito": 0.75,
     "strano": false,
-    "testo": "Sterlina +0,1% in 5 giorni: +0,3 dall'euro su, -0,3 da altro."
+    "testo": "Sterlina +0,0% in 5 giorni: +0,3 dall'euro su, -0,3 da altro."
    },
    "vento": {
     "punteggio": -0.12,
@@ -343,8 +343,8 @@
   },
   "USDJPY": {
    "nome": "dollaro contro yen",
-   "prezzo": 161.88,
-   "var_1g_pct": -0.04,
+   "prezzo": 161.84,
+   "var_1g_pct": -0.06,
    "ampiezza": {
     "nome": "dollaro contro yen",
     "giorno": "2026-12-25",
@@ -367,7 +367,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.06,
+    "movimento": 0.04,
     "da": [
      {
       "spinta": "paura in borsa",
@@ -390,10 +390,10 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.06,
+    "non_spiegato": 0.03,
     "quota_spiegata_di_solito": 0.16,
     "strano": false,
-    "testo": "Dollaro contro yen +0,1% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (16%), si muove per conto suo."
+    "testo": "Dollaro contro yen +0,0% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (16%), si muove per conto suo."
    },
    "vento": {
     "punteggio": 1.03,
@@ -959,55 +959,47 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 124,
+  "titoli_letti": 81,
   "temi": [
    {
-    "tema": "Fed severa",
-    "titoli": 7,
-    "quota_pct": 6,
-    "quota_solita_pct": null,
-    "in_accelerazione": false,
-    "esempio": "Gold gains ground above $3,600 but hawkish Fed outlook remains a headwind - FXStreet"
-   },
-   {
     "tema": "guerra",
-    "titoli": 7,
-    "quota_pct": 6,
+    "titoli": 6,
+    "quota_pct": 7,
     "quota_solita_pct": null,
     "in_accelerazione": false,
-    "esempio": "WTI slips to near $80.50 as US restraints Iran strikes, rising crude stocks - FXStreet"
-   },
-   {
-    "tema": "inflazione",
-    "titoli": 4,
-    "quota_pct": 3,
-    "quota_solita_pct": null,
-    "in_accelerazione": false,
-    "esempio": "Gold price falls as US rate-hike bets persist despite soft inflation data - Mining.com"
-   },
-   {
-    "tema": "petrolio",
-    "titoli": 4,
-    "quota_pct": 3,
-    "quota_solita_pct": null,
-    "in_accelerazione": false,
-    "esempio": "WTI slips to near $80.50 as US restraints Iran strikes, rising crude stocks - FXStreet"
+    "esempio": "U.S. Stocks Fall as AI, War Worries Return - WSJ"
    },
    {
     "tema": "borse e IA",
     "titoli": 3,
-    "quota_pct": 2,
+    "quota_pct": 4,
     "quota_solita_pct": null,
     "in_accelerazione": false,
     "esempio": "The Morning Risk Report: Nvidia’s China Boom Relied on Compliance Shortcuts, Lax Oversight - WSJ"
    },
    {
-    "tema": "recessione",
+    "tema": "Fed severa",
+    "titoli": 2,
+    "quota_pct": 2,
+    "quota_solita_pct": null,
+    "in_accelerazione": false,
+    "esempio": "Beyond Fed Rate Hikes: Why Gold ETFs Are Still Worth Buying - TradingView"
+   },
+   {
+    "tema": "inflazione",
     "titoli": 1,
     "quota_pct": 1,
     "quota_solita_pct": null,
     "in_accelerazione": false,
-    "esempio": "Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week - Kitco"
+    "esempio": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path - Bloomberg.com"
+   },
+   {
+    "tema": "petrolio",
+    "titoli": 1,
+    "quota_pct": 1,
+    "quota_solita_pct": null,
+    "in_accelerazione": false,
+    "esempio": "Gold Settles Higher as Oil Prices, Dollar Slip - WSJ"
    },
    {
     "tema": "oro da record",
@@ -1268,9 +1260,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-25T03:31:51Z"
+   "letta": "2026-12-25T03:46:28Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 0.8
+ "secondi": 1.3
 }
