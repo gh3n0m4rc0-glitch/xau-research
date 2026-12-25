@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-25T21:31:24Z",
+ "timestamp_utc": "2026-12-25T21:34:43Z",
  "bias": -0.217,
  "confidence": 0.277,
  "regime": "moderatamente sfavorevole",
@@ -27,9 +27,11 @@
   "breakeven_10y": "FRED",
   "vix": "FRED",
   "cot": "CFTC",
-  "calendario": "ForexFactory"
+  "calendario": "MANCA (uso l'ultimo file)"
  },
- "fonti_mancanti": [],
+ "fonti_mancanti": [
+  "calendario"
+ ],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
@@ -140,21 +142,6 @@
    "flusso_20g_t": 2.9,
    "punteggio": 0.115
   },
-  "dati_usciti": [
-   {
-    "evento": "Core PCE Price Index m/m",
-    "ora_utc": "2026-12-23T13:30:00Z",
-    "previsione": "0.2%",
-    "fonte": "fred PCEPILFE",
-    "dato": 0.2,
-    "mese_riferimento": "2026-11",
-    "sorpresa": 0.0,
-    "sorpresa_norm": 0.0,
-    "verso_oro": 0,
-    "forza": 0.0,
-    "stato": "ok"
-   }
-  ],
   "nowcast_inflazione": {
    "fonte": "Cleveland Fed",
    "mese_corrente": "2026-12",
@@ -643,10 +630,7 @@
   "agli_analisti": false
  },
  "news_giudicate": false,
- "fonti_mancanti_testo": "",
+ "fonti_mancanti_testo": "calendario",
  "extra_sintesi": "Terminale: oro ribassista 25/100 | tagli Fed prezzati in calo",
- "ultimo_dato": "Core PCE Price Index m/m 0.2 (previsione 0.2%): in linea",
- "ultimo_dato_ora_utc": "2026-12-23T13:30:00Z",
- "ultimo_dato_verso_oro": 0,
- "ultimo_dato_forza": 0.0
+ "ultimo_dato": ""
 }
