@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-25T07:32:04Z",
+ "timestamp_utc": "2026-12-25T07:46:42Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
  "sintesi": "Nelle ultime 24 ore: tasso UK a 2 anni +27,8 pb; scommesse: \"Cho Jung-tai announced resignation or removal by March 31, 2027?\" -11 punti, ora 42%; scommesse: \"US x Iran effective ceasefire continues through December 31, 2026?\" +10 punti, ora 88%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale.",
@@ -64,7 +64,7 @@
      {
       "spinta": "dollaro",
       "su": false,
-      "punti": 0.29
+      "punti": 0.3
      },
      {
       "spinta": "inflazione attesa",
@@ -223,8 +223,8 @@
   },
   "EURUSD": {
    "nome": "euro",
-   "prezzo": 1.0697,
-   "var_1g_pct": -0.06,
+   "prezzo": 1.0698,
+   "var_1g_pct": -0.05,
    "ampiezza": {
     "nome": "euro",
     "giorno": "2026-12-25",
@@ -247,7 +247,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.3,
+    "movimento": 0.31,
     "da": [
      {
       "spinta": "borse",
@@ -270,7 +270,7 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.2,
+    "non_spiegato": 0.21,
     "quota_spiegata_di_solito": 0.19,
     "strano": false,
     "testo": "Euro +0,3% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (19%), si muove per conto suo."
@@ -290,8 +290,8 @@
   },
   "GBPUSD": {
    "nome": "sterlina",
-   "prezzo": 1.2797,
-   "var_1g_pct": 0.05,
+   "prezzo": 1.279,
+   "var_1g_pct": 0.0,
    "ampiezza": {
     "nome": "sterlina",
     "giorno": "2026-12-25",
@@ -314,12 +314,12 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.2,
+    "movimento": 0.15,
     "da": [
      {
       "spinta": "euro",
       "su": true,
-      "punti": 0.27
+      "punti": 0.28
      },
      {
       "spinta": "borse",
@@ -337,10 +337,10 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": -0.13,
+    "non_spiegato": -0.19,
     "quota_spiegata_di_solito": 0.75,
     "strano": false,
-    "testo": "Sterlina +0,2% in 5 giorni: +0,3 dall'euro su, -0,1 da altro."
+    "testo": "Sterlina +0,1% in 5 giorni: +0,3 dall'euro su, -0,2 da altro."
    },
    "vento": {
     "punteggio": -0.12,
@@ -357,8 +357,8 @@
   },
   "USDJPY": {
    "nome": "dollaro contro yen",
-   "prezzo": 161.84,
-   "var_1g_pct": -0.06,
+   "prezzo": 161.8,
+   "var_1g_pct": -0.09,
    "ampiezza": {
     "nome": "dollaro contro yen",
     "giorno": "2026-12-25",
@@ -375,13 +375,13 @@
     ],
     "solita_pct": 0.49,
     "livello": "più stretto del solito",
-    "fatta_finora_pct": 0.09,
+    "fatta_finora_pct": 0.13,
     "eventi": [],
-    "testo": "Dollaro contro yen: attesi circa 55 pip fra massimo e minimo (0,34%), 8 volte su 10 fra 33 e 94; più stretto del solito; già fatto 0,09%."
+    "testo": "Dollaro contro yen: attesi circa 55 pip fra massimo e minimo (0,34%), 8 volte su 10 fra 33 e 94; più stretto del solito; già fatto 0,13%."
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.04,
+    "movimento": 0.01,
     "da": [
      {
       "spinta": "paura in borsa",
@@ -404,7 +404,7 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.04,
+    "non_spiegato": 0.02,
     "quota_spiegata_di_solito": 0.16,
     "strano": false,
     "testo": "Dollaro contro yen +0,0% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (16%), si muove per conto suo."
@@ -957,7 +957,7 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 122,
+  "titoli_letti": 124,
   "temi": [
    {
     "tema": "guerra",
@@ -985,8 +985,8 @@
    },
    {
     "tema": "petrolio",
-    "titoli": 5,
-    "quota_pct": 4,
+    "titoli": 4,
+    "quota_pct": 3,
     "quota_solita_pct": null,
     "in_accelerazione": false,
     "esempio": "WTI slips to near $80.50 as US restraints Iran strikes, rising crude stocks - FXStreet"
@@ -1006,14 +1006,6 @@
     "quota_solita_pct": null,
     "in_accelerazione": false,
     "esempio": "Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week - Kitco"
-   },
-   {
-    "tema": "oro da record",
-    "titoli": 1,
-    "quota_pct": 1,
-    "quota_solita_pct": null,
-    "in_accelerazione": false,
-    "esempio": "Gold, silver in 2026: From record highs to sharp correction; outlook for 2027 - CNBC TV18"
    }
   ],
   "giorni_di_confronto": 2
@@ -1206,9 +1198,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-25T07:32:04Z"
+   "letta": "2026-12-25T07:46:42Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 1.5
+ "secondi": 0.8
 }
