@@ -1,16 +1,16 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-25T04:46:47Z",
+ "timestamp_utc": "2026-12-25T05:02:07Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
- "sintesi": "Nelle ultime 24 ore: bitcoin +4,4%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale.",
+ "sintesi": "Nelle ultime 24 ore: bitcoin +4,6%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale.",
  "cambiato": [
   {
    "cosa": "bitcoin",
-   "variazione": 4.43,
+   "variazione": 4.55,
    "unita": "%",
    "peso": 1.1,
-   "testo": "Bitcoin +4,4%"
+   "testo": "Bitcoin +4,6%"
   }
  ],
  "mercati": {
@@ -50,7 +50,7 @@
      {
       "spinta": "dollaro",
       "su": false,
-      "punti": 0.29
+      "punti": 0.28
      },
      {
       "spinta": "inflazione attesa",
@@ -63,7 +63,7 @@
       "punti": -0.02
      }
     ],
-    "non_spiegato": -1.66,
+    "non_spiegato": -1.65,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
     "testo": "Oro -0,7% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
@@ -84,7 +84,7 @@
   "US100": {
    "nome": "Nasdaq",
    "prezzo": 28003.512,
-   "var_1g_pct": 0.5,
+   "var_1g_pct": 0.0,
    "ampiezza": {
     "nome": "Nasdaq",
     "giorno": "2026-12-25",
@@ -147,7 +147,7 @@
   "US30": {
    "nome": "Dow",
    "prezzo": 50539.15,
-   "var_1g_pct": 0.86,
+   "var_1g_pct": 0.0,
    "ampiezza": {
     "nome": "Dow",
     "giorno": "2026-12-25",
@@ -276,8 +276,8 @@
   },
   "GBPUSD": {
    "nome": "sterlina",
-   "prezzo": 1.278,
-   "var_1g_pct": -0.08,
+   "prezzo": 1.2779,
+   "var_1g_pct": -0.09,
    "ampiezza": {
     "nome": "sterlina",
     "giorno": "2026-12-25",
@@ -300,7 +300,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.07,
+    "movimento": 0.06,
     "da": [
      {
       "spinta": "euro",
@@ -323,7 +323,7 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": -0.29,
+    "non_spiegato": -0.3,
     "quota_spiegata_di_solito": 0.75,
     "strano": false,
     "testo": "Sterlina +0,1% in 5 giorni: +0,3 dall'euro su, -0,3 da altro."
@@ -343,8 +343,8 @@
   },
   "USDJPY": {
    "nome": "dollaro contro yen",
-   "prezzo": 161.87,
-   "var_1g_pct": -0.04,
+   "prezzo": 161.92,
+   "var_1g_pct": -0.01,
    "ampiezza": {
     "nome": "dollaro contro yen",
     "giorno": "2026-12-25",
@@ -367,7 +367,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.06,
+    "movimento": 0.09,
     "da": [
      {
       "spinta": "paura in borsa",
@@ -390,7 +390,7 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.06,
+    "non_spiegato": 0.09,
     "quota_spiegata_di_solito": 0.16,
     "strano": false,
     "testo": "Dollaro contro yen +0,1% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (16%), si muove per conto suo."
@@ -938,8 +938,8 @@
   "temi": [
    {
     "tema": "Fed severa",
-    "titoli": 8,
-    "quota_pct": 7,
+    "titoli": 7,
+    "quota_pct": 6,
     "quota_solita_pct": null,
     "in_accelerazione": false,
     "esempio": "Gold price falls as US rate-hike bets persist despite soft inflation data - Mining.com"
@@ -953,6 +953,14 @@
     "esempio": "WTI slips to near $80.50 as US restraints Iran strikes, rising crude stocks - FXStreet"
    },
    {
+    "tema": "petrolio",
+    "titoli": 5,
+    "quota_pct": 4,
+    "quota_solita_pct": null,
+    "in_accelerazione": false,
+    "esempio": "WTI slips to near $80.50 as US restraints Iran strikes, rising crude stocks - FXStreet"
+   },
+   {
     "tema": "inflazione",
     "titoli": 4,
     "quota_pct": 3,
@@ -961,20 +969,12 @@
     "esempio": "Gold price falls as US rate-hike bets persist despite soft inflation data - Mining.com"
    },
    {
-    "tema": "petrolio",
+    "tema": "borse e IA",
     "titoli": 4,
     "quota_pct": 3,
     "quota_solita_pct": null,
     "in_accelerazione": false,
-    "esempio": "WTI slips to near $80.50 as US restraints Iran strikes, rising crude stocks - FXStreet"
-   },
-   {
-    "tema": "borse e IA",
-    "titoli": 3,
-    "quota_pct": 2,
-    "quota_solita_pct": null,
-    "in_accelerazione": false,
-    "esempio": "The Morning Risk Report: Nvidia’s China Boom Relied on Compliance Shortcuts, Lax Oversight - WSJ"
+    "esempio": "Beyond Fed Rate Hikes: Why Gold ETFs Are Still Worth Buying - Nasdaq"
    },
    {
     "tema": "recessione",
@@ -998,7 +998,7 @@
  "prima_dei_dati": [],
  "aste": [],
  "controllo_numeri": {
-  "controllati": 16,
+  "controllati": 10,
   "discordi": 0,
   "righe": [
    {
@@ -1029,66 +1029,6 @@
     "seconda_fonte": "FRED",
     "differenza": -0.002,
     "unita": "punti",
-    "ok": true
-   },
-   {
-    "voce": "VIX",
-    "valore": 15.68,
-    "fonte": "CNBC",
-    "secondo_valore": 15.68,
-    "seconda_fonte": "FRED",
-    "differenza": 0.0,
-    "unita": "punti",
-    "ok": true
-   },
-   {
-    "voce": "VIX a 3 mesi",
-    "valore": 19.16,
-    "fonte": "CNBC",
-    "secondo_valore": 19.16,
-    "seconda_fonte": "FRED",
-    "differenza": 0.0,
-    "unita": "punti",
-    "ok": true
-   },
-   {
-    "voce": "Paura sull'oro (GVZ)",
-    "valore": 26.96,
-    "fonte": "CNBC",
-    "secondo_valore": 26.96,
-    "seconda_fonte": "FRED",
-    "differenza": 0.0,
-    "unita": "punti",
-    "ok": true
-   },
-   {
-    "voce": "S&P 500",
-    "valore": 7378.44,
-    "fonte": "CNBC",
-    "secondo_valore": 7378.44,
-    "seconda_fonte": "FRED",
-    "differenza": 0.0,
-    "unita": "%",
-    "ok": true
-   },
-   {
-    "voce": "Nasdaq 100",
-    "valore": 27865.042,
-    "fonte": "CNBC",
-    "secondo_valore": 27865.0,
-    "seconda_fonte": "FRED",
-    "differenza": 0.0,
-    "unita": "%",
-    "ok": true
-   },
-   {
-    "voce": "Dow",
-    "valore": 50106.46,
-    "fonte": "CNBC",
-    "secondo_valore": 50106.5,
-    "seconda_fonte": "FRED",
-    "differenza": -0.0,
-    "unita": "%",
     "ok": true
    },
    {
@@ -1167,7 +1107,7 @@
     "ok": true
    }
   ],
-  "testo": "16 numeri controllati con una seconda fonte: tutti d'accordo."
+  "testo": "10 numeri controllati con una seconda fonte: tutti d'accordo."
  },
  "pagella": {
   "giorni": 1,
@@ -1243,9 +1183,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-25T04:46:47Z"
+   "letta": "2026-12-25T05:02:07Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 1.3
+ "secondi": 1.1
 }
