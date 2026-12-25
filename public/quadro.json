@@ -1,16 +1,16 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-25T01:16:37Z",
+ "timestamp_utc": "2026-12-25T01:31:48Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
- "sintesi": "Nelle ultime 24 ore: bitcoin +5,0%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale. Da notare: la borsa sale ma fuori borsa si compra poco.",
+ "sintesi": "Nelle ultime 24 ore: bitcoin +4,6%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale. Da notare: la borsa sale ma fuori borsa si compra poco.",
  "cambiato": [
   {
    "cosa": "bitcoin",
-   "variazione": 4.98,
+   "variazione": 4.64,
    "unita": "%",
    "peso": 1.2,
-   "testo": "Bitcoin +5,0%"
+   "testo": "Bitcoin +4,6%"
   }
  ],
  "mercati": {
@@ -50,7 +50,7 @@
      {
       "spinta": "dollaro",
       "su": false,
-      "punti": 0.24
+      "punti": 0.28
      },
      {
       "spinta": "inflazione attesa",
@@ -63,13 +63,13 @@
       "punti": -0.02
      }
     ],
-    "non_spiegato": -1.6,
+    "non_spiegato": -1.64,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
     "testo": "Oro -0,7% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
    },
    "vento": {
-    "punteggio": -0.11,
+    "punteggio": -0.1,
     "verso": 0,
     "a_favore": [
      "tensioni di guerra"
@@ -209,8 +209,8 @@
   },
   "EURUSD": {
    "nome": "euro",
-   "prezzo": 1.0695,
-   "var_1g_pct": -0.07,
+   "prezzo": 1.0699,
+   "var_1g_pct": -0.04,
    "ampiezza": {
     "nome": "euro",
     "giorno": "2026-12-25",
@@ -223,17 +223,17 @@
     ],
     "fascia_punti": [
      34.0,
-     88.0
+     89.0
     ],
     "solita_pct": 0.58,
     "livello": "normale",
     "fatta_finora_pct": 0.08,
     "eventi": [],
-    "testo": "Euro: attesi circa 57 pip fra massimo e minimo (0,53%), 8 volte su 10 fra 34 e 88; normale; già fatto 0,08%."
+    "testo": "Euro: attesi circa 57 pip fra massimo e minimo (0,53%), 8 volte su 10 fra 34 e 89; normale; già fatto 0,08%."
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.28,
+    "movimento": 0.32,
     "da": [
      {
       "spinta": "borse",
@@ -256,7 +256,7 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": 0.17,
+    "non_spiegato": 0.21,
     "quota_spiegata_di_solito": 0.19,
     "strano": false,
     "testo": "Euro +0,3% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (19%), si muove per conto suo."
@@ -276,8 +276,8 @@
   },
   "GBPUSD": {
    "nome": "sterlina",
-   "prezzo": 1.2777,
-   "var_1g_pct": -0.1,
+   "prezzo": 1.2782,
+   "var_1g_pct": -0.06,
    "ampiezza": {
     "nome": "sterlina",
     "giorno": "2026-12-25",
@@ -300,12 +300,12 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.05,
+    "movimento": 0.09,
     "da": [
      {
       "spinta": "euro",
       "su": true,
-      "punti": 0.25
+      "punti": 0.28
      },
      {
       "spinta": "borse",
@@ -326,7 +326,7 @@
     "non_spiegato": -0.27,
     "quota_spiegata_di_solito": 0.75,
     "strano": false,
-    "testo": "Sterlina +0,0% in 5 giorni: +0,2 dall'euro su, -0,3 da altro."
+    "testo": "Sterlina +0,1% in 5 giorni: +0,3 dall'euro su, -0,3 da altro."
    },
    "vento": {
     "punteggio": -0.12,
@@ -343,8 +343,8 @@
   },
   "USDJPY": {
    "nome": "dollaro contro yen",
-   "prezzo": 161.92,
-   "var_1g_pct": -0.01,
+   "prezzo": 161.91,
+   "var_1g_pct": -0.02,
    "ampiezza": {
     "nome": "dollaro contro yen",
     "giorno": "2026-12-25",
@@ -367,7 +367,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.09,
+    "movimento": 0.08,
     "da": [
      {
       "spinta": "paura in borsa",
@@ -382,7 +382,7 @@
      {
       "spinta": "differenza dei tassi",
       "su": true,
-      "punti": 0.04
+      "punti": 0.03
      },
      {
       "spinta": "borse",
@@ -591,7 +591,7 @@
   "differenza_tassi_2a_pb": {
    "USA-Germania": 175,
    "USA-Regno Unito": 21,
-   "USA-Giappone": 296
+   "USA-Giappone": 295
   },
   "ultime": {
    "BCE": [
@@ -1268,9 +1268,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-25T01:16:37Z"
+   "letta": "2026-12-25T01:31:48Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 4.0
+ "secondi": 2.0
 }
