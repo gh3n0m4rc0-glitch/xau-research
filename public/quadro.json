@@ -1,16 +1,16 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-25T01:31:48Z",
+ "timestamp_utc": "2026-12-25T01:45:53Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
- "sintesi": "Nelle ultime 24 ore: bitcoin +4,6%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale. Da notare: la borsa sale ma fuori borsa si compra poco.",
+ "sintesi": "Nelle ultime 24 ore: bitcoin +4,9%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale. Da notare: la borsa sale ma fuori borsa si compra poco.",
  "cambiato": [
   {
    "cosa": "bitcoin",
-   "variazione": 4.64,
+   "variazione": 4.89,
    "unita": "%",
    "peso": 1.2,
-   "testo": "Bitcoin +4,6%"
+   "testo": "Bitcoin +4,9%"
   }
  ],
  "mercati": {
@@ -50,7 +50,7 @@
      {
       "spinta": "dollaro",
       "su": false,
-      "punti": 0.28
+      "punti": 0.27
      },
      {
       "spinta": "inflazione attesa",
@@ -209,8 +209,8 @@
   },
   "EURUSD": {
    "nome": "euro",
-   "prezzo": 1.0699,
-   "var_1g_pct": -0.04,
+   "prezzo": 1.0698,
+   "var_1g_pct": -0.05,
    "ampiezza": {
     "nome": "euro",
     "giorno": "2026-12-25",
@@ -233,7 +233,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.32,
+    "movimento": 0.31,
     "da": [
      {
       "spinta": "borse",
@@ -256,7 +256,7 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": 0.21,
+    "non_spiegato": 0.2,
     "quota_spiegata_di_solito": 0.19,
     "strano": false,
     "testo": "Euro +0,3% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (19%), si muove per conto suo."
@@ -323,7 +323,7 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": -0.27,
+    "non_spiegato": -0.26,
     "quota_spiegata_di_solito": 0.75,
     "strano": false,
     "testo": "Sterlina +0,1% in 5 giorni: +0,3 dall'euro su, -0,3 da altro."
@@ -343,8 +343,8 @@
   },
   "USDJPY": {
    "nome": "dollaro contro yen",
-   "prezzo": 161.91,
-   "var_1g_pct": -0.02,
+   "prezzo": 161.89,
+   "var_1g_pct": -0.03,
    "ampiezza": {
     "nome": "dollaro contro yen",
     "giorno": "2026-12-25",
@@ -367,7 +367,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.08,
+    "movimento": 0.07,
     "da": [
      {
       "spinta": "paura in borsa",
@@ -382,7 +382,7 @@
      {
       "spinta": "differenza dei tassi",
       "su": true,
-      "punti": 0.03
+      "punti": 0.04
      },
      {
       "spinta": "borse",
@@ -390,7 +390,7 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.08,
+    "non_spiegato": 0.06,
     "quota_spiegata_di_solito": 0.16,
     "strano": false,
     "testo": "Dollaro contro yen +0,1% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (16%), si muove per conto suo."
@@ -591,7 +591,7 @@
   "differenza_tassi_2a_pb": {
    "USA-Germania": 175,
    "USA-Regno Unito": 21,
-   "USA-Giappone": 295
+   "USA-Giappone": 296
   },
   "ultime": {
    "BCE": [
@@ -1008,14 +1008,6 @@
     "quota_solita_pct": null,
     "in_accelerazione": false,
     "esempio": "Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week - Kitco"
-   },
-   {
-    "tema": "oro da record",
-    "titoli": 1,
-    "quota_pct": 1,
-    "quota_solita_pct": null,
-    "in_accelerazione": false,
-    "esempio": "Gold, silver in 2026: From record highs to sharp correction; outlook for 2027 - CNBC TV18"
    }
   ],
   "giorni_di_confronto": 2
@@ -1268,9 +1260,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-25T01:31:48Z"
+   "letta": "2026-12-25T01:45:53Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 2.0
+ "secondi": 0.9
 }
