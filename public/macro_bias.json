@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-25T11:31:19Z",
+ "timestamp_utc": "2026-12-25T11:46:31Z",
  "bias": -0.217,
  "confidence": 0.277,
  "regime": "moderatamente sfavorevole",
@@ -32,6 +32,7 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
+  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -123,7 +124,7 @@
     "ultimo": 6.6808,
     "ora": "2026-12-25T06:14:00.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.007,
+    "var_1h": -0.006,
     "var_4h": -0.043,
     "var_24h": 0.034
    },
@@ -329,32 +330,25 @@
      "data": "2026-12-07"
     },
     {
-     "titolo": "China Buys the Dips in Gold to Overtake France and Italy in Central Bank Reserves - BullionVault",
-     "data": "2026-12-07"
+     "titolo": "China’s Central Bank Buys Gold for 25th Straight Month in November - Yicai Global",
+     "data": "2026-12-08"
     },
     {
      "titolo": "Central Banks Continue to Buy Gold in 2026. Should Your Retirement Account Follow? - Fortune",
      "data": "2026-12-10"
     },
     {
-     "titolo": "China’s Central Bank Buys Gold for 25th Straight Month in November - Yicai Global",
-     "data": "2026-12-08"
+     "titolo": "China Buys the Dips in Gold to Overtake France and Italy in Central Bank Reserves - BullionVault",
+     "data": "2026-12-07"
     },
     {
-     "titolo": "The missing tonnes: how the World Gold Council estimates central-bank gold nobody reported - Kitco",
+     "titolo": "China's central bank extends gold buying streak to 25 months, maintaining reserve diversification amid global uncertainties: expert - Global Times",
      "data": "2026-12-07"
     }
    ],
    "pboc_mesi_di_acquisti": 25,
    "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
-  },
-  "geopolitica": {
-   "intensita_24h": 1.9254,
-   "media_30g": 2.6356,
-   "z": -1.25,
-   "allarme": false,
-   "punteggio": 0.0
   },
   "sintesi": "tagli Fed prezzati in calo"
  },
@@ -425,9 +419,9 @@
     "convinzione": 10,
     "frase": "Euro al minimo da 21 mesi e chiusura sui minimi, sotto tutte le medie: la Fed vuole alzare ancora, la BCE non promette altri rialzi e i PMI europei sono sotto le attese. Più probabile ancora giù; i fondi cortissimi e la settimana di Natale (l'euro di solito resta fermo o sale: giù di almeno 0,5% solo 4 volte su 22) tengono la lettura molto bassa.",
     "cosa_lo_smentisce": "chiusura di giovedì 24 sopra 1,0790 (sopra la chiusura di lunedì 14)",
-    "ultimo_prezzo": 1.0699,
+    "ultimo_prezzo": 1.0696,
     "ultimo_prezzo_data": "2026-12-25",
-    "da_venerdi_pct": 0.28,
+    "da_venerdi_pct": 0.25,
     "cot": {
      "data": "2026-12-21",
      "netto": -80125,
@@ -444,9 +438,9 @@
     "convinzione": 25,
     "frase": "La valuta più debole delle quattro: BoE ferma a sorpresa, inflazione e PMI sotto le attese, rendimenti inglesi in calo. Contro un dollaro forte, più probabile ancora giù; lettura bassa perché giovedì sui cali sono entrati compratori.",
     "cosa_lo_smentisce": "chiusura di giovedì 24 sopra 1,2920 (sopra la chiusura di lunedì 14)",
-    "ultimo_prezzo": 1.2795,
+    "ultimo_prezzo": 1.2799,
     "ultimo_prezzo_data": "2026-12-25",
-    "da_venerdi_pct": 0.16,
+    "da_venerdi_pct": 0.2,
     "cot": {
      "data": "2026-12-21",
      "netto": -1667,
@@ -463,9 +457,9 @@
     "convinzione": 10,
     "frase": "Il rialzo BoJ era nei prezzi e Ueda non ha dato date: lo yen si è indebolito e il cambio è sopra tutte le medie. Più probabile ancora alto, ma verso 162 il Giappone può intervenire, anche nei mercati sottili di Natale: convinzione minima.",
     "cosa_lo_smentisce": "chiusura di giovedì 24 sotto 160,50 (intervento o yen che si rafforza dopo Ueda)",
-    "ultimo_prezzo": 161.79,
+    "ultimo_prezzo": 161.87,
     "ultimo_prezzo_data": "2026-12-25",
-    "da_venerdi_pct": 0.0,
+    "da_venerdi_pct": 0.05,
     "cot": {
      "data": "2026-12-21",
      "netto": 18220,
@@ -571,7 +565,7 @@
     "atteso": "giu",
     "dal": "2026-12-04",
     "fino_a": "2026-12-25",
-    "da_allora_pct": -1.19,
+    "da_allora_pct": -1.22,
     "esito": "conferma"
    },
    {
@@ -580,7 +574,7 @@
     "atteso": "giu",
     "dal": "2026-12-04",
     "fino_a": "2026-12-25",
-    "da_allora_pct": -1.48,
+    "da_allora_pct": -1.45,
     "esito": "conferma"
    },
    {
@@ -589,7 +583,7 @@
     "atteso": "su",
     "dal": "2026-12-04",
     "fino_a": "2026-12-25",
-    "da_allora_pct": 0.7,
+    "da_allora_pct": 0.75,
     "esito": "conferma"
    },
    {
@@ -598,7 +592,7 @@
     "atteso": "su",
     "dal": "2026-12-11",
     "fino_a": "2026-12-25",
-    "da_allora_pct": -0.79,
+    "da_allora_pct": -0.82,
     "esito": "smentisce"
    },
    {
@@ -607,7 +601,7 @@
     "atteso": "su",
     "dal": "2026-10-30",
     "fino_a": "2026-12-25",
-    "da_allora_pct": -4.5,
+    "da_allora_pct": -4.47,
     "esito": "smentisce"
    },
    {
@@ -616,7 +610,7 @@
     "atteso": "giu",
     "dal": "2026-12-11",
     "fino_a": "2026-12-25",
-    "da_allora_pct": 0.27,
+    "da_allora_pct": 0.32,
     "esito": "neutro"
    }
   ],
@@ -637,9 +631,9 @@
    "GBPUSD": "FRED+CNBC",
    "USDJPY": "FRED+CNBC"
   },
-  "dati_presi_utc": "2026-12-25T09:45:35Z",
+  "dati_presi_utc": "2026-12-25T11:45:41Z",
   "sintesi": "Terminale: oro ribassista 25/100",
-  "testo_analisti": "Terminale settimanale 21-24 dicembre 2026 (scritto il 2026-12-18, peso zero). XAUUSD: ribassista 25/100, da venerdi' -0.50%, COT fondi 26° pct. US100: rialzista 25/100, da venerdi' +0.64%, COT fondi 83° pct. US30: rialzista 15/100, da venerdi' +1.95%, COT fondi 84° pct. EURUSD: ribassista 10/100, da venerdi' +0.28%, COT fondi 1° pct. GBPUSD: ribassista 25/100, da venerdi' +0.16%, COT fondi 4° pct. USDJPY: rialzista 10/100, da venerdi' +0.00%, COT fondi 28° pct. Fed falco (ultima 2026-12-09, prossima 2027-01-27): grafico XAUUSD conferma, US100 smentisce, US30 neutro, EURUSD conferma, GBPUSD conferma, USDJPY conferma. BCE falco (ultima 2026-12-17, prossima 2027-03-18): grafico EURUSD smentisce. BoE falco (ultima 2026-11-05, prossima 2027-02-04): grafico GBPUSD smentisce. BoJ falco (ultima 2026-12-18, prossima 2027-01-22): grafico USDJPY neutro.",
+  "testo_analisti": "Terminale settimanale 21-24 dicembre 2026 (scritto il 2026-12-18, peso zero). XAUUSD: ribassista 25/100, da venerdi' -0.50%, COT fondi 26° pct. US100: rialzista 25/100, da venerdi' +0.64%, COT fondi 83° pct. US30: rialzista 15/100, da venerdi' +1.95%, COT fondi 84° pct. EURUSD: ribassista 10/100, da venerdi' +0.25%, COT fondi 1° pct. GBPUSD: ribassista 25/100, da venerdi' +0.20%, COT fondi 4° pct. USDJPY: rialzista 10/100, da venerdi' +0.05%, COT fondi 28° pct. Fed falco (ultima 2026-12-09, prossima 2027-01-27): grafico XAUUSD conferma, US100 smentisce, US30 neutro, EURUSD conferma, GBPUSD conferma, USDJPY conferma. BCE falco (ultima 2026-12-17, prossima 2027-03-18): grafico EURUSD smentisce. BoE falco (ultima 2026-11-05, prossima 2027-02-04): grafico GBPUSD smentisce. BoJ falco (ultima 2026-12-18, prossima 2027-01-22): grafico USDJPY neutro.",
   "agli_analisti": false
  },
  "news_giudicate": false,
