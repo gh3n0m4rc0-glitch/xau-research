@@ -1,9 +1,9 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-25T08:02:05Z",
+ "timestamp_utc": "2026-12-25T08:16:30Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
- "sintesi": "Nelle ultime 24 ore: tasso UK a 2 anni +27,8 pb; scommesse: \"Cho Jung-tai announced resignation or removal by March 31, 2027?\" -11 punti, ora 42%; scommesse: \"US x Iran effective ceasefire continues through December 31, 2026?\" +10 punti, ora 88%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale.",
+ "sintesi": "Nelle ultime 24 ore: tasso UK a 2 anni +27,8 pb; bitcoin +4,2%; scommesse: \"US x Iran effective ceasefire continues through December 31, 2026?\" +8 punti, ora 88%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale.",
  "cambiato": [
   {
    "cosa": "tasso UK a 2 anni",
@@ -13,25 +13,18 @@
    "testo": "Tasso UK a 2 anni +27,8 pb"
   },
   {
-   "cosa": "Cho Jung-tai announced resignation or removal by March 31, 2027?",
-   "variazione": -11.0,
-   "unita": "punti",
-   "peso": 1.4,
-   "testo": "Scommesse: \"Cho Jung-tai announced resignation or removal by March 31, 2027?\" -11 punti, ora 42%"
+   "cosa": "bitcoin",
+   "variazione": 4.25,
+   "unita": "%",
+   "peso": 1.1,
+   "testo": "Bitcoin +4,2%"
   },
   {
    "cosa": "US x Iran effective ceasefire continues through December 31, 2026?",
-   "variazione": 10.0,
+   "variazione": 8.0,
    "unita": "punti",
-   "peso": 1.2,
-   "testo": "Scommesse: \"US x Iran effective ceasefire continues through December 31, 2026?\" +10 punti, ora 88%"
-  },
-  {
-   "cosa": "bitcoin",
-   "variazione": 4.6,
-   "unita": "%",
-   "peso": 1.1,
-   "testo": "Bitcoin +4,6%"
+   "peso": 1.0,
+   "testo": "Scommesse: \"US x Iran effective ceasefire continues through December 31, 2026?\" +8 punti, ora 88%"
   }
  ],
  "mercati": {
@@ -71,7 +64,7 @@
      {
       "spinta": "dollaro",
       "su": false,
-      "punti": 0.38
+      "punti": 0.39
      },
      {
       "spinta": "inflazione attesa",
@@ -364,7 +357,7 @@
   },
   "USDJPY": {
    "nome": "dollaro contro yen",
-   "prezzo": 161.8,
+   "prezzo": 161.79,
    "var_1g_pct": -0.09,
    "ampiezza": {
     "nome": "dollaro contro yen",
@@ -411,7 +404,7 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.02,
+    "non_spiegato": 0.01,
     "quota_spiegata_di_solito": 0.16,
     "strano": false,
     "testo": "Dollaro contro yen +0,0% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (16%), si muove per conto suo."
@@ -577,7 +570,7 @@
    "bce": [
     {
      "riunione": "2027-02-04",
-     "rialzo": 5,
+     "rialzo": 4,
      "ferma": 95,
      "taglio": 1,
      "scambi": 113013
@@ -586,10 +579,10 @@
    "boj": [
     {
      "riunione": "2027-03-18",
-     "rialzo": 72,
-     "ferma": 26,
+     "rialzo": 73,
+     "ferma": 25,
      "taglio": 2,
-     "scambi": 45297
+     "scambi": 45351
     }
    ]
   },
@@ -783,75 +776,75 @@
   "scommesse": [
    {
     "domanda": "US x Iran effective ceasefire continues through December 31, 2026?",
-    "chance_pct": 87.5,
-    "scambi_24h": 200057,
-    "var_24h_pct": 10.0
+    "chance_pct": 88.5,
+    "scambi_24h": 186721,
+    "var_24h_pct": 8.0
    },
    {
-    "domanda": "Russia x Ukraine ceasefire by December 31, 2026?",
-    "chance_pct": 3.5,
-    "scambi_24h": 136979,
-    "var_24h_pct": 0.8
-   },
-   {
-    "domanda": "Israel x Iran ceasefire continues through December 28?",
-    "chance_pct": 96.7,
-    "scambi_24h": 121040,
-    "var_24h_pct": -0.8
+    "domanda": "Israel x Iran ceasefire continues through December 31?",
+    "chance_pct": 95.0,
+    "scambi_24h": 129095,
+    "var_24h_pct": -0.5
    },
    {
     "domanda": "US announces end of Iranian blockade by January 31, 2027?",
     "chance_pct": 9.5,
-    "scambi_24h": 118195,
+    "scambi_24h": 117642,
     "var_24h_pct": 0
    },
    {
-    "domanda": "Will the U.S. invade Cuba in 2026?",
-    "chance_pct": 3.7,
-    "scambi_24h": 82760,
-    "var_24h_pct": -0.1
+    "domanda": "Russia x Ukraine ceasefire by December 31, 2026?",
+    "chance_pct": 3.5,
+    "scambi_24h": 115666,
+    "var_24h_pct": -0.9
    },
    {
-    "domanda": "Cuban regime falls by June 30, 2027?",
-    "chance_pct": 27.5,
-    "scambi_24h": 74287,
-    "var_24h_pct": -2.0
+    "domanda": "Will the U.S. invade Cuba in 2026?",
+    "chance_pct": 3.5,
+    "scambi_24h": 63546,
+    "var_24h_pct": -0.1
    },
    {
     "domanda": "Israel x Iran ceasefire continues through January 31, 2027?",
     "chance_pct": 82.5,
-    "scambi_24h": 63551,
+    "scambi_24h": 63546,
     "var_24h_pct": -1.0
+   },
+   {
+    "domanda": "Cuban regime falls by June 30, 2027?",
+    "chance_pct": 27.5,
+    "scambi_24h": 58922,
+    "var_24h_pct": 0
    },
    {
     "domanda": "Will Russia invade another country by December 31, 2027?",
     "chance_pct": 16.5,
-    "scambi_24h": 43738,
+    "scambi_24h": 50206,
     "var_24h_pct": -4.0
    },
    {
     "domanda": "NATO x Russia military clash by December 31, 2026?",
     "chance_pct": 2.2,
-    "scambi_24h": 15906,
-    "var_24h_pct": -1.0
+    "scambi_24h": 15005,
+    "var_24h_pct": -0.9
    },
    {
     "domanda": "Will the Iranian regime fall before 2028?",
     "chance_pct": 16.5,
-    "scambi_24h": 14796,
+    "scambi_24h": 14797,
     "var_24h_pct": -1.0
    },
    {
     "domanda": "Will China invade Taiwan by December 31, 2027?",
     "chance_pct": 6.5,
-    "scambi_24h": 12178,
+    "scambi_24h": 12153,
     "var_24h_pct": 0
    },
    {
-    "domanda": "Cho Jung-tai announced resignation or removal by March 31, 2027?",
-    "chance_pct": 42.5,
-    "scambi_24h": 9153,
-    "var_24h_pct": -11.0
+    "domanda": "Will the U.S. invade Iran by March 31, 2027?",
+    "chance_pct": 7.5,
+    "scambi_24h": 10336,
+    "var_24h_pct": -1.0
    }
   ],
   "fonte_scommesse": "Polymarket",
@@ -964,7 +957,7 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 124,
+  "titoli_letti": 125,
   "temi": [
    {
     "tema": "guerra",
@@ -972,11 +965,11 @@
     "quota_pct": 7,
     "quota_solita_pct": null,
     "in_accelerazione": false,
-    "esempio": "WTI slips to near $80.50 as US restraints Iran strikes, rising crude stocks - FXStreet"
+    "esempio": "U.S. Stocks Fall as AI, War Worries Return - WSJ"
    },
    {
     "tema": "Fed severa",
-    "titoli": 7,
+    "titoli": 8,
     "quota_pct": 6,
     "quota_solita_pct": null,
     "in_accelerazione": false,
@@ -996,7 +989,7 @@
     "quota_pct": 3,
     "quota_solita_pct": null,
     "in_accelerazione": false,
-    "esempio": "WTI slips to near $80.50 as US restraints Iran strikes, rising crude stocks - FXStreet"
+    "esempio": "Indian Rupee continues to decline due to recovery in oil prices - FXStreet"
    },
    {
     "tema": "inflazione",
@@ -1007,20 +1000,20 @@
     "esempio": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path - Bloomberg.com"
    },
    {
+    "tema": "oro da record",
+    "titoli": 2,
+    "quota_pct": 2,
+    "quota_solita_pct": null,
+    "in_accelerazione": false,
+    "esempio": "December 25 Financial Briefing: Thin trading during the Christmas holiday; gold prices record third consecutive weekly decline; geopolitical risk premium on oil prices resurges as…"
+   },
+   {
     "tema": "recessione",
     "titoli": 1,
     "quota_pct": 1,
     "quota_solita_pct": null,
     "in_accelerazione": false,
     "esempio": "Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week - Kitco"
-   },
-   {
-    "tema": "oro da record",
-    "titoli": 1,
-    "quota_pct": 1,
-    "quota_solita_pct": null,
-    "in_accelerazione": false,
-    "esempio": "Gold, silver in 2026: From record highs to sharp correction; outlook for 2027 - CNBC TV18"
    }
   ],
   "giorni_di_confronto": 2
@@ -1147,12 +1140,12 @@
   {
    "fonte": "polymarket",
    "stato": "ok",
-   "letta": "2026-12-25T07:16:33Z"
+   "letta": "2026-12-25T08:16:30Z"
   },
   {
    "fonte": "politica",
    "stato": "ok",
-   "letta": "2026-12-25T07:16:33Z"
+   "letta": "2026-12-25T08:16:30Z"
   },
   {
    "fonte": "riunioni_fed",
@@ -1162,7 +1155,7 @@
   {
    "fonte": "fed_new_york",
    "stato": "ok",
-   "letta": "2026-12-25T04:16:46Z"
+   "letta": "2026-12-25T08:16:30Z"
   },
   {
    "fonte": "banche_centrali",
@@ -1177,12 +1170,12 @@
   {
    "fonte": "cassa_tesoro",
    "stato": "ok",
-   "letta": "2026-12-25T00:16:38Z"
+   "letta": "2026-12-25T08:16:30Z"
   },
   {
    "fonte": "stress_ofr",
    "stato": "ok",
-   "letta": "2026-12-25T00:16:38Z"
+   "letta": "2026-12-25T08:16:30Z"
   },
   {
    "fonte": "fuori_borsa",
@@ -1213,9 +1206,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-25T08:02:05Z"
+   "letta": "2026-12-25T08:16:30Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 1.1
+ "secondi": 2.8
 }
