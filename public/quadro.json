@@ -1,10 +1,18 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-26T12:02:15Z",
+ "timestamp_utc": "2026-12-26T12:16:19Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
- "sintesi": "Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, sterlina più stretto del solito, dollaro contro yen più stretto del solito, il resto normale.",
- "cambiato": [],
+ "sintesi": "Nelle ultime 24 ore: scommesse: \"US strike on Cuba by December 31?\" +9 punti, ora 17%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, sterlina più stretto del solito, dollaro contro yen più stretto del solito, il resto normale.",
+ "cambiato": [
+  {
+   "cosa": "US strike on Cuba by December 31?",
+   "variazione": 8.6,
+   "unita": "punti",
+   "peso": 1.1,
+   "testo": "Scommesse: \"US strike on Cuba by December 31?\" +9 punti, ora 17%"
+  }
+ ],
  "mercati": {
   "XAUUSD": {
    "nome": "oro",
@@ -548,10 +556,19 @@
    "boe": [
     {
      "riunione": "2027-04-29",
-     "rialzo": 41,
+     "rialzo": 42,
      "ferma": 55,
-     "taglio": 4,
+     "taglio": 3,
      "scambi": 47073
+    }
+   ],
+   "boj": [
+    {
+     "riunione": "2027-03-18",
+     "rialzo": 72,
+     "ferma": 26,
+     "taglio": 2,
+     "scambi": 50874
     }
    ],
    "bce": [
@@ -560,7 +577,7 @@
      "rialzo": 4,
      "ferma": 95,
      "taglio": 1,
-     "scambi": 116057
+     "scambi": 116974
     }
    ]
   },
@@ -754,75 +771,75 @@
   "scommesse": [
    {
     "domanda": "Will the U.S. invade Cuba in 2026?",
-    "chance_pct": 8.4,
-    "scambi_24h": 717025,
-    "var_24h_pct": 5.7
+    "chance_pct": 8.9,
+    "scambi_24h": 719592,
+    "var_24h_pct": 6.3
    },
    {
     "domanda": "US strike on Cuba by December 31?",
-    "chance_pct": 14.4,
-    "scambi_24h": 651405,
-    "var_24h_pct": 5.8
+    "chance_pct": 17.1,
+    "scambi_24h": 688968,
+    "var_24h_pct": 8.6
    },
    {
     "domanda": "US x Iran effective ceasefire continues through December 31, 2026?",
-    "chance_pct": 90.5,
-    "scambi_24h": 239375,
-    "var_24h_pct": 3.0
+    "chance_pct": 91.5,
+    "scambi_24h": 237780,
+    "var_24h_pct": 4.0
    },
    {
     "domanda": "Cuban regime falls by December 31, 2026?",
     "chance_pct": 3.0,
-    "scambi_24h": 194369,
+    "scambi_24h": 195073,
     "var_24h_pct": 1.1
    },
    {
     "domanda": "Russia x Ukraine ceasefire by December 31, 2027?",
     "chance_pct": 34.5,
-    "scambi_24h": 184957,
-    "var_24h_pct": -3.0
+    "scambi_24h": 185027,
+    "var_24h_pct": -3.5
    },
    {
     "domanda": "Israel x Iran ceasefire continues through December 28?",
     "chance_pct": 96.9,
-    "scambi_24h": 179294,
-    "var_24h_pct": 0.2
+    "scambi_24h": 175887,
+    "var_24h_pct": -0.4
    },
    {
     "domanda": "US announces end of Iranian blockade by January 31, 2027?",
     "chance_pct": 9.5,
-    "scambi_24h": 59762,
+    "scambi_24h": 59749,
     "var_24h_pct": 0
    },
    {
     "domanda": "Will Russia invade another country by December 31, 2027?",
     "chance_pct": 21.5,
-    "scambi_24h": 57923,
-    "var_24h_pct": 5.0
+    "scambi_24h": 56055,
+    "var_24h_pct": 4.0
    },
    {
     "domanda": "NATO x Russia military clash by December 31, 2026?",
     "chance_pct": 4.5,
-    "scambi_24h": 49021,
-    "var_24h_pct": 0.9
+    "scambi_24h": 42684,
+    "var_24h_pct": -1.4
    },
    {
     "domanda": "Israel x Iran ceasefire continues through January 31, 2027?",
     "chance_pct": 81.5,
-    "scambi_24h": 24200,
+    "scambi_24h": 24874,
     "var_24h_pct": -1.0
    },
    {
     "domanda": "Will the Iranian regime fall before 2028?",
     "chance_pct": 15.5,
-    "scambi_24h": 21676,
-    "var_24h_pct": -1.0
+    "scambi_24h": 21386,
+    "var_24h_pct": 0
    },
    {
     "domanda": "Will the U.S. invade a Latin American country in 2026?",
-    "chance_pct": 8.3,
-    "scambi_24h": 19930,
-    "var_24h_pct": 5.8
+    "chance_pct": 8.9,
+    "scambi_24h": 20099,
+    "var_24h_pct": 6.4
    }
   ],
   "fonte_scommesse": "Polymarket",
@@ -935,23 +952,15 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 120,
+  "titoli_letti": 109,
   "temi": [
    {
     "tema": "guerra",
-    "titoli": 8,
-    "quota_pct": 7,
+    "titoli": 7,
+    "quota_pct": 6,
     "quota_solita_pct": null,
     "in_accelerazione": false,
-    "esempio": "US warship spotted off Cuba as fears of military strike mount - Reuters"
-   },
-   {
-    "tema": "Fed severa",
-    "titoli": 1,
-    "quota_pct": 1,
-    "quota_solita_pct": null,
-    "in_accelerazione": false,
-    "esempio": "Beyond Fed Rate Hikes: Why Gold ETFs Are Still Worth Buying - TalkMarkets - Howl.link"
+    "esempio": "Russia attacks Kyiv after Christmas ceasefire, one person killed - Reuters"
    },
    {
     "tema": "inflazione",
@@ -960,14 +969,6 @@
     "quota_solita_pct": null,
     "in_accelerazione": false,
     "esempio": "War and inflation define uncertain future prospects for Iranians"
-   },
-   {
-    "tema": "banche centrali e oro",
-    "titoli": 1,
-    "quota_pct": 1,
-    "quota_solita_pct": null,
-    "in_accelerazione": false,
-    "esempio": "Gold Demand Shifted Toward Central Banks Despite a Dip in Total Tonnage - CEOWORLD magazine"
    },
    {
     "tema": "borse e IA",
@@ -1102,12 +1103,12 @@
   {
    "fonte": "polymarket",
    "stato": "ok",
-   "letta": "2026-12-26T11:16:32Z"
+   "letta": "2026-12-26T12:16:19Z"
   },
   {
    "fonte": "politica",
    "stato": "ok",
-   "letta": "2026-12-26T11:16:32Z"
+   "letta": "2026-12-26T12:16:19Z"
   },
   {
    "fonte": "riunioni_fed",
@@ -1117,7 +1118,7 @@
   {
    "fonte": "fed_new_york",
    "stato": "ok",
-   "letta": "2026-12-26T08:16:35Z"
+   "letta": "2026-12-26T12:16:19Z"
   },
   {
    "fonte": "banche_centrali",
@@ -1168,9 +1169,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-26T12:02:15Z"
+   "letta": "2026-12-26T12:16:19Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 11.0
+ "secondi": 2.5
 }
