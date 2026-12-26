@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-26T20:46:28Z",
+ "timestamp_utc": "2026-12-26T21:01:52Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
  "sintesi": "Nelle ultime 24 ore: scommesse: \"NATO downs another Russian drone by December 31?\" +10 punti, ora 39%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, sterlina più stretto del solito, dollaro contro yen più stretto del solito, il resto normale.",
@@ -40,36 +40,36 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": -0.72,
+    "movimento": 0.43,
     "da": [
      {
       "spinta": "paura in borsa",
       "su": false,
-      "punti": 0.7
+      "punti": 0.6
      },
      {
-      "spinta": "dollaro",
+      "spinta": "tassi reali",
       "su": false,
-      "punti": 0.28
+      "punti": 0.02
      },
      {
       "spinta": "inflazione attesa",
       "su": true,
-      "punti": -0.03
+      "punti": -0.02
      },
      {
-      "spinta": "tassi reali",
+      "spinta": "dollaro",
       "su": true,
-      "punti": -0.02
+      "punti": -0.0
      }
     ],
-    "non_spiegato": -1.64,
+    "non_spiegato": -0.16,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
-    "testo": "Oro -0,7% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
+    "testo": "Oro +0,4% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
    },
    "vento": {
-    "punteggio": -0.1,
+    "punteggio": -0.05,
     "verso": 0,
     "a_favore": [
      "tensioni di guerra"
@@ -107,40 +107,39 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.63,
+    "movimento": 0.38,
     "da": [
      {
       "spinta": "paura in borsa",
       "su": false,
-      "punti": 2.15
+      "punti": 1.84
      },
      {
       "spinta": "tassi USA a 2 anni",
-      "su": true,
-      "punti": -0.02
+      "su": false,
+      "punti": 0.0
      },
      {
       "spinta": "tassi USA a 10 anni",
       "su": true,
-      "punti": 0.01
+      "punti": 0.0
      }
     ],
-    "non_spiegato": -1.5,
+    "non_spiegato": -1.47,
     "quota_spiegata_di_solito": 0.65,
     "strano": false,
-    "testo": "Nasdaq +0,6% in 5 giorni: +2,1 dalla paura in borsa giù, -1,5 da altro."
+    "testo": "Nasdaq +0,4% in 5 giorni: +1,8 dalla paura in borsa giù, -1,5 da altro."
    },
    "vento": {
-    "punteggio": 0.51,
-    "verso": 1,
+    "punteggio": 0.32,
+    "verso": 0,
     "a_favore": [
-     "premio dei bond aziendali",
      "stress finanziario"
     ],
     "contro": [
      "tassi a 2 anni"
     ],
-    "testo": "Vento a favore. Aiuta: premio dei bond aziendali, stress finanziario. Frena: tassi a 2 anni."
+    "testo": "Vento misto. Aiuta: stress finanziario. Frena: tassi a 2 anni."
    },
    "puntini": []
   },
@@ -170,40 +169,39 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 1.93,
+    "movimento": 1.47,
     "da": [
      {
       "spinta": "paura in borsa",
       "su": false,
-      "punti": 1.19
+      "punti": 1.03
      },
      {
       "spinta": "tassi USA a 10 anni",
       "su": true,
-      "punti": -0.24
+      "punti": -0.04
      },
      {
       "spinta": "tassi USA a 2 anni",
-      "su": true,
-      "punti": 0.08
+      "su": false,
+      "punti": -0.01
      }
     ],
-    "non_spiegato": 0.9,
+    "non_spiegato": 0.5,
     "quota_spiegata_di_solito": 0.61,
     "strano": false,
-    "testo": "Dow +1,9% in 5 giorni: +1,2 dalla paura in borsa giù, -0,2 dai tassi USA a 10 anni su, +0,9 da altro."
+    "testo": "Dow +1,5% in 5 giorni: +1,0 dalla paura in borsa giù, +0,5 da altro."
    },
    "vento": {
-    "punteggio": 0.51,
-    "verso": 1,
+    "punteggio": 0.32,
+    "verso": 0,
     "a_favore": [
-     "premio dei bond aziendali",
      "stress finanziario"
     ],
     "contro": [
      "tassi a 2 anni"
     ],
-    "testo": "Vento a favore. Aiuta: premio dei bond aziendali, stress finanziario. Frena: tassi a 2 anni."
+    "testo": "Vento misto. Aiuta: stress finanziario. Frena: tassi a 2 anni."
    },
    "puntini": []
   },
@@ -233,44 +231,44 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.29,
+    "movimento": -0.01,
     "da": [
+     {
+      "spinta": "differenza dei tassi",
+      "su": false,
+      "punti": 0.07
+     },
      {
       "spinta": "borse",
       "su": true,
-      "punti": 0.07
+      "punti": 0.05
      },
      {
       "spinta": "paura in borsa",
       "su": false,
-      "punti": 0.06
+      "punti": 0.05
      },
      {
       "spinta": "oro",
-      "su": false,
-      "punti": -0.04
-     },
-     {
-      "spinta": "differenza dei tassi",
       "su": true,
-      "punti": -0.0
+      "punti": 0.02
      }
     ],
-    "non_spiegato": 0.19,
-    "quota_spiegata_di_solito": 0.19,
+    "non_spiegato": -0.21,
+    "quota_spiegata_di_solito": 0.18,
     "strano": false,
-    "testo": "Euro +0,3% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (19%), si muove per conto suo."
+    "testo": "Euro -0,0% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (18%), si muove per conto suo."
    },
    "vento": {
-    "punteggio": 0.42,
-    "verso": 1,
+    "punteggio": 0.31,
+    "verso": 0,
     "a_favore": [
      "stress finanziario"
     ],
     "contro": [
      "differenza dei tassi con gli USA"
     ],
-    "testo": "Vento a favore. Aiuta: stress finanziario. Frena: differenza dei tassi con gli USA."
+    "testo": "Vento misto. Aiuta: stress finanziario. Frena: differenza dei tassi con gli USA."
    },
    "puntini": []
   },
@@ -303,14 +301,9 @@
     "movimento": 0.22,
     "da": [
      {
-      "spinta": "euro",
-      "su": true,
-      "punti": 0.26
-     },
-     {
       "spinta": "borse",
       "su": true,
-      "punti": 0.08
+      "punti": 0.05
      },
      {
       "spinta": "paura in borsa",
@@ -318,18 +311,23 @@
       "punti": -0.02
      },
      {
+      "spinta": "euro",
+      "su": false,
+      "punti": -0.01
+     },
+     {
       "spinta": "differenza dei tassi",
       "su": true,
       "punti": 0.0
      }
     ],
-    "non_spiegato": -0.11,
+    "non_spiegato": 0.19,
     "quota_spiegata_di_solito": 0.75,
     "strano": false,
-    "testo": "Sterlina +0,2% in 5 giorni: +0,3 dall'euro su, -0,1 da altro."
+    "testo": "Sterlina +0,2% in 5 giorni: +0,2 da altro."
    },
    "vento": {
-    "punteggio": -0.11,
+    "punteggio": -0.22,
     "verso": 0,
     "a_favore": [
      "stress finanziario"
@@ -367,22 +365,22 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.09,
+    "movimento": 0.17,
     "da": [
+     {
+      "spinta": "differenza dei tassi",
+      "su": false,
+      "punti": -0.09
+     },
      {
       "spinta": "paura in borsa",
       "su": false,
-      "punti": -0.1
+      "punti": -0.09
      },
      {
       "spinta": "tassi USA a 10 anni",
       "su": true,
-      "punti": 0.07
-     },
-     {
-      "spinta": "differenza dei tassi",
-      "su": true,
-      "punti": 0.03
+      "punti": 0.01
      },
      {
       "spinta": "borse",
@@ -390,13 +388,13 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.09,
-    "quota_spiegata_di_solito": 0.16,
+    "non_spiegato": 0.33,
+    "quota_spiegata_di_solito": 0.15,
     "strano": false,
-    "testo": "Dollaro contro yen +0,1% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (16%), si muove per conto suo."
+    "testo": "Dollaro contro yen +0,2% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (15%), si muove per conto suo."
    },
    "vento": {
-    "punteggio": 1.03,
+    "punteggio": 0.75,
     "verso": 1,
     "a_favore": [
      "stress finanziario"
@@ -583,7 +581,7 @@
   },
   "differenza_tassi_2a_pb": {
    "USA-Germania": 176,
-   "USA-Regno Unito": 21,
+   "USA-Regno Unito": 19,
    "USA-Giappone": 295
   },
   "ultime": {
@@ -669,8 +667,8 @@
  },
  "soldi": {
   "liquidita_netta_mld": 5833,
-  "var_20g_mld": 67,
-  "var_65g_mld": 31,
+  "var_20g_mld": 133,
+  "var_65g_mld": 45,
   "verso": "sono fermi",
   "cassa_tesoro_mld": 872.5,
   "cassa_tesoro_var_20g": -85.9,
@@ -680,7 +678,7 @@
   "parcheggio_fed_mld": 0.85,
   "dollari_a_banche_estere_mln": 346.5,
   "tensioni": [],
-  "testo": "I soldi nel sistema sono fermi (+31 miliardi in tre mesi, +67 miliardi nell'ultimo). Nessuna tensione nei prestiti di una notte."
+  "testo": "I soldi nel sistema sono fermi (+45 miliardi in tre mesi, +133 miliardi nell'ultimo). Nessuna tensione nei prestiti di una notte."
  },
  "chi_compra": {
   "nota": "solo dati pubblici: acquisti dichiarati per legge dai dirigenti, scambi fuori borsa, posizioni dichiarate",
@@ -1177,9 +1175,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-26T20:46:28Z"
+   "letta": "2026-12-26T21:01:52Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 1.6
+ "secondi": 1.0
 }
