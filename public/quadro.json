@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-27T21:46:32Z",
+ "timestamp_utc": "2026-12-27T22:02:13Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
  "sintesi": "Nelle ultime 24 ore: scommesse: \"Cho Jung-tai announced resignation or removal by December 31, 2027?\" -12 punti, ora 66%; scommesse: \"Israel x Iran ceasefire continues through January 31, 2027?\" +8 punti, ora 80%. Fed del 27/1/27: rialzo all'89%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, sterlina più stretto del solito, dollaro contro yen più stretto del solito, il resto normale.",
@@ -55,11 +55,6 @@
       "punti": 0.6
      },
      {
-      "spinta": "dollaro",
-      "su": true,
-      "punti": -0.02
-     },
-     {
       "spinta": "tassi reali",
       "su": false,
       "punti": 0.02
@@ -68,9 +63,14 @@
       "spinta": "inflazione attesa",
       "su": true,
       "punti": -0.02
+     },
+     {
+      "spinta": "dollaro",
+      "su": true,
+      "punti": -0.01
      }
     ],
-    "non_spiegato": -0.14,
+    "non_spiegato": -0.16,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
     "testo": "Oro +0,4% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
@@ -281,8 +281,8 @@
   },
   "GBPUSD": {
    "nome": "sterlina",
-   "prezzo": 1.2787,
-   "var_1g_pct": -0.09,
+   "prezzo": 1.2796,
+   "var_1g_pct": -0.02,
    "ampiezza": {
     "nome": "sterlina",
     "giorno": "2026-12-28",
@@ -299,13 +299,13 @@
     ],
     "solita_pct": 0.57,
     "livello": "più stretto del solito",
-    "fatta_finora_pct": 0.01,
+    "fatta_finora_pct": 0.06,
     "eventi": [],
-    "testo": "Sterlina: attesi circa 58 pip fra massimo e minimo (0,46%), 8 volte su 10 fra 36 e 94; più stretto del solito; già fatto 0,01%."
+    "testo": "Sterlina: attesi circa 58 pip fra massimo e minimo (0,46%), 8 volte su 10 fra 36 e 94; più stretto del solito; già fatto 0,06%."
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.13,
+    "movimento": 0.2,
     "da": [
      {
       "spinta": "borse",
@@ -328,10 +328,10 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": 0.1,
+    "non_spiegato": 0.17,
     "quota_spiegata_di_solito": 0.75,
     "strano": false,
-    "testo": "Sterlina +0,1% in 5 giorni: +0,1 da altro."
+    "testo": "Sterlina +0,2% in 5 giorni: +0,2 da altro."
    },
    "vento": {
     "punteggio": -0.22,
@@ -952,15 +952,15 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 126,
+  "titoli_letti": 125,
   "temi": [
    {
     "tema": "guerra",
-    "titoli": 6,
-    "quota_pct": 5,
+    "titoli": 5,
+    "quota_pct": 4,
     "quota_solita_pct": null,
     "in_accelerazione": false,
-    "esempio": "Vance’s Vision of a Big-Tent GOP Collides With a Party at War With Itself - WSJ"
+    "esempio": "Funeral held for Hezbollah commander killed in Israeli strike"
    },
    {
     "tema": "inflazione",
@@ -985,14 +985,6 @@
     "quota_solita_pct": null,
     "in_accelerazione": false,
     "esempio": "Gold Crashes, Copper Holds: How To Play Commodities Amid The Rate Hike Cycle In 2027? - NDTV Profit"
-   },
-   {
-    "tema": "dazi",
-    "titoli": 1,
-    "quota_pct": 1,
-    "quota_solita_pct": null,
-    "in_accelerazione": false,
-    "esempio": "Opinion | The Cost of Auto Tariffs: $103 Billion - WSJ"
    },
    {
     "tema": "debito USA",
@@ -1202,9 +1194,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-27T21:46:32Z"
+   "letta": "2026-12-27T22:02:13Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 0.9
+ "secondi": 0.7
 }
