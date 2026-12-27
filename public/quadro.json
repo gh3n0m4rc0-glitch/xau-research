@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-27T22:02:13Z",
+ "timestamp_utc": "2026-12-27T22:09:04Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
  "sintesi": "Nelle ultime 24 ore: scommesse: \"Cho Jung-tai announced resignation or removal by December 31, 2027?\" -12 punti, ora 66%; scommesse: \"Israel x Iran ceasefire continues through January 31, 2027?\" +8 punti, ora 80%. Fed del 27/1/27: rialzo all'89%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, sterlina più stretto del solito, dollaro contro yen più stretto del solito, il resto normale.",
@@ -55,6 +55,11 @@
       "punti": 0.6
      },
      {
+      "spinta": "dollaro",
+      "su": true,
+      "punti": -0.03
+     },
+     {
       "spinta": "tassi reali",
       "su": false,
       "punti": 0.02
@@ -63,14 +68,9 @@
       "spinta": "inflazione attesa",
       "su": true,
       "punti": -0.02
-     },
-     {
-      "spinta": "dollaro",
-      "su": true,
-      "punti": -0.01
      }
     ],
-    "non_spiegato": -0.16,
+    "non_spiegato": -0.14,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
     "testo": "Oro +0,4% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
@@ -214,8 +214,8 @@
   },
   "EURUSD": {
    "nome": "euro",
-   "prezzo": 1.0696,
-   "var_1g_pct": 0.0,
+   "prezzo": 1.0693,
+   "var_1g_pct": -0.03,
    "ampiezza": {
     "nome": "euro",
     "giorno": "2026-12-28",
@@ -238,7 +238,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": -0.01,
+    "movimento": -0.04,
     "da": [
      {
       "spinta": "differenza dei tassi",
@@ -261,7 +261,7 @@
       "punti": 0.02
      }
     ],
-    "non_spiegato": -0.21,
+    "non_spiegato": -0.23,
     "quota_spiegata_di_solito": 0.18,
     "strano": false,
     "testo": "Euro -0,0% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (18%), si muove per conto suo."
@@ -313,14 +313,14 @@
       "punti": 0.05
      },
      {
+      "spinta": "euro",
+      "su": false,
+      "punti": -0.03
+     },
+     {
       "spinta": "paura in borsa",
       "su": false,
       "punti": -0.02
-     },
-     {
-      "spinta": "euro",
-      "su": false,
-      "punti": -0.01
      },
      {
       "spinta": "differenza dei tassi",
@@ -328,7 +328,7 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": 0.17,
+    "non_spiegato": 0.19,
     "quota_spiegata_di_solito": 0.75,
     "strano": false,
     "testo": "Sterlina +0,2% in 5 giorni: +0,2 da altro."
@@ -348,8 +348,8 @@
   },
   "USDJPY": {
    "nome": "dollaro contro yen",
-   "prezzo": 161.92,
-   "var_1g_pct": 0.0,
+   "prezzo": 161.87,
+   "var_1g_pct": -0.03,
    "ampiezza": {
     "nome": "dollaro contro yen",
     "giorno": "2026-12-28",
@@ -366,13 +366,13 @@
     ],
     "solita_pct": 0.49,
     "livello": "più stretto del solito",
-    "fatta_finora_pct": null,
+    "fatta_finora_pct": 0.01,
     "eventi": [],
-    "testo": "Dollaro contro yen: attesi circa 45 pip fra massimo e minimo (0,28%), 8 volte su 10 fra 26 e 76; più stretto del solito."
+    "testo": "Dollaro contro yen: attesi circa 45 pip fra massimo e minimo (0,28%), 8 volte su 10 fra 26 e 76; più stretto del solito; già fatto 0,01%."
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.17,
+    "movimento": 0.14,
     "da": [
      {
       "spinta": "differenza dei tassi",
@@ -395,10 +395,10 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.33,
+    "non_spiegato": 0.3,
     "quota_spiegata_di_solito": 0.15,
     "strano": false,
-    "testo": "Dollaro contro yen +0,2% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (15%), si muove per conto suo."
+    "testo": "Dollaro contro yen +0,1% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (15%), si muove per conto suo."
    },
    "vento": {
     "punteggio": 0.75,
@@ -952,7 +952,7 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 125,
+  "titoli_letti": 126,
   "temi": [
    {
     "tema": "guerra",
@@ -1194,9 +1194,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-27T22:02:13Z"
+   "letta": "2026-12-27T22:09:04Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 0.7
+ "secondi": 0.9
 }
