@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-27T09:31:59Z",
+ "timestamp_utc": "2026-12-27T09:46:25Z",
  "bias": -0.217,
  "confidence": 0.277,
  "regime": "moderatamente sfavorevole",
@@ -32,9 +32,14 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
-  "notizie banche centrali: 429 Client Error: Too Many Requests for url: https://news.go",
+  "CNBC @GC.1: assente",
+  "CNBC @SI.1: assente",
+  "CNBC @CL.1: assente",
+  "CNBC @HG.1: assente",
+  "CNBC CNY=: assente",
+  "ETF GLD: GLD: azioni in circolazione non disponibili",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
-  "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
+  "premio Shanghai: manca il prezzo oro in dollari"
  ],
  "extra": {
   "peso_nel_bias": 0,
@@ -80,38 +85,6 @@
     "var_4h": 0.0,
     "var_24h": 0.0
    },
-   "oro_futures": {
-    "ultimo": 3651.5,
-    "ora": "2026-12-25",
-    "unita_variazioni": "%",
-    "var_1h": 0.0,
-    "var_4h": 0.0,
-    "var_24h": 0.909
-   },
-   "argento": {
-    "ultimo": 42.81,
-    "ora": "2026-12-25",
-    "unita_variazioni": "%",
-    "var_1h": 0.0,
-    "var_4h": 0.0,
-    "var_24h": 2.399
-   },
-   "petrolio_wti": {
-    "ultimo": 80.63,
-    "ora": "2026-12-25",
-    "unita_variazioni": "%",
-    "var_1h": 0.0,
-    "var_4h": 0.0,
-    "var_24h": -0.812
-   },
-   "rame": {
-    "ultimo": 5.5125,
-    "ora": "2026-12-25",
-    "unita_variazioni": "%",
-    "var_1h": 0.0,
-    "var_4h": 0.0,
-    "var_24h": 0.749
-   },
    "gld": {
     "ultimo": 332.44,
     "ora": "2026-12-24",
@@ -120,26 +93,8 @@
     "var_4h": 0.0,
     "var_24h": 0.341
    },
-   "usdcny": {
-    "ultimo": 6.6808,
-    "ora": "2026-12-25T11:26:00.000-0500",
-    "unita_variazioni": "%",
-    "var_1h": 0.0,
-    "var_4h": 0.0,
-    "var_24h": 0.0
-   },
    "punteggio_4h": 0.0,
-   "punteggio_24h": -0.026,
-   "rapporto_oro_argento": 85.3
-  },
-  "etf": {
-   "gld_tonnellate_stimate": 1030.5,
-   "data": "2026-12-27",
-   "giorni_di_storico": 49,
-   "nota": "stima: azioni in circolazione x prezzo GLD / prezzo oro",
-   "flusso_5g_t": 13.1,
-   "flusso_20g_t": 11.0,
-   "punteggio": 0.414
+   "punteggio_24h": 0.0
   },
   "nowcast_inflazione": {
    "fonte": "Cleveland Fed",
@@ -296,6 +251,45 @@
    "flusso_z": 0.53,
    "punteggio_flusso": 0.339
   },
+  "banche_centrali": {
+   "titoli_45g": [
+    {
+     "titolo": "World Gold Council survey finds 45% of central banks plan to increase gold reserves - Crypto Briefing",
+     "data": "2026-12-27"
+    },
+    {
+     "titolo": "Central bank gold buying marches on in October | Post by Marissa Salim | Insights - World Gold Council",
+     "data": "2026-12-03"
+    },
+    {
+     "titolo": "China extends gold-buying streak to 25 months as central bank demand remains strong - Kitco",
+     "data": "2026-12-07"
+    },
+    {
+     "titolo": "World Gold Council: Global central bank gold buying momentum continued in October, with China emerging as the largest buyer. - Moomoo",
+     "data": "2026-12-17"
+    },
+    {
+     "titolo": "China’s PBOC Adds Gold to Reserves in November as Prices Slump - Bloomberg.com",
+     "data": "2026-12-07"
+    },
+    {
+     "titolo": "China Buys the Dips in Gold to Overtake France and Italy in Central Bank Reserves - BullionVault",
+     "data": "2026-12-07"
+    },
+    {
+     "titolo": "China’s Central Bank Buys Gold for 25th Straight Month in November - Yicai Global",
+     "data": "2026-12-08"
+    },
+    {
+     "titolo": "Central Banks Continue to Buy Gold in 2026. Should Your Retirement Account Follow? - Fortune",
+     "data": "2026-12-10"
+    }
+   ],
+   "pboc_mesi_di_acquisti": 25,
+   "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
+   "nota": "regime di fondo, mensile: informativo"
+  },
   "geopolitica": {
    "intensita_24h": 3.2199,
    "media_30g": 2.6114,
@@ -303,7 +297,7 @@
    "allarme": false,
    "punteggio": 0.468
   },
-  "sintesi": "tagli Fed prezzati in calo; ETF GLD +11 t in 20 giorni"
+  "sintesi": "tagli Fed prezzati in calo"
  },
  "terminale": {
   "peso_nel_bias": 0,
@@ -591,6 +585,6 @@
  },
  "news_giudicate": false,
  "fonti_mancanti_testo": "",
- "extra_sintesi": "terminale vecchio di 9 giorni | tagli Fed prezzati in calo; ETF GLD +11 t in 20 giorni",
+ "extra_sintesi": "terminale vecchio di 9 giorni | tagli Fed prezzati in calo",
  "ultimo_dato": ""
 }
