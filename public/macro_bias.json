@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-26T23:46:38Z",
+ "timestamp_utc": "2026-12-27T00:02:16Z",
  "bias": -0.217,
  "confidence": 0.277,
  "regime": "moderatamente sfavorevole",
@@ -17,7 +17,7 @@
  "risk_multiplier": 1.0,
  "halt_trading": false,
  "halt_reason": "",
- "data_age_days": 2,
+ "data_age_days": 3,
  "pre_news": [],
  "upcoming_events": [],
  "fonti": {
@@ -134,12 +134,12 @@
   },
   "etf": {
    "gld_tonnellate_stimate": 1030.5,
-   "data": "2026-12-26",
-   "giorni_di_storico": 48,
+   "data": "2026-12-27",
+   "giorni_di_storico": 49,
    "nota": "stima: azioni in circolazione x prezzo GLD / prezzo oro",
-   "flusso_5g_t": 10.3,
-   "flusso_20g_t": 2.9,
-   "punteggio": 0.115
+   "flusso_5g_t": 13.1,
+   "flusso_20g_t": 11.0,
+   "punteggio": 0.414
   },
   "nowcast_inflazione": {
    "fonte": "Cleveland Fed",
@@ -335,14 +335,14 @@
    "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
   },
-  "sintesi": "tagli Fed prezzati in calo"
+  "sintesi": "tagli Fed prezzati in calo; ETF GLD +11 t in 20 giorni"
  },
  "terminale": {
   "peso_nel_bias": 0,
   "settimana": "21-24 dicembre 2026",
   "scritto_il": "2026-12-18",
-  "eta_giorni": 8,
-  "vecchio": false,
+  "eta_giorni": 9,
+  "vecchio": true,
   "mercati": {
    "XAUUSD": {
     "verso": "ribassista",
@@ -617,12 +617,12 @@
    "USDJPY": "FRED+CNBC"
   },
   "dati_presi_utc": "2026-12-26T23:30:49Z",
-  "sintesi": "Terminale: oro ribassista 25/100",
-  "testo_analisti": "Terminale settimanale 21-24 dicembre 2026 (scritto il 2026-12-18, peso zero). XAUUSD: ribassista 25/100, da venerdi' -0.50%, COT fondi 26° pct. US100: rialzista 25/100, da venerdi' +0.64%, COT fondi 83° pct. US30: rialzista 15/100, da venerdi' +1.95%, COT fondi 84° pct. EURUSD: ribassista 10/100, da venerdi' +0.25%, COT fondi 1° pct. GBPUSD: ribassista 25/100, da venerdi' +0.20%, COT fondi 4° pct. USDJPY: rialzista 10/100, da venerdi' +0.08%, COT fondi 28° pct. Fed falco (ultima 2026-12-09, prossima 2027-01-27): grafico XAUUSD conferma, US100 smentisce, US30 neutro, EURUSD conferma, GBPUSD conferma, USDJPY conferma. BCE falco (ultima 2026-12-17, prossima 2027-03-18): grafico EURUSD smentisce. BoE falco (ultima 2026-11-05, prossima 2027-02-04): grafico GBPUSD smentisce. BoJ falco (ultima 2026-12-18, prossima 2027-01-22): grafico USDJPY neutro.",
+  "sintesi": "terminale vecchio di 9 giorni",
+  "testo_analisti": "Terminale settimanale 21-24 dicembre 2026 (scritto il 2026-12-18, VECCHIO, peso zero). XAUUSD: ribassista 25/100, da venerdi' -0.50%, COT fondi 26° pct. US100: rialzista 25/100, da venerdi' +0.64%, COT fondi 83° pct. US30: rialzista 15/100, da venerdi' +1.95%, COT fondi 84° pct. EURUSD: ribassista 10/100, da venerdi' +0.25%, COT fondi 1° pct. GBPUSD: ribassista 25/100, da venerdi' +0.20%, COT fondi 4° pct. USDJPY: rialzista 10/100, da venerdi' +0.08%, COT fondi 28° pct. Fed falco (ultima 2026-12-09, prossima 2027-01-27): grafico XAUUSD conferma, US100 smentisce, US30 neutro, EURUSD conferma, GBPUSD conferma, USDJPY conferma. BCE falco (ultima 2026-12-17, prossima 2027-03-18): grafico EURUSD smentisce. BoE falco (ultima 2026-11-05, prossima 2027-02-04): grafico GBPUSD smentisce. BoJ falco (ultima 2026-12-18, prossima 2027-01-22): grafico USDJPY neutro.",
   "agli_analisti": false
  },
  "news_giudicate": false,
  "fonti_mancanti_testo": "",
- "extra_sintesi": "Terminale: oro ribassista 25/100 | tagli Fed prezzati in calo",
+ "extra_sintesi": "terminale vecchio di 9 giorni | tagli Fed prezzati in calo; ETF GLD +11 t in 20 giorni",
  "ultimo_dato": ""
 }
