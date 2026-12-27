@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-27T17:46:25Z",
+ "timestamp_utc": "2026-12-27T18:01:02Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
  "sintesi": "Nelle ultime 24 ore: scommesse: \"US strike on Cuba by December 31?\" -8 punti, ora 9%. Fed del 27/1/27: rialzo all'89%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, sterlina più stretto del solito, dollaro contro yen più stretto del solito, il resto normale.",
@@ -48,6 +48,11 @@
       "punti": 0.6
      },
      {
+      "spinta": "dollaro",
+      "su": true,
+      "punti": -0.02
+     },
+     {
       "spinta": "tassi reali",
       "su": false,
       "punti": 0.02
@@ -56,14 +61,9 @@
       "spinta": "inflazione attesa",
       "su": true,
       "punti": -0.02
-     },
-     {
-      "spinta": "dollaro",
-      "su": true,
-      "punti": -0.0
      }
     ],
-    "non_spiegato": -0.16,
+    "non_spiegato": -0.15,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
     "testo": "Oro +0,4% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
@@ -274,8 +274,8 @@
   },
   "GBPUSD": {
    "nome": "sterlina",
-   "prezzo": 1.2799,
-   "var_1g_pct": 0.0,
+   "prezzo": 1.2789,
+   "var_1g_pct": -0.08,
    "ampiezza": {
     "nome": "sterlina",
     "giorno": "2026-12-28",
@@ -298,7 +298,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.22,
+    "movimento": 0.14,
     "da": [
      {
       "spinta": "borse",
@@ -321,10 +321,10 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": 0.19,
+    "non_spiegato": 0.11,
     "quota_spiegata_di_solito": 0.75,
     "strano": false,
-    "testo": "Sterlina +0,2% in 5 giorni: +0,2 da altro."
+    "testo": "Sterlina +0,1% in 5 giorni: +0,1 da altro."
    },
    "vento": {
     "punteggio": -0.22,
@@ -968,11 +968,11 @@
    },
    {
     "tema": "Fed severa",
-    "titoli": 2,
-    "quota_pct": 2,
+    "titoli": 1,
+    "quota_pct": 1,
     "quota_solita_pct": null,
     "in_accelerazione": false,
-    "esempio": "Gold Price Heads for Worst Year Since 2013 as Fed Hikes Bite - ClashReport"
+    "esempio": "Gold Crashes, Copper Holds: How To Play Commodities Amid The Rate Hike Cycle In 2027? - NDTV Profit"
    },
    {
     "tema": "inflazione",
@@ -1206,9 +1206,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-27T17:46:25Z"
+   "letta": "2026-12-27T18:01:02Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 0.6
+ "secondi": 0.9
 }
