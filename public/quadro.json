@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-28T04:46:39Z",
+ "timestamp_utc": "2026-12-28T05:02:09Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
  "sintesi": "Nelle ultime 24 ore: scommesse: \"Cho Jung-tai announced resignation or removal by March 31, 2027?\" -14 punti, ora 34%. Fed del 27/1/27: rialzo all'88%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, sterlina più stretto del solito, dollaro contro yen più stretto del solito, il resto normale.",
@@ -16,8 +16,8 @@
  "mercati": {
   "XAUUSD": {
    "nome": "oro",
-   "prezzo": 3615.8,
-   "var_1g_pct": -0.85,
+   "prezzo": 3625.8,
+   "var_1g_pct": -0.57,
    "ampiezza": {
     "nome": "oro",
     "giorno": "2026-12-28",
@@ -50,26 +50,26 @@
      {
       "spinta": "dollaro",
       "su": true,
-      "punti": -0.18
+      "punti": -0.16
      },
      {
       "spinta": "tassi reali",
       "su": false,
-      "punti": 0.03
+      "punti": 0.02
      },
      {
       "spinta": "inflazione attesa",
       "su": true,
-      "punti": -0.01
+      "punti": -0.02
      }
     ],
-    "non_spiegato": -0.99,
+    "non_spiegato": -1.0,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
     "testo": "Oro -0,6% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
    },
    "vento": {
-    "punteggio": -0.08,
+    "punteggio": -0.07,
     "verso": 0,
     "a_favore": [
      "tensioni di guerra"
@@ -84,7 +84,7 @@
   "US100": {
    "nome": "Nasdaq",
    "prezzo": 28003.512,
-   "var_1g_pct": 0.5,
+   "var_1g_pct": 0.0,
    "ampiezza": {
     "nome": "Nasdaq",
     "giorno": "2026-12-28",
@@ -122,7 +122,7 @@
      {
       "spinta": "tassi USA a 10 anni",
       "su": false,
-      "punti": -0.0
+      "punti": 0.0
      }
     ],
     "non_spiegato": -1.47,
@@ -146,7 +146,7 @@
   "US30": {
    "nome": "Dow",
    "prezzo": 50539.15,
-   "var_1g_pct": 0.86,
+   "var_1g_pct": 0.0,
    "ampiezza": {
     "nome": "Dow",
     "giorno": "2026-12-28",
@@ -177,20 +177,20 @@
       "punti": 1.03
      },
      {
-      "spinta": "tassi USA a 10 anni",
-      "su": false,
-      "punti": 0.05
-     },
-     {
       "spinta": "tassi USA a 2 anni",
       "su": false,
       "punti": -0.03
+     },
+     {
+      "spinta": "tassi USA a 10 anni",
+      "su": false,
+      "punti": -0.0
      }
     ],
-    "non_spiegato": 0.43,
+    "non_spiegato": 0.47,
     "quota_spiegata_di_solito": 0.61,
     "strano": false,
-    "testo": "Dow +1,5% in 5 giorni: +1,0 dalla paura in borsa giù, +0,4 da altro."
+    "testo": "Dow +1,5% in 5 giorni: +1,0 dalla paura in borsa giù, +0,5 da altro."
    },
    "vento": {
     "punteggio": 0.33,
@@ -207,8 +207,8 @@
   },
   "EURUSD": {
    "nome": "euro",
-   "prezzo": 1.0685,
-   "var_1g_pct": -0.1,
+   "prezzo": 1.0686,
+   "var_1g_pct": -0.09,
    "ampiezza": {
     "nome": "euro",
     "giorno": "2026-12-28",
@@ -231,12 +231,12 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": -0.11,
+    "movimento": -0.1,
     "da": [
      {
       "spinta": "differenza dei tassi",
       "su": false,
-      "punti": 0.1
+      "punti": 0.09
      },
      {
       "spinta": "borse",
@@ -254,28 +254,28 @@
       "punti": -0.03
      }
     ],
-    "non_spiegato": -0.28,
+    "non_spiegato": -0.27,
     "quota_spiegata_di_solito": 0.18,
     "strano": false,
     "testo": "Euro -0,1% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (18%), si muove per conto suo."
    },
    "vento": {
-    "punteggio": 0.35,
-    "verso": 1,
+    "punteggio": 0.34,
+    "verso": 0,
     "a_favore": [
      "stress finanziario"
     ],
     "contro": [
      "differenza dei tassi con gli USA"
     ],
-    "testo": "Vento a favore. Aiuta: stress finanziario. Frena: differenza dei tassi con gli USA."
+    "testo": "Vento misto. Aiuta: stress finanziario. Frena: differenza dei tassi con gli USA."
    },
    "puntini": []
   },
   "GBPUSD": {
    "nome": "sterlina",
-   "prezzo": 1.2765,
-   "var_1g_pct": -0.27,
+   "prezzo": 1.277,
+   "var_1g_pct": -0.23,
    "ampiezza": {
     "nome": "sterlina",
     "giorno": "2026-12-28",
@@ -298,12 +298,12 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": -0.05,
+    "movimento": -0.01,
     "da": [
      {
       "spinta": "euro",
       "su": false,
-      "punti": -0.1
+      "punti": -0.09
      },
      {
       "spinta": "borse",
@@ -321,13 +321,13 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.02,
+    "non_spiegato": 0.05,
     "quota_spiegata_di_solito": 0.75,
     "strano": false,
-    "testo": "Sterlina -0,0% in 5 giorni: -0,1 dall'euro giù, +0,0 da altro."
+    "testo": "Sterlina -0,0% in 5 giorni: +0,0 da altro."
    },
    "vento": {
-    "punteggio": -0.18,
+    "punteggio": -0.19,
     "verso": 0,
     "a_favore": [
      "stress finanziario"
@@ -370,7 +370,7 @@
      {
       "spinta": "differenza dei tassi",
       "su": false,
-      "punti": -0.11
+      "punti": -0.1
      },
      {
       "spinta": "paura in borsa",
@@ -380,7 +380,7 @@
      {
       "spinta": "tassi USA a 10 anni",
       "su": false,
-      "punti": -0.01
+      "punti": 0.0
      },
      {
       "spinta": "borse",
@@ -388,13 +388,13 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.56,
+    "non_spiegato": 0.55,
     "quota_spiegata_di_solito": 0.15,
     "strano": false,
     "testo": "Dollaro contro yen +0,4% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (15%), si muove per conto suo."
    },
    "vento": {
-    "punteggio": 0.72,
+    "punteggio": 0.73,
     "verso": 1,
     "a_favore": [
      "stress finanziario"
@@ -516,16 +516,16 @@
    {
     "riunione": "2027-07-28",
     "future": {
-     "tasso_atteso": 4.755,
+     "tasso_atteso": 4.75,
      "mossa_pb": 3,
-     "chance_mossa_pct": 12,
+     "chance_mossa_pct": 10,
      "verso": "rialzo"
     }
    },
    {
     "riunione": "2027-09-15",
     "future": {
-     "tasso_atteso": 4.755,
+     "tasso_atteso": 4.75,
      "mossa_pb": 0,
      "chance_mossa_pct": 0,
      "verso": "ferma"
@@ -544,8 +544,8 @@
   },
   "fine_strada": {
    "riunione": "2027-09-15",
-   "tasso_atteso": 4.755,
-   "mosse_da_25": 2.5
+   "tasso_atteso": 4.75,
+   "mosse_da_25": 2.4
   },
   "testo": "Prossima Fed il 27/1: rialzo dato all'88% (future 86%, scommesse 91%); entro il 15/9/27 il mercato vede il tasso al 4,75%."
  },
@@ -580,7 +580,7 @@
    ]
   },
   "differenza_tassi_2a_pb": {
-   "USA-Germania": 174,
+   "USA-Germania": 175,
    "USA-Regno Unito": 18,
    "USA-Giappone": 294
   },
@@ -946,12 +946,12 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 128,
+  "titoli_letti": 126,
   "temi": [
    {
     "tema": "guerra",
     "titoli": 7,
-    "quota_pct": 5,
+    "quota_pct": 6,
     "quota_solita_pct": 6,
     "in_accelerazione": false,
     "esempio": "Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says - Reuters"
@@ -979,14 +979,6 @@
     "quota_solita_pct": 1,
     "in_accelerazione": false,
     "esempio": "Gold ETFs Draw Record Rs 58,476 Crore After A Brutal 2026 Reset: Is It Time To Stagger In? - NDTV Profit"
-   },
-   {
-    "tema": "inflazione",
-    "titoli": 1,
-    "quota_pct": 1,
-    "quota_solita_pct": 6,
-    "in_accelerazione": false,
-    "esempio": "New ECB president faces ‘baptism of fire’ over public debt and inflation - Financial Times"
    },
    {
     "tema": "banche centrali e oro",
@@ -1054,11 +1046,11 @@
    },
    {
     "voce": "Oro: future contro spot",
-    "valore": 3615.8,
+    "valore": 3625.8,
     "fonte": "CNBC, Comex",
-    "secondo_valore": 3611.3,
+    "secondo_valore": 3617.99,
     "seconda_fonte": "CNBC, spot",
-    "differenza": 0.125,
+    "differenza": 0.216,
     "unita": "%",
     "ok": true,
     "nota": "il future vale un po' di più dello spot: è normale"
@@ -1204,9 +1196,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-28T04:46:39Z"
+   "letta": "2026-12-28T05:02:09Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 0.6
+ "secondi": 0.7
 }
