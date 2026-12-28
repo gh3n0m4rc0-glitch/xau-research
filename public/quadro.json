@@ -1,15 +1,15 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-28T21:16:38Z",
+ "timestamp_utc": "2026-12-28T21:32:07Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
- "sintesi": "Fed del 27/1/27: rialzo all'87%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, sterlina più stretto del solito, dollaro contro yen più stretto del solito, il resto normale.",
+ "sintesi": "Fed del 27/1/27: rialzo all'86%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, sterlina più stretto del solito, dollaro contro yen più stretto del solito, il resto normale.",
  "cambiato": [],
  "mercati": {
   "XAUUSD": {
    "nome": "oro",
-   "prezzo": 3607.3,
-   "var_1g_pct": -1.08,
+   "prezzo": 3608.0,
+   "var_1g_pct": -1.06,
    "ampiezza": {
     "nome": "oro",
     "giorno": "2026-12-28",
@@ -32,7 +32,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": -0.79,
+    "movimento": -0.77,
     "da": [
      {
       "spinta": "paura in borsa",
@@ -42,17 +42,17 @@
      {
       "spinta": "dollaro",
       "su": true,
-      "punti": -0.37
+      "punti": -0.35
+     },
+     {
+      "spinta": "tassi reali",
+      "su": false,
+      "punti": 0.03
      },
      {
       "spinta": "inflazione attesa",
       "su": true,
       "punti": -0.03
-     },
-     {
-      "spinta": "tassi reali",
-      "su": false,
-      "punti": 0.02
      }
     ],
     "non_spiegato": -0.84,
@@ -61,7 +61,7 @@
     "testo": "Oro -0,8% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
    },
    "vento": {
-    "punteggio": -0.27,
+    "punteggio": -0.26,
     "verso": 0,
     "a_favore": [
      "inflazione attesa"
@@ -109,7 +109,7 @@
      {
       "spinta": "tassi USA a 2 anni",
       "su": false,
-      "punti": 0.0
+      "punti": 0.01
      },
      {
       "spinta": "tassi USA a 10 anni",
@@ -124,14 +124,14 @@
    },
    "vento": {
     "punteggio": 0.35,
-    "verso": 0,
+    "verso": 1,
     "a_favore": [
      "stress finanziario"
     ],
     "contro": [
      "tassi a 2 anni"
     ],
-    "testo": "Vento misto. Aiuta: stress finanziario. Frena: tassi a 2 anni."
+    "testo": "Vento a favore. Aiuta: stress finanziario. Frena: tassi a 2 anni."
    },
    "puntini": []
   },
@@ -171,7 +171,7 @@
      {
       "spinta": "tassi USA a 10 anni",
       "su": true,
-      "punti": -0.04
+      "punti": -0.03
      },
      {
       "spinta": "tassi USA a 2 anni",
@@ -186,21 +186,21 @@
    },
    "vento": {
     "punteggio": 0.35,
-    "verso": 0,
+    "verso": 1,
     "a_favore": [
      "stress finanziario"
     ],
     "contro": [
      "tassi a 2 anni"
     ],
-    "testo": "Vento misto. Aiuta: stress finanziario. Frena: tassi a 2 anni."
+    "testo": "Vento a favore. Aiuta: stress finanziario. Frena: tassi a 2 anni."
    },
    "puntini": []
   },
   "EURUSD": {
    "nome": "euro",
-   "prezzo": 1.0667,
-   "var_1g_pct": -0.27,
+   "prezzo": 1.067,
+   "var_1g_pct": -0.24,
    "ampiezza": {
     "nome": "euro",
     "giorno": "2026-12-28",
@@ -223,8 +223,13 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": -0.28,
+    "movimento": -0.25,
     "da": [
+     {
+      "spinta": "differenza dei tassi",
+      "su": false,
+      "punti": 0.04
+     },
      {
       "spinta": "borse",
       "su": true,
@@ -239,20 +244,15 @@
       "spinta": "oro",
       "su": false,
       "punti": -0.04
-     },
-     {
-      "spinta": "differenza dei tassi",
-      "su": false,
-      "punti": 0.03
      }
     ],
-    "non_spiegato": -0.36,
+    "non_spiegato": -0.34,
     "quota_spiegata_di_solito": 0.18,
     "strano": false,
     "testo": "Euro -0,3% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (18%), si muove per conto suo."
    },
    "vento": {
-    "punteggio": 0.3,
+    "punteggio": 0.31,
     "verso": 0,
     "a_favore": [
      "stress finanziario"
@@ -266,7 +266,7 @@
   },
   "GBPUSD": {
    "nome": "sterlina",
-   "prezzo": 1.2773,
+   "prezzo": 1.2774,
    "var_1g_pct": -0.2,
    "ampiezza": {
     "nome": "sterlina",
@@ -295,7 +295,7 @@
      {
       "spinta": "euro",
       "su": false,
-      "punti": -0.25
+      "punti": -0.22
      },
      {
       "spinta": "borse",
@@ -313,13 +313,13 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.23,
+    "non_spiegato": 0.22,
     "quota_spiegata_di_solito": 0.75,
     "strano": false,
     "testo": "Sterlina +0,0% in 5 giorni: -0,2 dall'euro giù, +0,2 da altro."
    },
    "vento": {
-    "punteggio": -0.15,
+    "punteggio": -0.14,
     "verso": 0,
     "a_favore": [
      "stress finanziario"
@@ -333,7 +333,7 @@
   },
   "USDJPY": {
    "nome": "dollaro contro yen",
-   "prezzo": 162.71,
+   "prezzo": 162.72,
    "var_1g_pct": 0.49,
    "ampiezza": {
     "nome": "dollaro contro yen",
@@ -357,12 +357,12 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.65,
+    "movimento": 0.66,
     "da": [
      {
       "spinta": "differenza dei tassi",
       "su": false,
-      "punti": -0.09
+      "punti": -0.1
      },
      {
       "spinta": "paura in borsa",
@@ -380,13 +380,13 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.8,
+    "non_spiegato": 0.81,
     "quota_spiegata_di_solito": 0.15,
     "strano": false,
     "testo": "Dollaro contro yen +0,7% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (15%), si muove per conto suo."
    },
    "vento": {
-    "punteggio": 0.79,
+    "punteggio": 0.78,
     "verso": 1,
     "a_favore": [
      "stress finanziario"
@@ -452,9 +452,9 @@
    {
     "riunione": "2027-01-27",
     "future": {
-     "tasso_atteso": 4.35,
-     "mossa_pb": 21,
-     "chance_mossa_pct": 84,
+     "tasso_atteso": 4.345,
+     "mossa_pb": 20,
+     "chance_mossa_pct": 82,
      "verso": "rialzo"
     },
     "polymarket": {
@@ -466,9 +466,9 @@
    {
     "riunione": "2027-03-17",
     "future": {
-     "tasso_atteso": 4.538,
-     "mossa_pb": 19,
-     "chance_mossa_pct": 75,
+     "tasso_atteso": 4.544,
+     "mossa_pb": 20,
+     "chance_mossa_pct": 80,
      "verso": "rialzo"
     },
     "polymarket": {
@@ -482,7 +482,7 @@
     "future": {
      "tasso_atteso": 4.63,
      "mossa_pb": 9,
-     "chance_mossa_pct": 37,
+     "chance_mossa_pct": 34,
      "verso": "rialzo"
     },
     "polymarket": {
@@ -527,19 +527,19 @@
   "prossima": {
    "riunione": "2027-01-27",
    "verso": "rialzo",
-   "chance_mossa_pct": 87,
+   "chance_mossa_pct": 86,
    "fonti": {
-    "future": 84,
+    "future": 82,
     "polymarket": 90
    },
-   "distanza_fra_fonti": 6
+   "distanza_fra_fonti": 8
   },
   "fine_strada": {
    "riunione": "2027-09-15",
    "tasso_atteso": 4.765,
    "mosse_da_25": 2.5
   },
-  "testo": "Prossima Fed il 27/1: rialzo dato all'87% (future 84%, scommesse 90%); entro il 15/9/27 il mercato vede il tasso al 4,76%."
+  "testo": "Prossima Fed il 27/1: rialzo dato all'86% (future 82%, scommesse 90%); entro il 15/9/27 il mercato vede il tasso al 4,76%."
  },
  "altre_banche": {
   "scommesse": {
@@ -586,7 +586,7 @@
    ]
   },
   "differenza_tassi_2a_pb": {
-   "USA-Germania": 178,
+   "USA-Germania": 177,
    "USA-Regno Unito": 19,
    "USA-Giappone": 295
   },
@@ -1119,11 +1119,11 @@
    },
    {
     "voce": "Oro: future contro spot",
-    "valore": 3607.3,
+    "valore": 3608.0,
     "fonte": "CNBC, Comex",
-    "secondo_valore": 3594.66,
+    "secondo_valore": 3593.02,
     "seconda_fonte": "CNBC, spot",
-    "differenza": 0.352,
+    "differenza": 0.417,
     "unita": "%",
     "ok": true,
     "nota": "il future vale un po' di più dello spot: è normale"
@@ -1140,11 +1140,11 @@
    },
    {
     "voce": "Fed, chance di una mossa alla prossima riunione",
-    "valore": 84.0,
+    "valore": 82.0,
     "fonte": "future",
     "secondo_valore": 90.0,
     "seconda_fonte": "polymarket",
-    "differenza": -6.0,
+    "differenza": -8.0,
     "unita": "punti",
     "ok": true
    }
@@ -1225,9 +1225,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-28T21:16:38Z"
+   "letta": "2026-12-28T21:32:07Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 3.8
+ "secondi": 0.6
 }
