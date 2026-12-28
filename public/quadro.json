@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-28T21:02:04Z",
+ "timestamp_utc": "2026-12-28T21:07:23Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
  "sintesi": "Nelle ultime 24 ore: scommesse: \"Cuban regime falls by December 31, 2027?\" -8 punti, ora 31%. Fed del 27/1/27: rialzo all'86%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, sterlina più stretto del solito, dollaro contro yen più stretto del solito, il resto normale.",
@@ -16,8 +16,8 @@
  "mercati": {
   "XAUUSD": {
    "nome": "oro",
-   "prezzo": 3604.9,
-   "var_1g_pct": -1.15,
+   "prezzo": 3606.1,
+   "var_1g_pct": -1.11,
    "ampiezza": {
     "nome": "oro",
     "giorno": "2026-12-28",
@@ -40,7 +40,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": -0.86,
+    "movimento": -0.82,
     "da": [
      {
       "spinta": "paura in borsa",
@@ -63,10 +63,10 @@
       "punti": 0.02
      }
     ],
-    "non_spiegato": -0.87,
+    "non_spiegato": -0.84,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
-    "testo": "Oro -0,9% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
+    "testo": "Oro -0,8% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
    },
    "vento": {
     "punteggio": -0.27,
@@ -145,7 +145,7 @@
   },
   "US30": {
    "nome": "Dow",
-   "prezzo": 50482.13,
+   "prezzo": 50481.92,
    "var_1g_pct": -0.11,
    "ampiezza": {
     "nome": "Dow",
@@ -174,7 +174,7 @@
      {
       "spinta": "paura in borsa",
       "su": false,
-      "punti": 0.71
+      "punti": 0.7
      },
      {
       "spinta": "tassi USA a 10 anni",
@@ -187,7 +187,7 @@
       "punti": -0.01
      }
     ],
-    "non_spiegato": 0.72,
+    "non_spiegato": 0.73,
     "quota_spiegata_di_solito": 0.61,
     "strano": false,
     "testo": "Dow +1,4% in 5 giorni: +0,7 dalla paura in borsa giù, +0,7 da altro."
@@ -207,8 +207,8 @@
   },
   "EURUSD": {
    "nome": "euro",
-   "prezzo": 1.0665,
-   "var_1g_pct": -0.29,
+   "prezzo": 1.0666,
+   "var_1g_pct": -0.28,
    "ampiezza": {
     "nome": "euro",
     "giorno": "2026-12-28",
@@ -231,7 +231,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": -0.3,
+    "movimento": -0.29,
     "da": [
      {
       "spinta": "borse",
@@ -303,7 +303,7 @@
      {
       "spinta": "euro",
       "su": false,
-      "punti": -0.27
+      "punti": -0.26
      },
      {
       "spinta": "borse",
@@ -1015,7 +1015,7 @@
     "quota_pct": 1,
     "quota_solita_pct": 1,
     "in_accelerazione": false,
-    "esempio": "Oil prices edge lower, shaking off US strike on Cuba - Reuters"
+    "esempio": "Oil prices settle lower, shaking off US strike on Cuba - Reuters"
    }
   ],
   "giorni_di_confronto": 5
@@ -1127,11 +1127,11 @@
    },
    {
     "voce": "Oro: future contro spot",
-    "valore": 3604.9,
+    "valore": 3606.1,
     "fonte": "CNBC, Comex",
-    "secondo_valore": 3593.99,
+    "secondo_valore": 3593.91,
     "seconda_fonte": "CNBC, spot",
-    "differenza": 0.304,
+    "differenza": 0.339,
     "unita": "%",
     "ok": true,
     "nota": "il future vale un po' di più dello spot: è normale"
@@ -1237,5 +1237,5 @@
   }
  ],
  "pezzi_guasti": [],
- "secondi": 0.9
+ "secondi": 0.8
 }
