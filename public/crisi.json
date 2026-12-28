@@ -1,9 +1,9 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-28T14:15:38Z",
- "giorno": "2026-12-24",
- "indice_crisi": 55.7,
- "indice_4_settimane_fa": 64.8,
+ "timestamp_utc": "2026-12-28T14:30:52Z",
+ "giorno": "2026-12-25",
+ "indice_crisi": 55.0,
+ "indice_4_settimane_fa": 66.1,
  "fase": "TENSIONE",
  "allarme": 0,
  "allarme_da": "",
@@ -12,36 +12,36 @@
  "chance_meno5_4s_pct": 12,
  "ampiezza_4s_pct": 3.9,
  "attese": "Rischio in salita ma borsa ancora vicina ai massimi: una volta su quattro in 13 settimane si e' arrivati all'allarme.",
- "blocco_tendenza": 67,
- "blocco_paura": 45,
- "blocco_credito": 46,
+ "blocco_tendenza": 65,
+ "blocco_paura": 46,
+ "blocco_credito": 43,
  "blocco_tassi": 66,
  "bussola_borsa": 1,
  "bussola_borsa200": -1,
  "bussola_tassi": 0,
  "bussola_ok": 1,
  "bussola_testo": "borsa su, tassi fermi",
- "nasdaq_su_media50_pct": 1.31,
- "tasso_2y": 4.855,
- "tasso_2y_var_60g": 0.165,
+ "nasdaq_su_media50_pct": 1.64,
+ "tasso_2y": 4.858,
+ "tasso_2y_var_60g": 0.188,
  "misure": [
   {
    "blocco": "tendenza",
    "nome": "S&P 500 sotto la media di 40 settimane",
-   "valore": -0.0013,
+   "valore": -0.0022,
    "percentile": 75
   },
   {
    "blocco": "tendenza",
    "nome": "Calo dal massimo di 52 settimane",
-   "valore": 0.0472,
-   "percentile": 68
+   "valore": 0.0487,
+   "percentile": 69
   },
   {
    "blocco": "tendenza",
    "nome": "S&P 500 sotto la media di 10 settimane",
-   "valore": -0.0073,
-   "percentile": 57
+   "valore": -0.0118,
+   "percentile": 51
   },
   {
    "blocco": "paura",
@@ -64,8 +64,8 @@
   {
    "blocco": "paura",
    "nome": "Volatilita' dell'S&P 500 su 13 settimane",
-   "valore": 0.0312,
-   "percentile": 88
+   "valore": 0.0357,
+   "percentile": 92
   },
   {
    "blocco": "credito",
@@ -76,20 +76,20 @@
   {
    "blocco": "credito",
    "nome": "Premio Baa sopra il minimo dell'anno",
-   "valore": 0.19,
-   "percentile": 46
+   "valore": 0.18,
+   "percentile": 44
   },
   {
    "blocco": "credito",
    "nome": "Premio Baa, variazione su 13 settimane",
-   "valore": 0.19,
-   "percentile": 80
+   "valore": 0.12,
+   "percentile": 74
   },
   {
    "blocco": "tassi",
    "nome": "Curva 10 anni meno 3 mesi, variazione su 26 settimane",
-   "valore": 0.02,
-   "percentile": 52
+   "valore": 0.03,
+   "percentile": 53
   },
   {
    "blocco": "tassi",
@@ -615,8 +615,8 @@
    0
   ],
   [
-   "2026-12-24",
-   55.7,
+   "2026-12-25",
+   55.0,
    0
   ]
  ],
@@ -625,12 +625,14 @@
   "spx": {
    "2026-12-22": 7318.07,
    "2026-12-23": 7378.44,
-   "2026-12-24": 7430.93
+   "2026-12-24": 7430.93,
+   "2026-12-25": 7430.93
   },
   "ndx": {
    "2026-12-22": 27528.256,
    "2026-12-23": 27865.042,
-   "2026-12-24": 28003.512
+   "2026-12-24": 28003.512,
+   "2026-12-25": 28003.512
   },
   "vix": {
    "2026-12-22": 17.35,
@@ -641,7 +643,8 @@
   "vix3m": {
    "2026-12-22": 20.13,
    "2026-12-23": 19.16,
-   "2026-12-24": 18.71
+   "2026-12-24": 18.71,
+   "2026-12-25": 18.71
   },
   "move": {
    "2026-12-22": 86.89,
