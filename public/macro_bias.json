@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-28T10:02:03Z",
+ "timestamp_utc": "2026-12-28T10:16:29Z",
  "bias": -0.217,
  "confidence": 0.277,
  "regime": "moderatamente sfavorevole",
@@ -32,6 +32,7 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
+  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -43,8 +44,8 @@
     "ultimo": 2.853,
     "ora": "2026-12-28T04:41:59.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 0.1,
-    "var_4h": 0.2,
+    "var_1h": 0.0,
+    "var_4h": 0.1,
     "var_24h": -0.5
    },
    "tasso_10y": {
@@ -52,64 +53,64 @@
     "ora": "2026-12-28T01:29:06.000-0500",
     "unita_variazioni": "pb",
     "var_1h": 0.0,
-    "var_4h": 0.2,
+    "var_4h": -0.3,
     "var_24h": -1.5
    },
    "tasso_2y": {
     "ultimo": 4.847,
-    "ora": "2026-12-28T05:00:48.000-0500",
+    "ora": "2026-12-28T05:13:17.000-0500",
     "unita_variazioni": "pb",
     "var_1h": 0.0,
-    "var_4h": 0.4,
+    "var_4h": 0.2,
     "var_24h": -1.1
    },
    "dollaro_dxy": {
-    "ultimo": 106.378,
-    "ora": "2026-12-28T05:01:03.000-0500",
+    "ultimo": 106.371,
+    "ora": "2026-12-28T05:15:46.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.032,
-    "var_4h": 0.045,
-    "var_24h": 0.296
+    "var_1h": -0.007,
+    "var_4h": 0.033,
+    "var_24h": 0.289
    },
    "vix": {
-    "ultimo": 17.1,
-    "ora": "2026-12-28T05:01:01.000-0500",
+    "ultimo": 17.09,
+    "ora": "2026-12-28T05:15:46.000-0500",
     "unita_variazioni": "punti",
-    "var_1h": 0.13,
-    "var_4h": 2.28,
-    "var_24h": 2.28
+    "var_1h": -0.06,
+    "var_4h": 2.27,
+    "var_24h": 2.27
    },
    "oro_futures": {
     "ultimo": 3616.5,
-    "ora": "2026-12-28T04:51:02.000-0500",
+    "ora": "2026-12-28T05:05:31.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.158,
-    "var_4h": 0.152,
+    "var_1h": 0.077,
+    "var_4h": -0.066,
     "var_24h": -0.828
    },
    "argento": {
-    "ultimo": 41.94,
-    "ora": "2026-12-28T04:50:57.000-0500",
+    "ultimo": 41.99,
+    "ora": "2026-12-28T05:05:31.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.215,
-    "var_4h": -0.06,
-    "var_24h": -1.902
+    "var_1h": 0.107,
+    "var_4h": -0.509,
+    "var_24h": -1.785
    },
    "petrolio_wti": {
-    "ultimo": 81.18,
-    "ora": "2026-12-28T04:51:01.000-0500",
+    "ultimo": 81.14,
+    "ora": "2026-12-28T05:05:39.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.321,
-    "var_4h": 0.185,
-    "var_24h": 0.309
+    "var_1h": -0.049,
+    "var_4h": 0.012,
+    "var_24h": 0.259
    },
    "rame": {
-    "ultimo": 5.4745,
-    "ora": "2026-12-28T04:51:00.000-0500",
+    "ultimo": 5.4755,
+    "ora": "2026-12-28T05:05:44.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.11,
-    "var_4h": 0.091,
-    "var_24h": -0.707
+    "var_1h": 0.055,
+    "var_4h": -0.291,
+    "var_24h": -0.689
    },
    "gld": {
     "ultimo": 332.44,
@@ -120,16 +121,16 @@
     "var_24h": 0.0
    },
    "usdcny": {
-    "ultimo": 6.6831,
-    "ora": "2026-12-28T04:58:00.000-0500",
+    "ultimo": 6.6835,
+    "ora": "2026-12-28T05:13:00.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.006,
+    "var_1h": 0.004,
     "var_4h": -0.009,
-    "var_24h": 0.034
+    "var_24h": 0.04
    },
-   "punteggio_4h": 0.026,
-   "punteggio_24h": -0.075,
-   "rapporto_oro_argento": 86.23
+   "punteggio_4h": 0.045,
+   "punteggio_24h": -0.073,
+   "rapporto_oro_argento": 86.13
   },
   "etf": {
    "gld_tonnellate_stimate": 1040.4,
@@ -333,13 +334,6 @@
    "pboc_mesi_di_acquisti": 25,
    "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
-  },
-  "geopolitica": {
-   "intensita_24h": 3.0689,
-   "media_30g": 2.6457,
-   "z": 0.7,
-   "allarme": false,
-   "punteggio": 0.334
   },
   "sintesi": "tagli Fed prezzati in calo; ETF GLD +14 t in 20 giorni"
  },
