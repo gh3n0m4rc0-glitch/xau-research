@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-28T22:31:58Z",
+ "timestamp_utc": "2026-12-28T22:46:28Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
  "sintesi": "Fed del 27/1/27: rialzo all'86%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, il resto normale.",
@@ -42,7 +42,7 @@
      {
       "spinta": "dollaro",
       "su": true,
-      "punti": -0.39
+      "punti": -0.4
      },
      {
       "spinta": "inflazione attesa",
@@ -55,7 +55,7 @@
       "punti": 0.01
      }
     ],
-    "non_spiegato": -0.15,
+    "non_spiegato": -0.14,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
     "testo": "Oro -0,0% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
@@ -193,8 +193,8 @@
   },
   "EURUSD": {
    "nome": "euro",
-   "prezzo": 1.0669,
-   "var_1g_pct": 0.01,
+   "prezzo": 1.0668,
+   "var_1g_pct": 0.0,
    "ampiezza": {
     "nome": "euro",
     "giorno": "2026-12-29",
@@ -211,13 +211,13 @@
     ],
     "solita_pct": 0.56,
     "livello": "normale",
-    "fatta_finora_pct": null,
+    "fatta_finora_pct": 0.01,
     "eventi": [],
-    "testo": "Euro: attesi circa 57 pip fra massimo e minimo (0,54%), 8 volte su 10 fra 35 e 89; normale."
+    "testo": "Euro: attesi circa 57 pip fra massimo e minimo (0,54%), 8 volte su 10 fra 35 e 89; normale; già fatto 0,01%."
    },
    "perche": {
     "giorni": 5,
-    "movimento": -0.27,
+    "movimento": -0.28,
     "da": [
      {
       "spinta": "borse",
@@ -240,7 +240,7 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": -0.38,
+    "non_spiegato": -0.39,
     "quota_spiegata_di_solito": 0.19,
     "strano": false,
     "testo": "Euro -0,3% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (19%), si muove per conto suo."
@@ -258,8 +258,8 @@
   },
   "GBPUSD": {
    "nome": "sterlina",
-   "prezzo": 1.2773,
-   "var_1g_pct": 0.02,
+   "prezzo": 1.2772,
+   "var_1g_pct": 0.01,
    "ampiezza": {
     "nome": "sterlina",
     "giorno": "2026-12-29",
@@ -282,12 +282,12 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": -0.13,
+    "movimento": -0.14,
     "da": [
      {
       "spinta": "euro",
       "su": false,
-      "punti": -0.24
+      "punti": -0.25
      },
      {
       "spinta": "borse",
@@ -325,8 +325,8 @@
   },
   "USDJPY": {
    "nome": "dollaro contro yen",
-   "prezzo": 162.72,
-   "var_1g_pct": -0.02,
+   "prezzo": 162.69,
+   "var_1g_pct": -0.04,
    "ampiezza": {
     "nome": "dollaro contro yen",
     "giorno": "2026-12-29",
@@ -349,7 +349,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.65,
+    "movimento": 0.63,
     "da": [
      {
       "spinta": "paura in borsa",
@@ -372,7 +372,7 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.79,
+    "non_spiegato": 0.77,
     "quota_spiegata_di_solito": 0.15,
     "strano": false,
     "testo": "Dollaro contro yen +0,6% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (15%), si muove per conto suo."
@@ -943,19 +943,19 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 114,
+  "titoli_letti": 126,
   "temi": [
    {
     "tema": "guerra",
-    "titoli": 24,
-    "quota_pct": 21,
+    "titoli": 23,
+    "quota_pct": 18,
     "quota_solita_pct": 6,
     "in_accelerazione": true,
     "esempio": "Gold falls below $3,590, silver sheds over 2% as U.S. dollar strengthens following strikes on Cuba – Kitco AM Report - Kitco"
    },
    {
     "tema": "Fed severa",
-    "titoli": 10,
+    "titoli": 11,
     "quota_pct": 9,
     "quota_solita_pct": 4,
     "in_accelerazione": true,
@@ -963,8 +963,8 @@
    },
    {
     "tema": "oro da record",
-    "titoli": 2,
-    "quota_pct": 2,
+    "titoli": 4,
+    "quota_pct": 3,
     "quota_solita_pct": 1,
     "in_accelerazione": false,
     "esempio": "Gold could hit new record highs in 2027 as the Fed runs out of room to tighten – GraniteShares’ Will Rhind - Kitco"
@@ -976,6 +976,14 @@
     "quota_solita_pct": 6,
     "in_accelerazione": false,
     "esempio": "Gold, Silver, Small Caps, REITs: Which investments beat inflation in 2026? Only 2 made the cut - Livemint"
+   },
+   {
+    "tema": "banche centrali e oro",
+    "titoli": 1,
+    "quota_pct": 1,
+    "quota_solita_pct": 0,
+    "in_accelerazione": false,
+    "esempio": "Gold reserves by country: Top 20 countries with the most gold in 2026 - Equiti Global"
    },
    {
     "tema": "borse e IA",
@@ -1253,9 +1261,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-28T22:31:58Z"
+   "letta": "2026-12-28T22:46:28Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 1.0
+ "secondi": 0.8
 }
