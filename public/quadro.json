@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-29T04:46:34Z",
+ "timestamp_utc": "2026-12-29T05:02:17Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
  "sintesi": "Fed del 27/1/27: rialzo all'86%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, il resto normale.",
@@ -8,8 +8,8 @@
  "mercati": {
   "XAUUSD": {
    "nome": "oro",
-   "prezzo": 3622.0,
-   "var_1g_pct": 0.52,
+   "prezzo": 3617.1,
+   "var_1g_pct": 0.39,
    "ampiezza": {
     "nome": "oro",
     "giorno": "2026-12-29",
@@ -61,7 +61,7 @@
     "testo": "Oro +0,4% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
    },
    "vento": {
-    "punteggio": -0.13,
+    "punteggio": -0.14,
     "verso": 0,
     "a_favore": [],
     "contro": [
@@ -74,7 +74,7 @@
   "US100": {
    "nome": "Nasdaq",
    "prezzo": 27924.635,
-   "var_1g_pct": -0.28,
+   "var_1g_pct": 0.0,
    "ampiezza": {
     "nome": "Nasdaq",
     "giorno": "2026-12-29",
@@ -134,7 +134,7 @@
   "US30": {
    "nome": "Dow",
    "prezzo": 50481.92,
-   "var_1g_pct": -0.11,
+   "var_1g_pct": 0.0,
    "ampiezza": {
     "nome": "Dow",
     "giorno": "2026-12-29",
@@ -260,8 +260,8 @@
   },
   "GBPUSD": {
    "nome": "sterlina",
-   "prezzo": 1.2782,
-   "var_1g_pct": 0.09,
+   "prezzo": 1.278,
+   "var_1g_pct": 0.07,
    "ampiezza": {
     "nome": "sterlina",
     "giorno": "2026-12-29",
@@ -284,7 +284,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": -0.06,
+    "movimento": -0.08,
     "da": [
      {
       "spinta": "euro",
@@ -307,10 +307,10 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": 0.15,
+    "non_spiegato": 0.14,
     "quota_spiegata_di_solito": 0.75,
     "strano": false,
-    "testo": "Sterlina -0,1% in 5 giorni: -0,3 dall'euro giù, +0,2 da altro."
+    "testo": "Sterlina -0,1% in 5 giorni: -0,3 dall'euro giù, +0,1 da altro."
    },
    "vento": {
     "punteggio": -0.42,
@@ -327,8 +327,8 @@
   },
   "USDJPY": {
    "nome": "dollaro contro yen",
-   "prezzo": 162.63,
-   "var_1g_pct": -0.07,
+   "prezzo": 162.61,
+   "var_1g_pct": -0.09,
    "ampiezza": {
     "nome": "dollaro contro yen",
     "giorno": "2026-12-29",
@@ -351,7 +351,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.59,
+    "movimento": 0.58,
     "da": [
      {
       "spinta": "paura in borsa",
@@ -374,13 +374,13 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.63,
+    "non_spiegato": 0.62,
     "quota_spiegata_di_solito": 0.15,
     "strano": false,
     "testo": "Dollaro contro yen +0,6% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (15%), si muove per conto suo."
    },
    "vento": {
-    "punteggio": 0.41,
+    "punteggio": 0.4,
     "verso": 1,
     "a_favore": [
      "stress finanziario"
@@ -582,7 +582,7 @@
   "differenza_tassi_2a_pb": {
    "USA-Germania": 181,
    "USA-Regno Unito": 22,
-   "USA-Giappone": 297
+   "USA-Giappone": 296
   },
   "ultime": {
    "BCE": [
@@ -945,11 +945,11 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 116,
+  "titoli_letti": 115,
   "temi": [
    {
     "tema": "guerra",
-    "titoli": 26,
+    "titoli": 25,
     "quota_pct": 22,
     "quota_solita_pct": 8,
     "in_accelerazione": true,
@@ -1010,7 +1010,7 @@
  ],
  "aste": [],
  "controllo_numeri": {
-  "controllati": 16,
+  "controllati": 10,
   "discordi": 0,
   "righe": [
    {
@@ -1027,9 +1027,9 @@
     "voce": "Tasso USA a 10 anni",
     "valore": 5.036,
     "fonte": "CNBC",
-    "secondo_valore": 5.04,
+    "secondo_valore": 5.028,
     "seconda_fonte": "FRED",
-    "differenza": -0.004,
+    "differenza": 0.008,
     "unita": "punti",
     "ok": true
    },
@@ -1037,79 +1037,19 @@
     "voce": "Tasso reale a 10 anni",
     "valore": 2.849,
     "fonte": "CNBC",
-    "secondo_valore": 2.858,
-    "seconda_fonte": "FRED",
-    "differenza": -0.009,
-    "unita": "punti",
-    "ok": true
-   },
-   {
-    "voce": "VIX",
-    "valore": 14.82,
-    "fonte": "CNBC",
-    "secondo_valore": 14.82,
+    "secondo_valore": 2.849,
     "seconda_fonte": "FRED",
     "differenza": 0.0,
     "unita": "punti",
-    "ok": true
-   },
-   {
-    "voce": "VIX a 3 mesi",
-    "valore": 18.71,
-    "fonte": "CNBC",
-    "secondo_valore": 18.71,
-    "seconda_fonte": "FRED",
-    "differenza": 0.0,
-    "unita": "punti",
-    "ok": true
-   },
-   {
-    "voce": "Paura sull'oro (GVZ)",
-    "valore": 25.59,
-    "fonte": "CNBC",
-    "secondo_valore": 25.59,
-    "seconda_fonte": "FRED",
-    "differenza": 0.0,
-    "unita": "punti",
-    "ok": true
-   },
-   {
-    "voce": "S&P 500",
-    "valore": 7430.93,
-    "fonte": "CNBC",
-    "secondo_valore": 7430.93,
-    "seconda_fonte": "FRED",
-    "differenza": 0.0,
-    "unita": "%",
-    "ok": true
-   },
-   {
-    "voce": "Nasdaq 100",
-    "valore": 28003.512,
-    "fonte": "CNBC",
-    "secondo_valore": 28003.5,
-    "seconda_fonte": "FRED",
-    "differenza": 0.0,
-    "unita": "%",
-    "ok": true
-   },
-   {
-    "voce": "Dow",
-    "valore": 50539.15,
-    "fonte": "CNBC",
-    "secondo_valore": 50539.2,
-    "seconda_fonte": "FRED",
-    "differenza": -0.0,
-    "unita": "%",
     "ok": true
    },
    {
     "voce": "Oro: future contro spot",
-    "valore": 3622.0,
+    "valore": 3617.1,
     "fonte": "CNBC, Comex",
-    "secondo_valore": 3606.31,
+    "secondo_valore": 3607.84,
     "seconda_fonte": "CNBC, spot",
-    "differenza": 0.435,
+    "differenza": 0.257,
     "unita": "%",
     "ok": true,
     "nota": "il future vale un po' di più dello spot: è normale"
@@ -1179,7 +1119,7 @@
     "ok": true
    }
   ],
-  "testo": "16 numeri controllati con una seconda fonte: tutti d'accordo."
+  "testo": "10 numeri controllati con una seconda fonte: tutti d'accordo."
  },
  "pagella": {
   "giorni": 3,
@@ -1255,9 +1195,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-29T04:46:34Z"
+   "letta": "2026-12-29T05:02:17Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 0.6
+ "secondi": 0.7
 }
