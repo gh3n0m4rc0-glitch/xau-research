@@ -1,71 +1,71 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-29T21:00:54Z",
- "giorno": "2026-12-28",
- "indice_crisi": 56.1,
- "indice_4_settimane_fa": 59.7,
+ "timestamp_utc": "2026-12-29T21:15:56Z",
+ "giorno": "2026-12-29",
+ "indice_crisi": 57.2,
+ "indice_4_settimane_fa": 58.4,
  "fase": "CORREZIONE",
  "allarme": 0,
  "allarme_da": "",
- "calo_dal_massimo_pct": -5.12,
+ "calo_dal_massimo_pct": -5.44,
  "chance_meno10_13s_pct": 11,
- "chance_meno5_4s_pct": 12,
+ "chance_meno5_4s_pct": 13,
  "ampiezza_4s_pct": 3.9,
  "attese": "Calo in corso che per ora somiglia a una correzione: 15 volte su 18 non e' diventata una crisi.",
- "blocco_tendenza": 68,
- "blocco_paura": 48,
+ "blocco_tendenza": 70,
+ "blocco_paura": 52,
  "blocco_credito": 42,
- "blocco_tassi": 66,
+ "blocco_tassi": 65,
  "bussola_borsa": 1,
  "bussola_borsa200": -1,
  "bussola_tassi": 1,
  "bussola_ok": 1,
  "bussola_testo": "borsa su, tassi su",
- "nasdaq_su_media50_pct": 1.41,
- "tasso_2y": 4.865,
- "tasso_2y_var_60g": 0.255,
+ "nasdaq_su_media50_pct": 0.87,
+ "tasso_2y": 4.866,
+ "tasso_2y_var_60g": 0.306,
  "misure": [
   {
    "blocco": "tendenza",
    "nome": "S&P 500 sotto la media di 40 settimane",
-   "valore": 0.0016,
-   "percentile": 76
+   "valore": 0.0053,
+   "percentile": 77
   },
   {
    "blocco": "tendenza",
    "nome": "Calo dal massimo di 52 settimane",
-   "valore": 0.0497,
-   "percentile": 70
+   "valore": 0.0544,
+   "percentile": 71
   },
   {
    "blocco": "tendenza",
    "nome": "S&P 500 sotto la media di 10 settimane",
-   "valore": -0.0061,
-   "percentile": 59
+   "valore": -0.0043,
+   "percentile": 61
   },
   {
    "blocco": "paura",
    "nome": "VIX",
-   "valore": 15.43,
-   "percentile": 36
+   "valore": 15.55,
+   "percentile": 37
   },
   {
    "blocco": "paura",
    "nome": "VIX contro VIX a 3 mesi",
-   "valore": 0.8455,
-   "percentile": 29
+   "valore": 0.8428,
+   "percentile": 28
   },
   {
    "blocco": "paura",
    "nome": "MOVE, la paura sui bond",
-   "valore": 88.69,
+   "valore": 89.09,
    "percentile": 60
   },
   {
    "blocco": "paura",
    "nome": "Volatilita' dell'S&P 500 su 13 settimane",
-   "valore": 0.022,
-   "percentile": 67
+   "valore": 0.0279,
+   "percentile": 82
   },
   {
    "blocco": "credito",
@@ -88,8 +88,8 @@
   {
    "blocco": "tassi",
    "nome": "Curva 10 anni meno 3 mesi, variazione su 26 settimane",
-   "valore": 0.03,
-   "percentile": 53
+   "valore": -0.03,
+   "percentile": 50
   },
   {
    "blocco": "tassi",
@@ -615,8 +615,8 @@
    0
   ],
   [
-   "2026-12-28",
-   56.1,
+   "2026-12-29",
+   57.2,
    0
   ]
  ],
@@ -627,42 +627,48 @@
    "2026-12-23": 7378.44,
    "2026-12-24": 7430.93,
    "2026-12-25": 7430.93,
-   "2026-12-28": 7418.97
+   "2026-12-28": 7418.97,
+   "2026-12-29": 7393.4
   },
   "ndx": {
    "2026-12-22": 27528.256,
    "2026-12-23": 27865.042,
    "2026-12-24": 28003.512,
    "2026-12-25": 28003.512,
-   "2026-12-28": 27924.635
+   "2026-12-28": 27924.635,
+   "2026-12-29": 27755.769
   },
   "vix": {
    "2026-12-22": 17.35,
    "2026-12-23": 15.68,
    "2026-12-24": 14.82,
    "2026-12-25": 14.82,
-   "2026-12-28": 15.43
+   "2026-12-28": 15.43,
+   "2026-12-29": 15.55
   },
   "vix3m": {
    "2026-12-22": 20.13,
    "2026-12-23": 19.16,
    "2026-12-24": 18.71,
    "2026-12-25": 18.71,
-   "2026-12-28": 18.25
+   "2026-12-28": 18.25,
+   "2026-12-29": 18.45
   },
   "move": {
    "2026-12-22": 86.89,
    "2026-12-23": 85.05,
    "2026-12-24": 82.73,
    "2026-12-25": 82.73,
-   "2026-12-28": 88.69
+   "2026-12-28": 88.69,
+   "2026-12-29": 89.09
   },
   "y2": {
    "2026-12-22": 4.843,
    "2026-12-23": 4.865,
    "2026-12-24": 4.855,
    "2026-12-25": 4.858,
-   "2026-12-28": 4.865
+   "2026-12-28": 4.865,
+   "2026-12-29": 4.866
   }
  }
 }
