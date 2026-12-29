@@ -1,23 +1,23 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-29T21:32:05Z",
+ "timestamp_utc": "2026-12-29T21:46:29Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
- "sintesi": "Nelle ultime 24 ore: oro -1,5%. Fed del 27/1/27: rialzo all'86%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, il resto normale.",
+ "sintesi": "Nelle ultime 24 ore: oro -1,4%. Fed del 27/1/27: rialzo all'86%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, il resto normale.",
  "cambiato": [
   {
    "cosa": "oro",
-   "variazione": -1.49,
+   "variazione": -1.43,
    "unita": "%",
    "peso": 1.2,
-   "testo": "Oro -1,5%"
+   "testo": "Oro -1,4%"
   }
  ],
  "mercati": {
   "XAUUSD": {
    "nome": "oro",
-   "prezzo": 3553.2,
-   "var_1g_pct": -1.38,
+   "prezzo": 3555.5,
+   "var_1g_pct": -1.32,
    "ampiezza": {
     "nome": "oro",
     "giorno": "2026-12-29",
@@ -40,7 +40,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": -1.51,
+    "movimento": -1.45,
     "da": [
      {
       "spinta": "dollaro",
@@ -63,10 +63,10 @@
       "punti": -0.02
      }
     ],
-    "non_spiegato": -1.13,
+    "non_spiegato": -1.06,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
-    "testo": "Oro -1,5% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
+    "testo": "Oro -1,4% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
    },
    "vento": {
     "punteggio": -0.16,
@@ -266,7 +266,7 @@
   },
   "GBPUSD": {
    "nome": "sterlina",
-   "prezzo": 1.2731,
+   "prezzo": 1.2732,
    "var_1g_pct": -0.31,
    "ampiezza": {
     "nome": "sterlina",
@@ -290,7 +290,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": -0.46,
+    "movimento": -0.45,
     "da": [
      {
       "spinta": "euro",
@@ -313,7 +313,7 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": 0.11,
+    "non_spiegato": 0.12,
     "quota_spiegata_di_solito": 0.75,
     "strano": false,
     "testo": "Sterlina -0,5% in 5 giorni: -0,6 dall'euro giù, +0,1 da altro."
@@ -333,7 +333,7 @@
   },
   "USDJPY": {
    "nome": "dollaro contro yen",
-   "prezzo": 162.74,
+   "prezzo": 162.73,
    "var_1g_pct": -0.01,
    "ampiezza": {
     "nome": "dollaro contro yen",
@@ -357,7 +357,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.66,
+    "movimento": 0.65,
     "da": [
      {
       "spinta": "differenza dei tassi",
@@ -380,7 +380,7 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.75,
+    "non_spiegato": 0.74,
     "quota_spiegata_di_solito": 0.15,
     "strano": false,
     "testo": "Dollaro contro yen +0,7% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (15%), si muove per conto suo."
@@ -918,23 +918,31 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 105,
+  "titoli_letti": 124,
   "temi": [
    {
     "tema": "guerra",
-    "titoli": 22,
-    "quota_pct": 21,
+    "titoli": 21,
+    "quota_pct": 17,
     "quota_solita_pct": 8,
     "in_accelerazione": true,
-    "esempio": "Sherritt shares nearly double after US strikes Cuba - Mining.com"
+    "esempio": "Gold hold below $3,600, silver loses nearly 2% as USD strengthens following strikes on Cuba – Kitco PM Report - Kitco"
    },
    {
     "tema": "Fed severa",
-    "titoli": 1,
-    "quota_pct": 1,
+    "titoli": 2,
+    "quota_pct": 2,
     "quota_solita_pct": 5,
     "in_accelerazione": false,
     "esempio": "Gold slides to one-month low as hawkish Fed outlook weighs - FXStreet"
+   },
+   {
+    "tema": "debito USA",
+    "titoli": 2,
+    "quota_pct": 2,
+    "quota_solita_pct": 0,
+    "in_accelerazione": false,
+    "esempio": "Morning briefing: The US treasury yields have risen well contrary - FXStreet"
    },
    {
     "tema": "banche centrali e oro",
@@ -943,14 +951,6 @@
     "quota_solita_pct": 0,
     "in_accelerazione": false,
     "esempio": "Gold reserves by country: Top 20 countries with the most gold in 2026 - Equiti Global"
-   },
-   {
-    "tema": "debito USA",
-    "titoli": 1,
-    "quota_pct": 1,
-    "quota_solita_pct": 0,
-    "in_accelerazione": false,
-    "esempio": "Morning briefing: The US treasury yields have risen well contrary - FXStreet"
    }
   ],
   "giorni_di_confronto": 6
@@ -1062,11 +1062,11 @@
    },
    {
     "voce": "Oro: future contro spot",
-    "valore": 3553.2,
+    "valore": 3555.5,
     "fonte": "CNBC, Comex",
-    "secondo_valore": 3541.62,
+    "secondo_valore": 3543.97,
     "seconda_fonte": "CNBC, spot",
-    "differenza": 0.327,
+    "differenza": 0.325,
     "unita": "%",
     "ok": true,
     "nota": "il future vale un po' di più dello spot: è normale"
@@ -1084,22 +1084,22 @@
    },
    {
     "voce": "Sterlina-dollaro",
-    "valore": 1.2731,
+    "valore": 1.2732,
     "fonte": "CNBC",
     "secondo_valore": 1.2782,
     "seconda_fonte": "BCE, fixing delle 14:15",
-    "differenza": -0.398,
+    "differenza": -0.39,
     "unita": "%",
     "ok": true,
     "nota": "orari diversi nella stessa giornata"
    },
    {
     "voce": "Dollaro-yen",
-    "valore": 162.74,
+    "valore": 162.73,
     "fonte": "CNBC",
     "secondo_valore": 162.793,
     "seconda_fonte": "BCE, fixing delle 14:15",
-    "differenza": -0.033,
+    "differenza": -0.039,
     "unita": "%",
     "ok": true,
     "nota": "orari diversi nella stessa giornata"
@@ -1212,9 +1212,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-29T21:32:05Z"
+   "letta": "2026-12-29T21:46:29Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 0.8
+ "secondi": 0.9
 }
