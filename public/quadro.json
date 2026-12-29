@@ -1,23 +1,15 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-29T22:46:32Z",
+ "timestamp_utc": "2026-12-29T23:02:26Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
- "sintesi": "Nelle ultime 24 ore: oro -1,4%. Fed del 27/1/27: rialzo all'86%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale.",
- "cambiato": [
-  {
-   "cosa": "oro",
-   "variazione": -1.41,
-   "unita": "%",
-   "peso": 1.2,
-   "testo": "Oro -1,4%"
-  }
- ],
+ "sintesi": "Fed del 27/1/27: rialzo all'86%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale.",
+ "cambiato": [],
  "mercati": {
   "XAUUSD": {
    "nome": "oro",
-   "prezzo": 3556.2,
-   "var_1g_pct": -1.3,
+   "prezzo": 3564.2,
+   "var_1g_pct": 0.0,
    "ampiezza": {
     "nome": "oro",
     "giorno": "2026-12-30",
@@ -63,7 +55,7 @@
       "punti": -0.01
      }
     ],
-    "non_spiegato": -1.24,
+    "non_spiegato": -1.25,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
     "testo": "Oro -1,8% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
@@ -205,8 +197,8 @@
   },
   "EURUSD": {
    "nome": "euro",
-   "prezzo": 1.0626,
-   "var_1g_pct": 0.02,
+   "prezzo": 1.0627,
+   "var_1g_pct": 0.03,
    "ampiezza": {
     "nome": "euro",
     "giorno": "2026-12-30",
@@ -229,7 +221,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": -0.44,
+    "movimento": -0.43,
     "da": [
      {
       "spinta": "oro",
@@ -252,7 +244,7 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": -0.34,
+    "non_spiegato": -0.33,
     "quota_spiegata_di_solito": 0.18,
     "strano": false,
     "testo": "Euro -0,4% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (18%), si muove per conto suo."
@@ -272,8 +264,8 @@
   },
   "GBPUSD": {
    "nome": "sterlina",
-   "prezzo": 1.2731,
-   "var_1g_pct": 0.04,
+   "prezzo": 1.2729,
+   "var_1g_pct": 0.02,
    "ampiezza": {
     "nome": "sterlina",
     "giorno": "2026-12-30",
@@ -290,18 +282,18 @@
     ],
     "solita_pct": 0.57,
     "livello": "normale",
-    "fatta_finora_pct": 0.06,
+    "fatta_finora_pct": 0.08,
     "eventi": [],
-    "testo": "Sterlina: attesi circa 69 pip fra massimo e minimo (0,55%), 8 volte su 10 fra 43 e 112; normale; già fatto 0,06%."
+    "testo": "Sterlina: attesi circa 69 pip fra massimo e minimo (0,55%), 8 volte su 10 fra 43 e 112; normale; già fatto 0,08%."
    },
    "perche": {
     "giorni": 5,
-    "movimento": -0.15,
+    "movimento": -0.16,
     "da": [
      {
       "spinta": "euro",
       "su": false,
-      "punti": -0.39
+      "punti": -0.38
      },
      {
       "spinta": "borse",
@@ -319,10 +311,10 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.24,
+    "non_spiegato": 0.21,
     "quota_spiegata_di_solito": 0.76,
     "strano": false,
-    "testo": "Sterlina -0,1% in 5 giorni: -0,4 dall'euro giù, +0,2 da altro."
+    "testo": "Sterlina -0,2% in 5 giorni: -0,4 dall'euro giù, +0,2 da altro."
    },
    "vento": {
     "punteggio": -0.36,
@@ -339,7 +331,7 @@
   },
   "USDJPY": {
    "nome": "dollaro contro yen",
-   "prezzo": 162.73,
+   "prezzo": 162.72,
    "var_1g_pct": -0.02,
    "ampiezza": {
     "nome": "dollaro contro yen",
@@ -363,7 +355,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.55,
+    "movimento": 0.54,
     "da": [
      {
       "spinta": "differenza dei tassi",
@@ -386,7 +378,7 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.58,
+    "non_spiegato": 0.57,
     "quota_spiegata_di_solito": 0.15,
     "strano": false,
     "testo": "Dollaro contro yen +0,5% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (15%), si muove per conto suo."
@@ -500,9 +492,9 @@
    {
     "riunione": "2027-06-09",
     "future": {
-     "tasso_atteso": 4.723,
-     "mossa_pb": 9,
-     "chance_mossa_pct": 37,
+     "tasso_atteso": 4.73,
+     "mossa_pb": 10,
+     "chance_mossa_pct": 40,
      "verso": "rialzo"
     },
     "polymarket": {
@@ -515,17 +507,17 @@
     "riunione": "2027-07-28",
     "future": {
      "tasso_atteso": 4.76,
-     "mossa_pb": 4,
-     "chance_mossa_pct": 15,
+     "mossa_pb": 3,
+     "chance_mossa_pct": 12,
      "verso": "rialzo"
     }
    },
    {
     "riunione": "2027-09-15",
     "future": {
-     "tasso_atteso": 4.77,
-     "mossa_pb": 1,
-     "chance_mossa_pct": 4,
+     "tasso_atteso": 4.76,
+     "mossa_pb": 0,
+     "chance_mossa_pct": 0,
      "verso": "ferma"
     }
    }
@@ -542,10 +534,10 @@
   },
   "fine_strada": {
    "riunione": "2027-09-15",
-   "tasso_atteso": 4.77,
+   "tasso_atteso": 4.76,
    "mosse_da_25": 2.5
   },
-  "testo": "Prossima Fed il 27/1: rialzo dato all'86% (future 84%, scommesse 89%); entro il 15/9/27 il mercato vede il tasso al 4,77%."
+  "testo": "Prossima Fed il 27/1: rialzo dato all'86% (future 84%, scommesse 89%); entro il 15/9/27 il mercato vede il tasso al 4,76%."
  },
  "altre_banche": {
   "scommesse": {
@@ -935,20 +927,20 @@
     "esempio": "Sherritt shares nearly double after US strikes Cuba - Mining.com"
    },
    {
+    "tema": "debito USA",
+    "titoli": 4,
+    "quota_pct": 3,
+    "quota_solita_pct": 0,
+    "in_accelerazione": false,
+    "esempio": "Morning briefing: The US treasury yields have risen well contrary - FXStreet"
+   },
+   {
     "tema": "Fed severa",
-    "titoli": 3,
+    "titoli": 2,
     "quota_pct": 2,
     "quota_solita_pct": 5,
     "in_accelerazione": false,
     "esempio": "Gold slides to one-month low as hawkish Fed outlook weighs - FXStreet"
-   },
-   {
-    "tema": "debito USA",
-    "titoli": 3,
-    "quota_pct": 2,
-    "quota_solita_pct": 0,
-    "in_accelerazione": false,
-    "esempio": "Morning briefing: The US treasury yields have risen well contrary - FXStreet"
    },
    {
     "tema": "banche centrali e oro",
@@ -986,31 +978,31 @@
   "righe": [
    {
     "voce": "Tasso USA a 2 anni",
-    "valore": 4.865,
+    "valore": 4.864,
     "fonte": "CNBC",
     "secondo_valore": 4.855,
     "seconda_fonte": "FRED",
-    "differenza": 0.01,
+    "differenza": 0.009,
     "unita": "punti",
     "ok": true
    },
    {
     "voce": "Tasso USA a 10 anni",
-    "valore": 5.036,
+    "valore": 5.064,
     "fonte": "CNBC",
     "secondo_valore": 5.04,
     "seconda_fonte": "FRED",
-    "differenza": -0.004,
+    "differenza": 0.024,
     "unita": "punti",
     "ok": true
    },
    {
     "voce": "Tasso reale a 10 anni",
-    "valore": 2.849,
+    "valore": 2.884,
     "fonte": "CNBC",
-    "secondo_valore": 2.858,
+    "secondo_valore": 2.87,
     "seconda_fonte": "FRED",
-    "differenza": -0.009,
+    "differenza": 0.014,
     "unita": "punti",
     "ok": true
    },
@@ -1076,11 +1068,11 @@
    },
    {
     "voce": "Oro: future contro spot",
-    "valore": 3556.2,
+    "valore": 3564.2,
     "fonte": "CNBC, Comex",
-    "secondo_valore": 3542.77,
+    "secondo_valore": 3545.95,
     "seconda_fonte": "CNBC, spot",
-    "differenza": 0.379,
+    "differenza": 0.515,
     "unita": "%",
     "ok": true,
     "nota": "il future vale un po' di più dello spot: è normale"
@@ -1120,11 +1112,11 @@
    },
    {
     "voce": "Tasso Giappone a 2 anni",
-    "valore": 1.899,
+    "valore": 1.919,
     "fonte": "CNBC",
     "secondo_valore": 1.892,
     "seconda_fonte": "Ministero delle finanze",
-    "differenza": 0.007,
+    "differenza": 0.027,
     "unita": "punti",
     "ok": true
    },
@@ -1226,7 +1218,7 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-29T22:46:32Z"
+   "letta": "2026-12-29T23:02:26Z"
   }
  ],
  "pezzi_guasti": [],
