@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-29T22:32:08Z",
+ "timestamp_utc": "2026-12-29T22:46:32Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
  "sintesi": "Nelle ultime 24 ore: oro -1,4%. Fed del 27/1/27: rialzo all'86%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale.",
@@ -63,7 +63,7 @@
       "punti": -0.01
      }
     ],
-    "non_spiegato": -1.25,
+    "non_spiegato": -1.24,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
     "testo": "Oro -1,8% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
@@ -223,9 +223,9 @@
     ],
     "solita_pct": 0.56,
     "livello": "normale",
-    "fatta_finora_pct": 0.01,
+    "fatta_finora_pct": 0.02,
     "eventi": [],
-    "testo": "Euro: attesi circa 61 pip fra massimo e minimo (0,57%), 8 volte su 10 fra 37 e 95; normale; già fatto 0,01%."
+    "testo": "Euro: attesi circa 61 pip fra massimo e minimo (0,57%), 8 volte su 10 fra 37 e 95; normale; già fatto 0,02%."
    },
    "perche": {
     "giorni": 5,
@@ -272,8 +272,8 @@
   },
   "GBPUSD": {
    "nome": "sterlina",
-   "prezzo": 1.2735,
-   "var_1g_pct": 0.07,
+   "prezzo": 1.2731,
+   "var_1g_pct": 0.04,
    "ampiezza": {
     "nome": "sterlina",
     "giorno": "2026-12-30",
@@ -296,7 +296,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": -0.12,
+    "movimento": -0.15,
     "da": [
      {
       "spinta": "euro",
@@ -319,10 +319,10 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.27,
+    "non_spiegato": 0.24,
     "quota_spiegata_di_solito": 0.76,
     "strano": false,
-    "testo": "Sterlina -0,1% in 5 giorni: -0,4 dall'euro giù, +0,3 da altro."
+    "testo": "Sterlina -0,1% in 5 giorni: -0,4 dall'euro giù, +0,2 da altro."
    },
    "vento": {
     "punteggio": -0.36,
@@ -339,7 +339,7 @@
   },
   "USDJPY": {
    "nome": "dollaro contro yen",
-   "prezzo": 162.72,
+   "prezzo": 162.73,
    "var_1g_pct": -0.02,
    "ampiezza": {
     "nome": "dollaro contro yen",
@@ -363,7 +363,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.54,
+    "movimento": 0.55,
     "da": [
      {
       "spinta": "differenza dei tassi",
@@ -386,7 +386,7 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.57,
+    "non_spiegato": 0.58,
     "quota_spiegata_di_solito": 0.15,
     "strano": false,
     "testo": "Dollaro contro yen +0,5% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (15%), si muove per conto suo."
@@ -924,23 +924,31 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 106,
+  "titoli_letti": 124,
   "temi": [
    {
     "tema": "guerra",
     "titoli": 20,
-    "quota_pct": 19,
+    "quota_pct": 16,
     "quota_solita_pct": 8,
     "in_accelerazione": true,
     "esempio": "Sherritt shares nearly double after US strikes Cuba - Mining.com"
    },
    {
     "tema": "Fed severa",
-    "titoli": 1,
-    "quota_pct": 1,
+    "titoli": 3,
+    "quota_pct": 2,
     "quota_solita_pct": 5,
     "in_accelerazione": false,
     "esempio": "Gold slides to one-month low as hawkish Fed outlook weighs - FXStreet"
+   },
+   {
+    "tema": "debito USA",
+    "titoli": 3,
+    "quota_pct": 2,
+    "quota_solita_pct": 0,
+    "in_accelerazione": false,
+    "esempio": "Morning briefing: The US treasury yields have risen well contrary - FXStreet"
    },
    {
     "tema": "banche centrali e oro",
@@ -949,14 +957,6 @@
     "quota_solita_pct": 0,
     "in_accelerazione": false,
     "esempio": "Gold reserves by country: Top 20 countries with the most gold in 2026 - Equiti Global"
-   },
-   {
-    "tema": "debito USA",
-    "titoli": 1,
-    "quota_pct": 1,
-    "quota_solita_pct": 0,
-    "in_accelerazione": false,
-    "esempio": "Morning briefing: The US treasury yields have risen well contrary - FXStreet"
    },
    {
     "tema": "petrolio",
@@ -1226,9 +1226,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-29T22:32:08Z"
+   "letta": "2026-12-29T22:46:32Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 0.7
+ "secondi": 0.8
 }
