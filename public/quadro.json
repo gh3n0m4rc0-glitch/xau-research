@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-29T03:42:06Z",
+ "timestamp_utc": "2026-12-29T03:46:37Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
  "sintesi": "Fed del 27/1/27: rialzo all'86%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, il resto normale.",
@@ -8,8 +8,8 @@
  "mercati": {
   "XAUUSD": {
    "nome": "oro",
-   "prezzo": 3617.0,
-   "var_1g_pct": 0.39,
+   "prezzo": 3614.5,
+   "var_1g_pct": 0.32,
    "ampiezza": {
     "nome": "oro",
     "giorno": "2026-12-29",
@@ -32,7 +32,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.27,
+    "movimento": 0.2,
     "da": [
      {
       "spinta": "paura in borsa",
@@ -42,7 +42,7 @@
      {
       "spinta": "dollaro",
       "su": true,
-      "punti": -0.44
+      "punti": -0.43
      },
      {
       "spinta": "inflazione attesa",
@@ -55,10 +55,10 @@
       "punti": -0.02
      }
     ],
-    "non_spiegato": 0.24,
+    "non_spiegato": 0.16,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
-    "testo": "Oro +0,3% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
+    "testo": "Oro +0,2% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
    },
    "vento": {
     "punteggio": -0.11,
@@ -260,8 +260,8 @@
   },
   "GBPUSD": {
    "nome": "sterlina",
-   "prezzo": 1.2766,
-   "var_1g_pct": -0.04,
+   "prezzo": 1.2769,
+   "var_1g_pct": -0.02,
    "ampiezza": {
     "nome": "sterlina",
     "giorno": "2026-12-29",
@@ -284,7 +284,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": -0.19,
+    "movimento": -0.16,
     "da": [
      {
       "spinta": "euro",
@@ -307,10 +307,10 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": 0.03,
+    "non_spiegato": 0.06,
     "quota_spiegata_di_solito": 0.75,
     "strano": false,
-    "testo": "Sterlina -0,2% in 5 giorni: -0,3 dall'euro giù, +0,0 da altro."
+    "testo": "Sterlina -0,2% in 5 giorni: -0,3 dall'euro giù, +0,1 da altro."
    },
    "vento": {
     "punteggio": -0.42,
@@ -327,8 +327,8 @@
   },
   "USDJPY": {
    "nome": "dollaro contro yen",
-   "prezzo": 162.75,
-   "var_1g_pct": 0.0,
+   "prezzo": 162.71,
+   "var_1g_pct": -0.02,
    "ampiezza": {
     "nome": "dollaro contro yen",
     "giorno": "2026-12-29",
@@ -351,7 +351,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.67,
+    "movimento": 0.64,
     "da": [
      {
       "spinta": "paura in borsa",
@@ -374,10 +374,10 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.71,
+    "non_spiegato": 0.68,
     "quota_spiegata_di_solito": 0.15,
     "strano": false,
-    "testo": "Dollaro contro yen +0,7% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (15%), si muove per conto suo."
+    "testo": "Dollaro contro yen +0,6% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (15%), si muove per conto suo."
    },
    "vento": {
     "punteggio": 0.41,
@@ -929,22 +929,22 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 119,
+  "titoli_letti": 118,
   "temi": [
    {
     "tema": "guerra",
-    "titoli": 27,
-    "quota_pct": 23,
+    "titoli": 26,
+    "quota_pct": 22,
     "quota_solita_pct": 8,
     "in_accelerazione": true,
     "esempio": "Gold falls below $3,590, silver sheds over 2% as U.S. dollar strengthens following strikes on Cuba – Kitco AM Report - Kitco"
    },
    {
     "tema": "Fed severa",
-    "titoli": 10,
-    "quota_pct": 8,
+    "titoli": 11,
+    "quota_pct": 9,
     "quota_solita_pct": 5,
-    "in_accelerazione": false,
+    "in_accelerazione": true,
     "esempio": "Gold tumbles below $3,600 as Fed bets point to more hikes - FXStreet"
    },
    {
@@ -1089,11 +1089,11 @@
    },
    {
     "voce": "Oro: future contro spot",
-    "valore": 3617.0,
+    "valore": 3614.5,
     "fonte": "CNBC, Comex",
-    "secondo_valore": 3607.72,
+    "secondo_valore": 3611.68,
     "seconda_fonte": "CNBC, spot",
-    "differenza": 0.257,
+    "differenza": 0.078,
     "unita": "%",
     "ok": true,
     "nota": "il future vale un po' di più dello spot: è normale"
@@ -1243,5 +1243,5 @@
   }
  ],
  "pezzi_guasti": [],
- "secondi": 20.6
+ "secondi": 0.7
 }
