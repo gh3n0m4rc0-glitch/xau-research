@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-29T22:16:41Z",
+ "timestamp_utc": "2026-12-29T22:32:08Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
  "sintesi": "Nelle ultime 24 ore: oro -1,4%. Fed del 27/1/27: rialzo all'86%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale.",
@@ -45,7 +45,7 @@
      {
       "spinta": "dollaro",
       "su": true,
-      "punti": -0.53
+      "punti": -0.51
      },
      {
       "spinta": "paura in borsa",
@@ -63,7 +63,7 @@
       "punti": -0.01
      }
     ],
-    "non_spiegato": -1.23,
+    "non_spiegato": -1.25,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
     "testo": "Oro -1,8% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
@@ -205,8 +205,8 @@
   },
   "EURUSD": {
    "nome": "euro",
-   "prezzo": 1.0623,
-   "var_1g_pct": -0.01,
+   "prezzo": 1.0626,
+   "var_1g_pct": 0.02,
    "ampiezza": {
     "nome": "euro",
     "giorno": "2026-12-30",
@@ -223,13 +223,13 @@
     ],
     "solita_pct": 0.56,
     "livello": "normale",
-    "fatta_finora_pct": null,
+    "fatta_finora_pct": 0.01,
     "eventi": [],
-    "testo": "Euro: attesi circa 61 pip fra massimo e minimo (0,57%), 8 volte su 10 fra 37 e 95; normale."
+    "testo": "Euro: attesi circa 61 pip fra massimo e minimo (0,57%), 8 volte su 10 fra 37 e 95; normale; già fatto 0,01%."
    },
    "perche": {
     "giorni": 5,
-    "movimento": -0.47,
+    "movimento": -0.44,
     "da": [
      {
       "spinta": "oro",
@@ -252,10 +252,10 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": -0.37,
+    "non_spiegato": -0.34,
     "quota_spiegata_di_solito": 0.18,
     "strano": false,
-    "testo": "Euro -0,5% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (18%), si muove per conto suo."
+    "testo": "Euro -0,4% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (18%), si muove per conto suo."
    },
    "vento": {
     "punteggio": 0.1,
@@ -272,8 +272,8 @@
   },
   "GBPUSD": {
    "nome": "sterlina",
-   "prezzo": 1.2737,
-   "var_1g_pct": 0.09,
+   "prezzo": 1.2735,
+   "var_1g_pct": 0.07,
    "ampiezza": {
     "nome": "sterlina",
     "giorno": "2026-12-30",
@@ -290,18 +290,18 @@
     ],
     "solita_pct": 0.57,
     "livello": "normale",
-    "fatta_finora_pct": 0.05,
+    "fatta_finora_pct": 0.06,
     "eventi": [],
-    "testo": "Sterlina: attesi circa 69 pip fra massimo e minimo (0,55%), 8 volte su 10 fra 43 e 112; normale; già fatto 0,05%."
+    "testo": "Sterlina: attesi circa 69 pip fra massimo e minimo (0,55%), 8 volte su 10 fra 43 e 112; normale; già fatto 0,06%."
    },
    "perche": {
     "giorni": 5,
-    "movimento": -0.1,
+    "movimento": -0.12,
     "da": [
      {
       "spinta": "euro",
       "su": false,
-      "punti": -0.42
+      "punti": -0.39
      },
      {
       "spinta": "borse",
@@ -319,7 +319,7 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.31,
+    "non_spiegato": 0.27,
     "quota_spiegata_di_solito": 0.76,
     "strano": false,
     "testo": "Sterlina -0,1% in 5 giorni: -0,4 dall'euro giù, +0,3 da altro."
@@ -339,8 +339,8 @@
   },
   "USDJPY": {
    "nome": "dollaro contro yen",
-   "prezzo": 162.71,
-   "var_1g_pct": -0.03,
+   "prezzo": 162.72,
+   "var_1g_pct": -0.02,
    "ampiezza": {
     "nome": "dollaro contro yen",
     "giorno": "2026-12-30",
@@ -924,28 +924,20 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 125,
+  "titoli_letti": 106,
   "temi": [
    {
     "tema": "guerra",
-    "titoli": 19,
-    "quota_pct": 15,
+    "titoli": 20,
+    "quota_pct": 19,
     "quota_solita_pct": 8,
     "in_accelerazione": true,
     "esempio": "Sherritt shares nearly double after US strikes Cuba - Mining.com"
    },
    {
-    "tema": "debito USA",
-    "titoli": 3,
-    "quota_pct": 2,
-    "quota_solita_pct": 0,
-    "in_accelerazione": false,
-    "esempio": "Morning briefing: The US treasury yields have risen well contrary - FXStreet"
-   },
-   {
     "tema": "Fed severa",
-    "titoli": 2,
-    "quota_pct": 2,
+    "titoli": 1,
+    "quota_pct": 1,
     "quota_solita_pct": 5,
     "in_accelerazione": false,
     "esempio": "Gold slides to one-month low as hawkish Fed outlook weighs - FXStreet"
@@ -957,6 +949,14 @@
     "quota_solita_pct": 0,
     "in_accelerazione": false,
     "esempio": "Gold reserves by country: Top 20 countries with the most gold in 2026 - Equiti Global"
+   },
+   {
+    "tema": "debito USA",
+    "titoli": 1,
+    "quota_pct": 1,
+    "quota_solita_pct": 0,
+    "in_accelerazione": false,
+    "esempio": "Morning briefing: The US treasury yields have risen well contrary - FXStreet"
    },
    {
     "tema": "petrolio",
@@ -1226,9 +1226,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-29T22:16:41Z"
+   "letta": "2026-12-29T22:32:08Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 49.6
+ "secondi": 0.7
 }
