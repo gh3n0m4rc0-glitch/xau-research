@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-30T04:31:53Z",
+ "timestamp_utc": "2026-12-30T04:46:32Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
  "sintesi": "Nelle ultime 24 ore: oro -1,9%; scommesse: \"US x Cuba effective ceasefire continues through January 15, 2027?\" +9 punti, ora 66%; petrolio -3,0%. Fed del 27/1/27: rialzo all'86%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale.",
@@ -30,8 +30,8 @@
  "mercati": {
   "XAUUSD": {
    "nome": "oro",
-   "prezzo": 3559.1,
-   "var_1g_pct": -0.14,
+   "prezzo": 3558.8,
+   "var_1g_pct": -0.15,
    "ampiezza": {
     "nome": "oro",
     "giorno": "2026-12-30",
@@ -54,12 +54,12 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": -1.66,
+    "movimento": -1.67,
     "da": [
      {
       "spinta": "dollaro",
       "su": true,
-      "punti": -0.55
+      "punti": -0.53
      },
      {
       "spinta": "paura in borsa",
@@ -69,7 +69,7 @@
      {
       "spinta": "tassi reali",
       "su": true,
-      "punti": -0.02
+      "punti": -0.03
      },
      {
       "spinta": "inflazione attesa",
@@ -77,22 +77,21 @@
       "punti": -0.02
      }
     ],
-    "non_spiegato": -1.1,
+    "non_spiegato": -1.13,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
     "testo": "Oro -1,7% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
    },
    "vento": {
-    "punteggio": 0.03,
+    "punteggio": 0.02,
     "verso": 0,
     "a_favore": [
-     "inflazione attesa",
      "tensioni di guerra"
     ],
     "contro": [
      "dollaro"
     ],
-    "testo": "Vento misto. Aiuta: inflazione attesa, tensioni di guerra. Frena: dollaro."
+    "testo": "Vento misto. Aiuta: tensioni di guerra. Frena: dollaro."
    },
    "puntini": []
   },
@@ -287,8 +286,8 @@
   },
   "GBPUSD": {
    "nome": "sterlina",
-   "prezzo": 1.2724,
-   "var_1g_pct": -0.02,
+   "prezzo": 1.2727,
+   "var_1g_pct": 0.01,
    "ampiezza": {
     "nome": "sterlina",
     "giorno": "2026-12-30",
@@ -311,7 +310,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": -0.2,
+    "movimento": -0.18,
     "da": [
      {
       "spinta": "euro",
@@ -334,7 +333,7 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.21,
+    "non_spiegato": 0.24,
     "quota_spiegata_di_solito": 0.76,
     "strano": false,
     "testo": "Sterlina -0,2% in 5 giorni: -0,4 dall'euro giù, +0,2 da altro."
@@ -354,8 +353,8 @@
   },
   "USDJPY": {
    "nome": "dollaro contro yen",
-   "prezzo": 162.65,
-   "var_1g_pct": -0.07,
+   "prezzo": 162.55,
+   "var_1g_pct": -0.13,
    "ampiezza": {
     "nome": "dollaro contro yen",
     "giorno": "2026-12-30",
@@ -372,13 +371,13 @@
     ],
     "solita_pct": 0.49,
     "livello": "più stretto del solito",
-    "fatta_finora_pct": 0.1,
+    "fatta_finora_pct": 0.17,
     "eventi": [],
-    "testo": "Dollaro contro yen: attesi circa 54 pip fra massimo e minimo (0,33%), 8 volte su 10 fra 32 e 91; più stretto del solito; già fatto 0,10%."
+    "testo": "Dollaro contro yen: attesi circa 54 pip fra massimo e minimo (0,33%), 8 volte su 10 fra 32 e 91; più stretto del solito; già fatto 0,17%."
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.5,
+    "movimento": 0.44,
     "da": [
      {
       "spinta": "differenza dei tassi",
@@ -401,10 +400,10 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.54,
+    "non_spiegato": 0.48,
     "quota_spiegata_di_solito": 0.15,
     "strano": false,
-    "testo": "Dollaro contro yen +0,5% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (15%), si muove per conto suo."
+    "testo": "Dollaro contro yen +0,4% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (15%), si muove per conto suo."
    },
    "vento": {
     "punteggio": 0.22,
@@ -943,8 +942,8 @@
   "temi": [
    {
     "tema": "guerra",
-    "titoli": 18,
-    "quota_pct": 15,
+    "titoli": 17,
+    "quota_pct": 14,
     "quota_solita_pct": 9,
     "in_accelerazione": false,
     "esempio": "Sherritt shares nearly double after US strikes Cuba - Mining.com"
@@ -1107,11 +1106,11 @@
    },
    {
     "voce": "Oro: future contro spot",
-    "valore": 3559.1,
+    "valore": 3558.8,
     "fonte": "CNBC, Comex",
-    "secondo_valore": 3548.92,
+    "secondo_valore": 3550.38,
     "seconda_fonte": "CNBC, spot",
-    "differenza": 0.287,
+    "differenza": 0.237,
     "unita": "%",
     "ok": true,
     "nota": "il future vale un po' di più dello spot: è normale"
@@ -1257,9 +1256,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-30T04:31:53Z"
+   "letta": "2026-12-30T04:46:32Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 1.0
+ "secondi": 0.9
 }
