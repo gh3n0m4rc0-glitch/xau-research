@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-30T08:16:25Z",
+ "timestamp_utc": "2026-12-30T08:31:41Z",
  "bias": -0.131,
  "confidence": 0.166,
  "regime": "moderatamente sfavorevole",
@@ -42,6 +42,8 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
+  "notizie banche centrali: 429 Client Error: Too Many Requests for url: https://news.go",
+  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -50,76 +52,76 @@
   "nota": "informazioni in prova: non cambiano il bias finche' non le confermi",
   "intraday": {
    "tasso_reale_10y": {
-    "ultimo": 2.891,
-    "ora": "2026-12-30T03:13:52.000-0500",
+    "ultimo": 2.892,
+    "ora": "2026-12-30T03:29:03.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": -0.2,
-    "var_4h": 0.7,
-    "var_24h": 0.7
+    "var_1h": -0.3,
+    "var_4h": 0.8,
+    "var_24h": 0.8
    },
    "tasso_10y": {
     "ultimo": 5.072,
-    "ora": "2026-12-30T03:15:36.000-0500",
+    "ora": "2026-12-30T03:30:34.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": -0.2,
+    "var_1h": -0.4,
     "var_4h": 0.4,
     "var_24h": 0.8
    },
    "tasso_2y": {
-    "ultimo": 4.866,
-    "ora": "2026-12-30T03:15:35.000-0500",
+    "ultimo": 4.864,
+    "ora": "2026-12-30T03:27:45.000-0500",
     "unita_variazioni": "pb",
     "var_1h": -0.4,
-    "var_4h": 0.2,
-    "var_24h": 0.2
+    "var_4h": 0.0,
+    "var_24h": 0.0
    },
    "dollaro_dxy": {
-    "ultimo": 106.844,
-    "ora": "2026-12-30T03:15:41.000-0500",
+    "ultimo": 106.911,
+    "ora": "2026-12-30T03:30:48.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.033,
-    "var_4h": 0.019,
-    "var_24h": 0.036
+    "var_1h": 0.118,
+    "var_4h": 0.081,
+    "var_24h": 0.098
    },
    "vix": {
-    "ultimo": 15.79,
-    "ora": "2026-12-30T03:15:31.000-0500",
+    "ultimo": 15.83,
+    "ora": "2026-12-30T03:30:46.000-0500",
     "unita_variazioni": "punti",
-    "var_1h": 0.24,
-    "var_4h": 0.24,
-    "var_24h": 0.24
+    "var_1h": 0.28,
+    "var_4h": 0.28,
+    "var_24h": 0.28
    },
    "oro_futures": {
-    "ultimo": 3575.5,
-    "ora": "2026-12-30T03:05:40.000-0500",
+    "ultimo": 3569.5,
+    "ora": "2026-12-30T03:20:33.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.059,
-    "var_4h": 0.472,
-    "var_24h": 0.317
+    "var_1h": -0.154,
+    "var_4h": 0.303,
+    "var_24h": 0.149
    },
    "argento": {
-    "ultimo": 41.63,
-    "ora": "2026-12-30T03:05:33.000-0500",
+    "ultimo": 41.405,
+    "ora": "2026-12-30T03:20:26.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.264,
-    "var_4h": 0.97,
-    "var_24h": 0.381
+    "var_1h": -0.636,
+    "var_4h": 0.424,
+    "var_24h": -0.162
    },
    "petrolio_wti": {
-    "ultimo": 78.08,
-    "ora": "2026-12-30T03:05:40.000-0500",
+    "ultimo": 77.94,
+    "ora": "2026-12-30T03:20:46.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.077,
-    "var_4h": -0.166,
-    "var_24h": -1.077
+    "var_1h": -0.09,
+    "var_4h": -0.345,
+    "var_24h": -1.254
    },
    "rame": {
-    "ultimo": 5.4935,
-    "ora": "2026-12-30T03:05:34.000-0500",
+    "ultimo": 5.486,
+    "ora": "2026-12-30T03:20:28.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.009,
-    "var_4h": 0.946,
-    "var_24h": 1.067
+    "var_1h": -0.055,
+    "var_4h": 0.809,
+    "var_24h": 0.929
    },
    "gld": {
     "ultimo": 324.24,
@@ -131,24 +133,24 @@
    },
    "usdcny": {
     "ultimo": 6.6622,
-    "ora": "2026-12-30T03:15:00.000-0500",
+    "ora": "2026-12-30T03:30:00.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.008,
+    "var_1h": -0.011,
     "var_4h": -0.026,
     "var_24h": -0.132
    },
-   "punteggio_4h": -0.075,
-   "punteggio_24h": -0.09,
-   "rapporto_oro_argento": 85.89
+   "punteggio_4h": -0.16,
+   "punteggio_24h": -0.141,
+   "rapporto_oro_argento": 86.21
   },
   "etf": {
-   "gld_tonnellate_stimate": 1026.4,
+   "gld_tonnellate_stimate": 1028.1,
    "data": "2026-12-30",
    "giorni_di_storico": 52,
    "nota": "stima: azioni in circolazione x prezzo GLD / prezzo oro",
-   "flusso_5g_t": -4.1,
-   "flusso_20g_t": 2.5,
-   "punteggio": 0.1
+   "flusso_5g_t": -2.4,
+   "flusso_20g_t": 4.2,
+   "punteggio": 0.166
   },
   "nowcast_inflazione": {
    "fonte": "Cleveland Fed",
@@ -305,53 +307,7 @@
    "flusso_z": 0.53,
    "punteggio_flusso": 0.339
   },
-  "banche_centrali": {
-   "titoli_45g": [
-    {
-     "titolo": "Central bank gold buying marches on in October | Post by Marissa Salim | Insights - World Gold Council",
-     "data": "2026-12-03"
-    },
-    {
-     "titolo": "China extends gold-buying streak to 25 months as central bank demand remains strong - Kitco",
-     "data": "2026-12-07"
-    },
-    {
-     "titolo": "World Gold Council survey finds 45% of central banks plan to increase gold reserves - Crypto Briefing",
-     "data": "2026-12-27"
-    },
-    {
-     "titolo": "World Gold Council: Global central bank gold buying momentum continued in October, with China emerging as the largest buyer. - Moomoo",
-     "data": "2026-12-17"
-    },
-    {
-     "titolo": "China Buys the Dips in Gold to Overtake France and Italy in Central Bank Reserves - BullionVault",
-     "data": "2026-12-07"
-    },
-    {
-     "titolo": "China’s Central Bank Buys Gold for 25th Straight Month in November - Yicai Global",
-     "data": "2026-12-08"
-    },
-    {
-     "titolo": "China Keeps Buying Gold – Could Its Reserves Eventually Rival America’s? - CoinWeek",
-     "data": "2026-12-08"
-    },
-    {
-     "titolo": "China’s net gold imports via Hong Kong fall 18% in November, but inventories remain strong - Kitco",
-     "data": "2026-12-29"
-    }
-   ],
-   "pboc_mesi_di_acquisti": 25,
-   "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
-   "nota": "regime di fondo, mensile: informativo"
-  },
-  "geopolitica": {
-   "intensita_24h": 4.2883,
-   "media_30g": 2.7534,
-   "z": 2.06,
-   "allarme": true,
-   "punteggio": 0.773
-  },
-  "sintesi": "picco di notizie di conflitto"
+  "sintesi": "nessun segnale extra forte"
  },
  "terminale": {
   "peso_nel_bias": 0,
@@ -694,6 +650,6 @@
  },
  "news_giudicate": false,
  "fonti_mancanti_testo": "",
- "extra_sintesi": "Terminale: oro ribassista 20/100 | picco di notizie di conflitto",
+ "extra_sintesi": "Terminale: oro ribassista 20/100 | nessun segnale extra forte",
  "ultimo_dato": ""
 }
