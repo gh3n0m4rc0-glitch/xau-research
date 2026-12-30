@@ -1,13 +1,13 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-30T00:32:10Z",
+ "timestamp_utc": "2026-12-30T00:46:37Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
  "sintesi": "Nelle ultime 24 ore: oro -1,9%. Fed del 27/1/27: rialzo all'86%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale.",
  "cambiato": [
   {
    "cosa": "oro",
-   "variazione": -1.93,
+   "variazione": -1.9,
    "unita": "%",
    "peso": 1.6,
    "testo": "Oro -1,9%"
@@ -16,8 +16,8 @@
  "mercati": {
   "XAUUSD": {
    "nome": "oro",
-   "prezzo": 3555.2,
-   "var_1g_pct": -0.25,
+   "prezzo": 3556.4,
+   "var_1g_pct": -0.22,
    "ampiezza": {
     "nome": "oro",
     "giorno": "2026-12-30",
@@ -40,7 +40,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": -1.77,
+    "movimento": -1.73,
     "da": [
      {
       "spinta": "dollaro",
@@ -60,13 +60,13 @@
      {
       "spinta": "inflazione attesa",
       "su": true,
-      "punti": -0.02
+      "punti": -0.01
      }
     ],
-    "non_spiegato": -1.28,
+    "non_spiegato": -1.24,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
-    "testo": "Oro -1,8% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
+    "testo": "Oro -1,7% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
    },
    "vento": {
     "punteggio": 0.03,
@@ -183,7 +183,7 @@
      {
       "spinta": "tassi USA a 2 anni",
       "su": false,
-      "punti": -0.01
+      "punti": -0.0
      }
     ],
     "non_spiegato": 0.79,
@@ -223,9 +223,9 @@
     ],
     "solita_pct": 0.56,
     "livello": "normale",
-    "fatta_finora_pct": 0.04,
+    "fatta_finora_pct": 0.05,
     "eventi": [],
-    "testo": "Euro: attesi circa 61 pip fra massimo e minimo (0,57%), 8 volte su 10 fra 37 e 95; normale; già fatto 0,04%."
+    "testo": "Euro: attesi circa 61 pip fra massimo e minimo (0,57%), 8 volte su 10 fra 37 e 95; normale; già fatto 0,05%."
    },
    "perche": {
     "giorni": 5,
@@ -234,7 +234,7 @@
      {
       "spinta": "oro",
       "su": false,
-      "punti": -0.09
+      "punti": -0.08
      },
      {
       "spinta": "differenza dei tassi",
@@ -258,7 +258,7 @@
     "testo": "Euro -0,4% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (18%), si muove per conto suo."
    },
    "vento": {
-    "punteggio": 0.14,
+    "punteggio": 0.13,
     "verso": 0,
     "a_favore": [
      "stress finanziario"
@@ -272,8 +272,8 @@
   },
   "GBPUSD": {
    "nome": "sterlina",
-   "prezzo": 1.2732,
-   "var_1g_pct": 0.05,
+   "prezzo": 1.2729,
+   "var_1g_pct": 0.02,
    "ampiezza": {
     "nome": "sterlina",
     "giorno": "2026-12-30",
@@ -296,7 +296,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": -0.14,
+    "movimento": -0.16,
     "da": [
      {
       "spinta": "euro",
@@ -319,13 +319,13 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.22,
+    "non_spiegato": 0.2,
     "quota_spiegata_di_solito": 0.76,
     "strano": false,
-    "testo": "Sterlina -0,1% in 5 giorni: -0,4 dall'euro giù, +0,2 da altro."
+    "testo": "Sterlina -0,2% in 5 giorni: -0,4 dall'euro giù, +0,2 da altro."
    },
    "vento": {
-    "punteggio": -0.32,
+    "punteggio": -0.33,
     "verso": 0,
     "a_favore": [
      "stress finanziario"
@@ -392,7 +392,7 @@
     "testo": "Dollaro contro yen +0,6% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (15%), si muove per conto suo."
    },
    "vento": {
-    "punteggio": 0.22,
+    "punteggio": 0.23,
     "verso": 0,
     "a_favore": [
      "stress finanziario"
@@ -560,8 +560,8 @@
    ]
   },
   "differenza_tassi_2a_pb": {
-   "USA-Germania": 177,
-   "USA-Regno Unito": 17,
+   "USA-Germania": 178,
+   "USA-Regno Unito": 18,
    "USA-Giappone": 294
   },
   "ultime": {
@@ -924,15 +924,23 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 105,
+  "titoli_letti": 120,
   "temi": [
    {
     "tema": "guerra",
-    "titoli": 20,
-    "quota_pct": 19,
+    "titoli": 21,
+    "quota_pct": 18,
     "quota_solita_pct": 9,
     "in_accelerazione": true,
     "esempio": "Sherritt shares nearly double after US strikes Cuba - Mining.com"
+   },
+   {
+    "tema": "debito USA",
+    "titoli": 4,
+    "quota_pct": 3,
+    "quota_solita_pct": 1,
+    "in_accelerazione": false,
+    "esempio": "Gold falls toward $3,540, silver surrenders gains as U.S. dollar strengthens, Treasury yields climb – Kitco PM Report - Kitco"
    },
    {
     "tema": "Fed severa",
@@ -943,12 +951,20 @@
     "esempio": "Gold slides to one-month low as hawkish Fed outlook weighs - FXStreet"
    },
    {
-    "tema": "debito USA",
+    "tema": "inflazione",
+    "titoli": 2,
+    "quota_pct": 2,
+    "quota_solita_pct": 5,
+    "in_accelerazione": false,
+    "esempio": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk - Bloomberg"
+   },
+   {
+    "tema": "petrolio",
     "titoli": 2,
     "quota_pct": 2,
     "quota_solita_pct": 1,
     "in_accelerazione": false,
-    "esempio": "Morning briefing: The US treasury yields have risen well contrary - FXStreet"
+    "esempio": "Canadian Dollar slips amid falling Oil prices and Fed-BoC policy divergence - FXStreet"
    },
    {
     "tema": "banche centrali e oro",
@@ -957,14 +973,6 @@
     "quota_solita_pct": 0,
     "in_accelerazione": false,
     "esempio": "Gold reserves by country: Top 20 countries with the most gold in 2026 - Equiti Global"
-   },
-   {
-    "tema": "petrolio",
-    "titoli": 1,
-    "quota_pct": 1,
-    "quota_solita_pct": 1,
-    "in_accelerazione": false,
-    "esempio": "Canadian Dollar slips amid falling Oil prices and Fed-BoC policy divergence - FXStreet"
    }
   ],
   "giorni_di_confronto": 7
@@ -1076,11 +1084,11 @@
    },
    {
     "voce": "Oro: future contro spot",
-    "valore": 3555.2,
+    "valore": 3556.4,
     "fonte": "CNBC, Comex",
-    "secondo_valore": 3544.29,
+    "secondo_valore": 3544.69,
     "seconda_fonte": "CNBC, spot",
-    "differenza": 0.308,
+    "differenza": 0.33,
     "unita": "%",
     "ok": true,
     "nota": "il future vale un po' di più dello spot: è normale"
@@ -1226,9 +1234,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-30T00:32:10Z"
+   "letta": "2026-12-30T00:46:37Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 1.2
+ "secondi": 0.9
 }
