@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-30T18:46:14Z",
+ "timestamp_utc": "2026-12-30T19:01:53Z",
  "bias": -0.127,
  "confidence": 0.162,
  "regime": "moderatamente sfavorevole",
@@ -19,17 +19,7 @@
  "halt_reason": "",
  "data_age_days": 1,
  "pre_news": [],
- "upcoming_events": [
-  {
-   "time_utc": "2026-12-30T19:00:00Z",
-   "currency": "USD",
-   "impact": "High",
-   "title": "FOMC Meeting Minutes",
-   "tier": 1,
-   "forecast": "",
-   "previous": ""
-  }
- ],
+ "upcoming_events": [],
  "fonti": {
   "real_yield_10y": "FRED",
   "dollar_broad": "FRED",
@@ -42,6 +32,7 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
+  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -50,83 +41,83 @@
   "nota": "informazioni in prova: non cambiano il bias finche' non le confermi",
   "intraday": {
    "tasso_reale_10y": {
-    "ultimo": 2.893,
-    "ora": "2026-12-30T13:33:07.000-0500",
+    "ultimo": 2.89,
+    "ora": "2026-12-30T13:54:54.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 0.1,
-    "var_4h": 0.1,
-    "var_24h": 0.9
+    "var_1h": -0.2,
+    "var_4h": 0.6,
+    "var_24h": 0.6
    },
    "tasso_10y": {
-    "ultimo": 5.064,
-    "ora": "2026-12-30T13:43:11.000-0500",
+    "ultimo": 5.062,
+    "ora": "2026-12-30T14:00:50.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 0.2,
-    "var_4h": -1.2,
-    "var_24h": 0.0
+    "var_1h": 0.0,
+    "var_4h": -0.2,
+    "var_24h": -0.2
    },
    "tasso_2y": {
-    "ultimo": 4.845,
-    "ora": "2026-12-30T13:45:40.000-0500",
+    "ultimo": 4.843,
+    "ora": "2026-12-30T14:01:03.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": -0.5,
-    "var_4h": -1.7,
-    "var_24h": -1.9
+    "var_1h": -0.7,
+    "var_4h": -1.1,
+    "var_24h": -2.1
    },
    "dollaro_dxy": {
-    "ultimo": 106.951,
-    "ora": "2026-12-30T13:45:42.000-0500",
+    "ultimo": 106.941,
+    "ora": "2026-12-30T14:01:03.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.001,
-    "var_4h": 0.068,
-    "var_24h": 0.136
+    "var_1h": -0.01,
+    "var_4h": 0.118,
+    "var_24h": 0.126
    },
    "vix": {
-    "ultimo": 16.74,
-    "ora": "2026-12-30T13:45:31.000-0500",
+    "ultimo": 16.95,
+    "ora": "2026-12-30T14:01:01.000-0500",
     "unita_variazioni": "punti",
-    "var_1h": 0.2,
-    "var_4h": 1.11,
-    "var_24h": 1.19
+    "var_1h": 0.41,
+    "var_4h": 1.42,
+    "var_24h": 1.4
    },
    "oro_futures": {
-    "ultimo": 3532.2,
-    "ora": "2026-12-30T13:35:36.000-0500",
+    "ultimo": 3537.7,
+    "ora": "2026-12-30T13:51:01.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.094,
-    "var_4h": -0.7,
-    "var_24h": -0.898
+    "var_1h": 0.249,
+    "var_4h": -0.495,
+    "var_24h": -0.744
    },
    "argento": {
-    "ultimo": 40.61,
-    "ora": "2026-12-30T13:35:33.000-0500",
+    "ultimo": 40.69,
+    "ora": "2026-12-30T13:50:51.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.173,
-    "var_4h": -1.991,
-    "var_24h": -2.079
+    "var_1h": 0.37,
+    "var_4h": -1.608,
+    "var_24h": -1.886
    },
    "petrolio_wti": {
-    "ultimo": 76.75,
-    "ora": "2026-12-30T13:35:35.000-0500",
+    "ultimo": 76.87,
+    "ora": "2026-12-30T13:51:01.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.052,
-    "var_4h": -0.622,
-    "var_24h": -2.762
+    "var_1h": 0.209,
+    "var_4h": -0.104,
+    "var_24h": -2.61
    },
    "rame": {
-    "ultimo": 5.4795,
-    "ora": "2026-12-30T13:35:08.000-0500",
+    "ultimo": 5.4825,
+    "ora": "2026-12-30T13:50:35.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.036,
-    "var_4h": -1.038,
-    "var_24h": 0.809
+    "var_1h": 0.018,
+    "var_4h": -0.769,
+    "var_24h": 0.865
    },
    "gld": {
     "ultimo": 322.79,
-    "ora": "2026-12-30T13:45:42.183-0500",
+    "ora": "2026-12-30T14:01:05.270-0500",
     "unita_variazioni": "%",
     "var_1h": 0.311,
-    "var_4h": -0.389,
+    "var_4h": -0.582,
     "var_24h": -0.447
    },
    "usdcny": {
@@ -137,18 +128,18 @@
     "var_4h": 0.003,
     "var_24h": -0.132
    },
-   "punteggio_4h": -0.044,
-   "punteggio_24h": -0.167,
-   "rapporto_oro_argento": 86.98
+   "punteggio_4h": -0.111,
+   "punteggio_24h": -0.137,
+   "rapporto_oro_argento": 86.94
   },
   "etf": {
-   "gld_tonnellate_stimate": 1033.8,
+   "gld_tonnellate_stimate": 1032.2,
    "data": "2026-12-30",
    "giorni_di_storico": 52,
    "nota": "stima: azioni in circolazione x prezzo GLD / prezzo oro",
-   "flusso_5g_t": 3.3,
-   "flusso_20g_t": 9.8,
-   "punteggio": 0.373
+   "flusso_5g_t": 1.7,
+   "flusso_20g_t": 8.2,
+   "punteggio": 0.317
   },
   "nowcast_inflazione": {
    "fonte": "Cleveland Fed",
@@ -208,6 +199,11 @@
   "fed": {
    "comunicati": [
     {
+     "titolo": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+     "data": "Wed, 30 Dec 2026 19:00:00 GMT"
+    },
+    {
      "titolo": "Federal Reserve issues FOMC statement",
      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
      "data": "Wed, 9 Dec 2026 19:00:00 GMT"
@@ -226,11 +222,6 @@
      "titolo": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
      "data": "Wed, 18 Nov 2026 19:00:00 GMT"
-    },
-    {
-     "titolo": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
-     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
-     "data": "Thu, 12 Nov 2026 17:45:00 GMT"
     }
    ],
    "discorsi": [
@@ -343,13 +334,6 @@
    "pboc_mesi_di_acquisti": 25,
    "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
-  },
-  "geopolitica": {
-   "intensita_24h": 3.5846,
-   "media_30g": 2.7534,
-   "z": 1.11,
-   "allarme": false,
-   "punteggio": 0.506
   },
   "sintesi": "nessun segnale extra forte"
  },
@@ -624,15 +608,6 @@
    "Date da segnare (ora italiana): notte tra domenica e lunedì sintesi delle opinioni BoJ; lunedì Londra chiusa; mercoledì 15:45 PMI di Chicago e 20:00 verbali della Fed; giovedì 14:30 richieste di disoccupazione, poi si chiude l'anno; venerdì 1 gennaio tutto chiuso; venerdì 8 gennaio il lavoro USA."
   ],
   "prossimi_eventi": [
-   {
-    "quando": "2026-12-30T19:00:00Z",
-    "evento": "Verbali della Fed (riunione dell'8-9 dicembre)",
-    "impatto": "alto",
-    "previsione": "",
-    "precedente": "",
-    "perche": "è l'evento della settimana. Più duri delle attese (molti membri per tre rialzi nel 2027, inflazione che preoccupa) = dollaro e rendimenti su, oro e borse giù; in linea (altri due rialzi, si guardano i dati) = poco effetto; più morbidi (paura per lavoro e consumi) = oro, borse, euro e sterlina su",
-    "mercati": "XAUUSD US100 US30 EURUSD GBPUSD USDJPY"
-   },
    {
     "quando": "2026-12-31T01:30:00Z",
     "evento": "PMI ufficiali della Cina (dicembre)",
