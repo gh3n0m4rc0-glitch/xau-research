@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-30T22:46:14Z",
+ "timestamp_utc": "2026-12-30T23:02:22Z",
  "bias": -0.179,
  "confidence": 0.358,
  "regime": "moderatamente sfavorevole",
@@ -32,6 +32,7 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
+  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -43,9 +44,9 @@
     "ultimo": 2.904,
     "ora": "2026-12-30T16:58:57.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 0.1,
+    "var_1h": 0.0,
     "var_4h": 1.1,
-    "var_24h": 2.0
+    "var_24h": 0.0
    },
    "tasso_10y": {
     "ultimo": 5.076,
@@ -53,23 +54,23 @@
     "unita_variazioni": "pb",
     "var_1h": 0.0,
     "var_4h": 1.2,
-    "var_24h": 1.2
+    "var_24h": 2.0
    },
    "tasso_2y": {
     "ultimo": 4.854,
     "ora": "2026-12-30T17:05:00.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 0.0,
+    "var_1h": -0.2,
     "var_4h": 0.9,
-    "var_24h": -1.0
+    "var_24h": 1.5
    },
    "dollaro_dxy": {
-    "ultimo": 106.958,
-    "ora": "2026-12-30T17:45:41.000-0500",
+    "ultimo": 106.971,
+    "ora": "2026-12-30T18:01:30.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.021,
-    "var_4h": 0.007,
-    "var_24h": 0.142
+    "var_1h": -0.006,
+    "var_4h": 0.019,
+    "var_24h": 0.154
    },
    "vix": {
     "ultimo": 16.82,
@@ -80,36 +81,36 @@
     "var_24h": 1.27
    },
    "oro_futures": {
-    "ultimo": 3537.0,
-    "ora": "2026-12-30T16:59:59.000-0500",
+    "ultimo": 3533.6,
+    "ora": "2026-12-30T00:00:00.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.088,
-    "var_4h": 0.136,
-    "var_24h": -0.763
+    "var_1h": -0.062,
+    "var_4h": 0.04,
+    "var_24h": 0.0
    },
    "argento": {
-    "ultimo": 40.65,
-    "ora": "2026-12-30T16:59:58.000-0500",
+    "ultimo": 40.569,
+    "ora": "2026-12-30T00:00:00.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.086,
-    "var_4h": 0.098,
-    "var_24h": -1.982
+    "var_1h": -0.175,
+    "var_4h": -0.101,
+    "var_24h": 0.0
    },
    "petrolio_wti": {
-    "ultimo": 77.43,
-    "ora": "2026-12-30T16:59:58.000-0500",
+    "ultimo": 76.36,
+    "ora": "2026-12-30T00:00:00.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.09,
-    "var_4h": 0.886,
-    "var_24h": -1.9
+    "var_1h": -1.331,
+    "var_4h": -0.508,
+    "var_24h": 0.0
    },
    "rame": {
-    "ultimo": 5.51,
-    "ora": "2026-12-30T16:59:49.000-0500",
+    "ultimo": 5.4795,
+    "ora": "2026-12-30T00:00:00.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.355,
-    "var_4h": 0.557,
-    "var_24h": 1.371
+    "var_1h": -0.49,
+    "var_4h": 0.0,
+    "var_24h": 0.0
    },
    "gld": {
     "ultimo": 322.23,
@@ -127,18 +128,18 @@
     "var_4h": 0.0,
     "var_24h": 0.0
    },
-   "punteggio_4h": -0.057,
-   "punteggio_24h": -0.211,
-   "rapporto_oro_argento": 87.01
+   "punteggio_4h": -0.144,
+   "punteggio_24h": -0.084,
+   "rapporto_oro_argento": 87.1
   },
   "etf": {
-   "gld_tonnellate_stimate": 1030.6,
+   "gld_tonnellate_stimate": 1031.6,
    "data": "2026-12-30",
    "giorni_di_storico": 52,
    "nota": "stima: azioni in circolazione x prezzo GLD / prezzo oro",
-   "flusso_5g_t": 0.1,
-   "flusso_20g_t": 6.7,
-   "punteggio": 0.262
+   "flusso_5g_t": 1.1,
+   "flusso_20g_t": 7.6,
+   "punteggio": 0.295
   },
   "nowcast_inflazione": {
    "fonte": "Cleveland Fed",
@@ -314,24 +315,17 @@
      "data": "2026-12-08"
     },
     {
-     "titolo": "Gold faces two-way risk in 2027, could decline 15% or gain 20%: World Gold Council - The Economic Times",
-     "data": "2026-12-30"
-    },
-    {
      "titolo": "China Keeps Buying Gold – Could Its Reserves Eventually Rival America’s? - CoinWeek",
      "data": "2026-12-08"
+    },
+    {
+     "titolo": "Gold faces two-way risk in 2027, could decline 15% or gain 20%: World Gold Council - The Economic Times",
+     "data": "2026-12-30"
     }
    ],
    "pboc_mesi_di_acquisti": 25,
    "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
-  },
-  "geopolitica": {
-   "intensita_24h": 3.6434,
-   "media_30g": 2.7534,
-   "z": 1.19,
-   "allarme": false,
-   "punteggio": 0.534
   },
   "sintesi": "nessun segnale extra forte"
  },
