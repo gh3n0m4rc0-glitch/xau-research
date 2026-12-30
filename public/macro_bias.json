@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-30T22:27:29Z",
+ "timestamp_utc": "2026-12-30T22:31:49Z",
  "bias": -0.179,
  "confidence": 0.358,
  "regime": "moderatamente sfavorevole",
@@ -32,7 +32,7 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
-  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
+  "notizie banche centrali: 429 Client Error: Too Many Requests for url: https://news.go",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -65,12 +65,12 @@
     "var_24h": -1.0
    },
    "dollaro_dxy": {
-    "ultimo": 106.948,
-    "ora": "2026-12-30T17:26:45.000-0500",
+    "ultimo": 106.951,
+    "ora": "2026-12-30T17:30:55.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.037,
-    "var_4h": -0.011,
-    "var_24h": 0.133
+    "var_1h": -0.035,
+    "var_4h": -0.008,
+    "var_24h": 0.136
    },
    "vix": {
     "ultimo": 16.82,
@@ -128,8 +128,8 @@
     "var_4h": 0.0,
     "var_24h": 0.0
    },
-   "punteggio_4h": -0.094,
-   "punteggio_24h": -0.205,
+   "punteggio_4h": -0.098,
+   "punteggio_24h": -0.207,
    "rapporto_oro_argento": 87.01
   },
   "etf": {
@@ -288,44 +288,12 @@
    "flusso_z": 0.06,
    "punteggio_flusso": 0.038
   },
-  "banche_centrali": {
-   "titoli_45g": [
-    {
-     "titolo": "Central bank gold buying marches on in October | Post by Marissa Salim | Insights - World Gold Council",
-     "data": "2026-12-03"
-    },
-    {
-     "titolo": "China extends gold-buying streak to 25 months as central bank demand remains strong - Kitco",
-     "data": "2026-12-07"
-    },
-    {
-     "titolo": "World Gold Council survey finds 45% of central banks plan to increase gold reserves - Crypto Briefing",
-     "data": "2026-12-27"
-    },
-    {
-     "titolo": "World Gold Council: Global central bank gold buying momentum continued in October, with China emerging as the largest buyer. - Moomoo",
-     "data": "2026-12-17"
-    },
-    {
-     "titolo": "China Buys the Dips in Gold to Overtake France and Italy in Central Bank Reserves - BullionVault",
-     "data": "2026-12-07"
-    },
-    {
-     "titolo": "China’s Central Bank Buys Gold for 25th Straight Month in November - Yicai Global",
-     "data": "2026-12-08"
-    },
-    {
-     "titolo": "Gold faces two-way risk in 2027, could decline 15% or gain 20%: World Gold Council - The Economic Times",
-     "data": "2026-12-30"
-    },
-    {
-     "titolo": "China Keeps Buying Gold – Could Its Reserves Eventually Rival America’s? - CoinWeek",
-     "data": "2026-12-08"
-    }
-   ],
-   "pboc_mesi_di_acquisti": 25,
-   "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
-   "nota": "regime di fondo, mensile: informativo"
+  "geopolitica": {
+   "intensita_24h": 3.6322,
+   "media_30g": 2.7534,
+   "z": 1.18,
+   "allarme": false,
+   "punteggio": 0.529
   },
   "sintesi": "nessun segnale extra forte"
  },
