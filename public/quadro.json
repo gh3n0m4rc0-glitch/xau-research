@@ -1,13 +1,13 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-30T01:32:02Z",
+ "timestamp_utc": "2026-12-30T01:34:37Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
  "sintesi": "Nelle ultime 24 ore: oro -2,1%. Fed del 27/1/27: rialzo all'86%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, dollaro contro yen più stretto del solito, il resto normale.",
  "cambiato": [
   {
    "cosa": "oro",
-   "variazione": -2.06,
+   "variazione": -2.09,
    "unita": "%",
    "peso": 1.7,
    "testo": "Oro -2,1%"
@@ -16,8 +16,8 @@
  "mercati": {
   "XAUUSD": {
    "nome": "oro",
-   "prezzo": 3550.6,
-   "var_1g_pct": -0.38,
+   "prezzo": 3549.3,
+   "var_1g_pct": -0.42,
    "ampiezza": {
     "nome": "oro",
     "giorno": "2026-12-30",
@@ -30,22 +30,22 @@
     ],
     "fascia_punti": [
      45.0,
-     124.0
+     123.0
     ],
     "solita_pct": 2.06,
     "livello": "normale",
     "fatta_finora_pct": 0.59,
     "eventi": [],
-    "testo": "Oro: attesi circa 71 $ fra massimo e minimo (2,00%), 8 volte su 10 fra 45 e 124; normale; già fatto 0,59%."
+    "testo": "Oro: attesi circa 71 $ fra massimo e minimo (2,00%), 8 volte su 10 fra 45 e 123; normale; già fatto 0,59%."
    },
    "perche": {
     "giorni": 5,
-    "movimento": -1.9,
+    "movimento": -1.93,
     "da": [
      {
       "spinta": "dollaro",
       "su": true,
-      "punti": -0.55
+      "punti": -0.56
      },
      {
       "spinta": "paura in borsa",
@@ -63,7 +63,7 @@
       "punti": -0.01
      }
     ],
-    "non_spiegato": -1.34,
+    "non_spiegato": -1.38,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
     "testo": "Oro -1,9% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
@@ -252,7 +252,7 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": -0.39,
+    "non_spiegato": -0.38,
     "quota_spiegata_di_solito": 0.18,
     "strano": false,
     "testo": "Euro -0,5% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (18%), si muove per conto suo."
@@ -272,8 +272,8 @@
   },
   "GBPUSD": {
    "nome": "sterlina",
-   "prezzo": 1.2723,
-   "var_1g_pct": -0.02,
+   "prezzo": 1.2721,
+   "var_1g_pct": -0.04,
    "ampiezza": {
     "nome": "sterlina",
     "giorno": "2026-12-30",
@@ -296,7 +296,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": -0.21,
+    "movimento": -0.23,
     "da": [
      {
       "spinta": "euro",
@@ -319,7 +319,7 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.21,
+    "non_spiegato": 0.19,
     "quota_spiegata_di_solito": 0.76,
     "strano": false,
     "testo": "Sterlina -0,2% in 5 giorni: -0,4 dall'euro giù, +0,2 da altro."
@@ -339,8 +339,8 @@
   },
   "USDJPY": {
    "nome": "dollaro contro yen",
-   "prezzo": 162.7,
-   "var_1g_pct": -0.04,
+   "prezzo": 162.71,
+   "var_1g_pct": -0.03,
    "ampiezza": {
     "nome": "dollaro contro yen",
     "giorno": "2026-12-30",
@@ -363,7 +363,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.53,
+    "movimento": 0.54,
     "da": [
      {
       "spinta": "differenza dei tassi",
@@ -386,7 +386,7 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.57,
+    "non_spiegato": 0.58,
     "quota_spiegata_di_solito": 0.15,
     "strano": false,
     "testo": "Dollaro contro yen +0,5% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (15%), si muove per conto suo."
@@ -924,12 +924,12 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 118,
+  "titoli_letti": 120,
   "temi": [
    {
     "tema": "guerra",
     "titoli": 16,
-    "quota_pct": 14,
+    "quota_pct": 13,
     "quota_solita_pct": 9,
     "in_accelerazione": false,
     "esempio": "Sherritt shares nearly double after US strikes Cuba - Mining.com"
@@ -1092,11 +1092,11 @@
    },
    {
     "voce": "Oro: future contro spot",
-    "valore": 3550.6,
+    "valore": 3549.3,
     "fonte": "CNBC, Comex",
-    "secondo_valore": 3546.94,
+    "secondo_valore": 3548.12,
     "seconda_fonte": "CNBC, spot",
-    "differenza": 0.103,
+    "differenza": 0.033,
     "unita": "%",
     "ok": true,
     "nota": "il future vale un po' di più dello spot: è normale"
@@ -1246,5 +1246,5 @@
   }
  ],
  "pezzi_guasti": [],
- "secondi": 1.5
+ "secondi": 3.2
 }
