@@ -1,9 +1,9 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-31T13:31:23Z",
+ "timestamp_utc": "2026-12-31T13:46:27Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
- "sintesi": "Nelle ultime 24 ore: scommesse: \"US x Iran effective ceasefire continues through December 31, 2026?\" -86 punti, ora 10%; scommesse: \"Israel x Iran ceasefire continues through January 2, 2027?\" +23 punti, ora 79%; vIX +2,4 punti. Fed del 27/1/27: rialzo al 90%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, il resto normale.",
+ "sintesi": "Nelle ultime 24 ore: scommesse: \"US x Iran effective ceasefire continues through December 31, 2026?\" -86 punti, ora 10%; scommesse: \"Israel x Iran ceasefire continues through January 2, 2027?\" +23 punti, ora 79%; vIX +2,3 punti. Fed del 27/1/27: rialzo al 90%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, il resto normale.",
  "cambiato": [
   {
    "cosa": "US x Iran effective ceasefire continues through December 31, 2026?",
@@ -21,24 +21,24 @@
   },
   {
    "cosa": "VIX",
-   "variazione": 2.42,
+   "variazione": 2.34,
    "unita": "punti",
    "peso": 1.2,
-   "testo": "VIX +2,4 punti"
+   "testo": "VIX +2,3 punti"
   },
   {
    "cosa": "bitcoin",
-   "variazione": 4.6,
+   "variazione": 4.64,
    "unita": "%",
-   "peso": 1.1,
+   "peso": 1.2,
    "testo": "Bitcoin +4,6%"
   }
  ],
  "mercati": {
   "XAUUSD": {
    "nome": "oro",
-   "prezzo": 3563.4,
-   "var_1g_pct": 0.84,
+   "prezzo": 3569.9,
+   "var_1g_pct": 1.03,
    "ampiezza": {
     "nome": "oro",
     "giorno": "2026-12-31",
@@ -51,27 +51,27 @@
     ],
     "fascia_punti": [
      46.0,
-     126.0
+     127.0
     ],
     "solita_pct": 2.06,
     "livello": "normale",
     "fatta_finora_pct": 2.01,
     "eventi": [],
-    "testo": "Oro: attesi circa 73 $ fra massimo e minimo (2,04%), 8 volte su 10 fra 46 e 126; normale; già fatto 2,01%."
+    "testo": "Oro: attesi circa 73 $ fra massimo e minimo (2,04%), 8 volte su 10 fra 46 e 127; normale; già fatto 2,01%."
    },
    "perche": {
     "giorni": 5,
-    "movimento": -2.31,
+    "movimento": -2.13,
     "da": [
      {
       "spinta": "dollaro",
       "su": true,
-      "punti": -1.25
+      "punti": -1.28
      },
      {
       "spinta": "paura in borsa",
       "su": true,
-      "punti": -0.84
+      "punti": -0.82
      },
      {
       "spinta": "tassi reali",
@@ -84,10 +84,10 @@
       "punti": -0.05
      }
     ],
-    "non_spiegato": -0.09,
+    "non_spiegato": 0.09,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
-    "testo": "Oro -2,3% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
+    "testo": "Oro -2,1% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
    },
    "vento": {
     "punteggio": 0.15,
@@ -134,7 +134,7 @@
      {
       "spinta": "paura in borsa",
       "su": true,
-      "punti": -2.57
+      "punti": -2.51
      },
      {
       "spinta": "tassi USA a 2 anni",
@@ -147,10 +147,10 @@
       "punti": 0.02
      }
     ],
-    "non_spiegato": 0.97,
+    "non_spiegato": 0.91,
     "quota_spiegata_di_solito": 0.66,
     "strano": false,
-    "testo": "Nasdaq -1,6% in 5 giorni: -2,6 dalla paura in borsa su, +1,0 da altro."
+    "testo": "Nasdaq -1,6% in 5 giorni: -2,5 dalla paura in borsa su, +0,9 da altro."
    },
    "vento": {
     "punteggio": 0.11,
@@ -194,23 +194,23 @@
      {
       "spinta": "paura in borsa",
       "su": true,
-      "punti": -1.43
+      "punti": -1.4
      },
      {
       "spinta": "tassi USA a 10 anni",
       "su": true,
-      "punti": -0.53
+      "punti": -0.51
      },
      {
       "spinta": "tassi USA a 2 anni",
       "su": true,
-      "punti": 0.09
+      "punti": 0.1
      }
     ],
-    "non_spiegato": 0.72,
+    "non_spiegato": 0.67,
     "quota_spiegata_di_solito": 0.62,
     "strano": false,
-    "testo": "Dow -1,1% in 5 giorni: -1,4 dalla paura in borsa su, -0,5 dai tassi USA a 10 anni su, +0,7 da altro."
+    "testo": "Dow -1,1% in 5 giorni: -1,4 dalla paura in borsa su, -0,5 dai tassi USA a 10 anni su, +0,1 dai tassi USA a 2 anni su, +0,7 da altro."
    },
    "vento": {
     "punteggio": 0.11,
@@ -225,8 +225,8 @@
   },
   "EURUSD": {
    "nome": "euro",
-   "prezzo": 1.0577,
-   "var_1g_pct": -0.2,
+   "prezzo": 1.0575,
+   "var_1g_pct": -0.22,
    "ampiezza": {
     "nome": "euro",
     "giorno": "2026-12-31",
@@ -249,7 +249,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": -1.19,
+    "movimento": -1.21,
     "da": [
      {
       "spinta": "differenza dei tassi",
@@ -259,7 +259,7 @@
      {
       "spinta": "oro",
       "su": false,
-      "punti": -0.11
+      "punti": -0.1
      },
      {
       "spinta": "paura in borsa",
@@ -272,7 +272,7 @@
       "punti": -0.06
      }
     ],
-    "non_spiegato": -0.79,
+    "non_spiegato": -0.82,
     "quota_spiegata_di_solito": 0.19,
     "strano": false,
     "testo": "Euro -1,2% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (19%), si muove per conto suo."
@@ -292,8 +292,8 @@
   },
   "GBPUSD": {
    "nome": "sterlina",
-   "prezzo": 1.2695,
-   "var_1g_pct": -0.05,
+   "prezzo": 1.2694,
+   "var_1g_pct": -0.06,
    "ampiezza": {
     "nome": "sterlina",
     "giorno": "2026-12-31",
@@ -321,7 +321,7 @@
      {
       "spinta": "euro",
       "su": false,
-      "punti": -1.06
+      "punti": -1.08
      },
      {
       "spinta": "borse",
@@ -339,13 +339,13 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": 0.36,
+    "non_spiegato": 0.37,
     "quota_spiegata_di_solito": 0.76,
     "strano": false,
-    "testo": "Sterlina -0,7% in 5 giorni: -1,1 dall'euro giù, +0,4 da altro."
+    "testo": "Sterlina -0,8% in 5 giorni: -1,1 dall'euro giù, +0,4 da altro."
    },
    "vento": {
-    "punteggio": -0.48,
+    "punteggio": -0.49,
     "verso": -1,
     "a_favore": [
      "stress finanziario"
@@ -359,8 +359,8 @@
   },
   "USDJPY": {
    "nome": "dollaro contro yen",
-   "prezzo": 162.65,
-   "var_1g_pct": 0.13,
+   "prezzo": 162.69,
+   "var_1g_pct": 0.15,
    "ampiezza": {
     "nome": "dollaro contro yen",
     "giorno": "2026-12-31",
@@ -377,13 +377,13 @@
     ],
     "solita_pct": 0.49,
     "livello": "normale",
-    "fatta_finora_pct": 0.26,
+    "fatta_finora_pct": 0.3,
     "eventi": [],
-    "testo": "Dollaro contro yen: attesi circa 67 pip fra massimo e minimo (0,41%), 8 volte su 10 fra 39 e 113; normale; già fatto 0,26%."
+    "testo": "Dollaro contro yen: attesi circa 67 pip fra massimo e minimo (0,41%), 8 volte su 10 fra 39 e 113; normale; già fatto 0,30%."
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.44,
+    "movimento": 0.46,
     "da": [
      {
       "spinta": "tassi USA a 10 anni",
@@ -398,7 +398,7 @@
      {
       "spinta": "differenza dei tassi",
       "su": true,
-      "punti": 0.03
+      "punti": 0.04
      },
      {
       "spinta": "borse",
@@ -406,10 +406,10 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": 0.12,
+    "non_spiegato": 0.15,
     "quota_spiegata_di_solito": 0.15,
     "strano": false,
-    "testo": "Dollaro contro yen +0,4% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (15%), si muove per conto suo."
+    "testo": "Dollaro contro yen +0,5% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (15%), si muove per conto suo."
    },
    "vento": {
     "punteggio": 0.33,
@@ -492,9 +492,9 @@
    {
     "riunione": "2027-03-17",
     "future": {
-     "tasso_atteso": 4.537,
-     "mossa_pb": 18,
-     "chance_mossa_pct": 71,
+     "tasso_atteso": 4.548,
+     "mossa_pb": 19,
+     "chance_mossa_pct": 75,
      "verso": "rialzo"
     },
     "polymarket": {
@@ -507,8 +507,8 @@
     "riunione": "2027-04-28",
     "future": {
      "tasso_atteso": 4.645,
-     "mossa_pb": 11,
-     "chance_mossa_pct": 43,
+     "mossa_pb": 10,
+     "chance_mossa_pct": 39,
      "verso": "rialzo"
     },
     "polymarket": {
@@ -520,9 +520,9 @@
    {
     "riunione": "2027-06-09",
     "future": {
-     "tasso_atteso": 4.745,
-     "mossa_pb": 10,
-     "chance_mossa_pct": 40,
+     "tasso_atteso": 4.752,
+     "mossa_pb": 11,
+     "chance_mossa_pct": 43,
      "verso": "rialzo"
     },
     "polymarket": {
@@ -534,16 +534,16 @@
    {
     "riunione": "2027-07-28",
     "future": {
-     "tasso_atteso": 4.78,
-     "mossa_pb": 3,
-     "chance_mossa_pct": 14,
+     "tasso_atteso": 4.795,
+     "mossa_pb": 4,
+     "chance_mossa_pct": 17,
      "verso": "rialzo"
     }
    },
    {
     "riunione": "2027-09-15",
     "future": {
-     "tasso_atteso": 4.78,
+     "tasso_atteso": 4.795,
      "mossa_pb": 0,
      "chance_mossa_pct": 0,
      "verso": "ferma"
@@ -562,10 +562,10 @@
   },
   "fine_strada": {
    "riunione": "2027-09-15",
-   "tasso_atteso": 4.78,
+   "tasso_atteso": 4.795,
    "mosse_da_25": 2.6
   },
-  "testo": "Prossima Fed il 27/1: rialzo dato al 90% (future 88%, scommesse 91%); entro il 15/9/27 il mercato vede il tasso al 4,78%."
+  "testo": "Prossima Fed il 27/1: rialzo dato al 90% (future 88%, scommesse 91%); entro il 15/9/27 il mercato vede il tasso al 4,79%."
  },
  "altre_banche": {
   "scommesse": {
@@ -597,8 +597,8 @@
   },
   "differenza_tassi_2a_pb": {
    "USA-Germania": 183,
-   "USA-Regno Unito": 18,
-   "USA-Giappone": 297
+   "USA-Regno Unito": 19,
+   "USA-Giappone": 298
   },
   "ultime": {
    "BCE": [
@@ -958,47 +958,31 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 132,
+  "titoli_letti": 87,
   "temi": [
    {
+    "tema": "guerra",
+    "titoli": 18,
+    "quota_pct": 21,
+    "quota_solita_pct": 10,
+    "in_accelerazione": true,
+    "esempio": "Why gold prices are plunging amid the Iran war, despite being a supposedly safe asset - ABC News - Breaking News, Latest News and Videos"
+   },
+   {
     "tema": "Fed severa",
-    "titoli": 22,
-    "quota_pct": 17,
+    "titoli": 10,
+    "quota_pct": 11,
     "quota_solita_pct": 4,
     "in_accelerazione": true,
-    "esempio": "Gold and silver extend losses as hawkish Fed minutes sink Wall Street, crude oil tumbles – Kitco PM Report - Kitco"
-   },
-   {
-    "tema": "guerra",
-    "titoli": 20,
-    "quota_pct": 15,
-    "quota_solita_pct": 10,
-    "in_accelerazione": false,
-    "esempio": "Anfield Energy bets on US uranium revival as global competition for nuclear fuel intensifies - Mining.com"
-   },
-   {
-    "tema": "dazi",
-    "titoli": 4,
-    "quota_pct": 3,
-    "quota_solita_pct": 0,
-    "in_accelerazione": false,
-    "esempio": "Copper price soars more than 18% in New York as Trump imposes tariff on refined metal - Mining.com"
+    "esempio": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite - Bloomberg"
    },
    {
     "tema": "inflazione",
-    "titoli": 3,
+    "titoli": 2,
     "quota_pct": 2,
     "quota_solita_pct": 4,
     "in_accelerazione": false,
     "esempio": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk - Bloomberg.com"
-   },
-   {
-    "tema": "petrolio",
-    "titoli": 3,
-    "quota_pct": 2,
-    "quota_solita_pct": 1,
-    "in_accelerazione": false,
-    "esempio": "Gold and silver extend losses as hawkish Fed minutes sink Wall Street, crude oil tumbles – Kitco PM Report - Kitco"
    },
    {
     "tema": "banche centrali e oro",
@@ -1015,6 +999,14 @@
     "quota_solita_pct": 1,
     "in_accelerazione": false,
     "esempio": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk - Bloomberg.com"
+   },
+   {
+    "tema": "petrolio",
+    "titoli": 1,
+    "quota_pct": 1,
+    "quota_solita_pct": 1,
+    "in_accelerazione": false,
+    "esempio": "Oil prices spike after reports Trump considering new strikes on Iran"
    }
   ],
   "giorni_di_confronto": 8
@@ -1067,11 +1059,11 @@
    },
    {
     "voce": "Oro: future contro spot",
-    "valore": 3563.4,
+    "valore": 3569.9,
     "fonte": "CNBC, Comex",
-    "secondo_valore": 3554.19,
+    "secondo_valore": 3563.97,
     "seconda_fonte": "CNBC, spot",
-    "differenza": 0.259,
+    "differenza": 0.166,
     "unita": "%",
     "ok": true,
     "nota": "il future vale un po' di più dello spot: è normale"
@@ -1217,9 +1209,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-31T13:31:23Z"
+   "letta": "2026-12-31T13:46:27Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 2.8
+ "secondi": 0.6
 }
