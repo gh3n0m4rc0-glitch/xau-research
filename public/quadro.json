@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-31T23:16:35Z",
+ "timestamp_utc": "2026-12-31T23:31:49Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
  "sintesi": "Nelle ultime 24 ore: tasso USA a 2 anni +12,9 pb; scommesse: \"US x Iran effective ceasefire continues through February 28, 2027?\" -14 punti, ora 15%; paura sui bond (MOVE) +11,7 punti. Fed del 27/1/27: rialzo al 90%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, il resto normale. Da notare: oro giù insieme alle borse con la paura che sale. 16 numeri controllati con una seconda fonte: 1 da guardare (Tasso reale a 10 anni).",
@@ -545,7 +545,7 @@
      "verso": "rialzo"
     },
     "polymarket": {
-     "rialzo": 73,
+     "rialzo": 74,
      "ferma": 23,
      "taglio": 3
     }
@@ -635,8 +635,8 @@
     },
     {
      "riunione": "2027-04-29",
-     "rialzo": 48,
-     "ferma": 48,
+     "rialzo": 49,
+     "ferma": 47,
      "taglio": 4,
      "scambi": 70772
     }
@@ -835,62 +835,62 @@
    {
     "domanda": "US x Iran effective ceasefire continues through February 28, 2027?",
     "chance_pct": 15.0,
-    "scambi_24h": 3445306,
+    "scambi_24h": 3727488,
     "var_24h_pct": -14.0
    },
    {
     "domanda": "Israel x Iran ceasefire continues through January 2, 2027?",
-    "chance_pct": 79.5,
-    "scambi_24h": 995881,
-    "var_24h_pct": 1.0
+    "chance_pct": 73.0,
+    "scambi_24h": 1082181,
+    "var_24h_pct": -6.5
    },
    {
     "domanda": "US x Cuba effective ceasefire continues through December 31, 2026?",
-    "chance_pct": 97.5,
-    "scambi_24h": 680464,
-    "var_24h_pct": 4.5
+    "chance_pct": 96.7,
+    "scambi_24h": 637944,
+    "var_24h_pct": 4.2
    },
    {
     "domanda": "Cuban regime falls by January 31, 2027?",
-    "chance_pct": 4.7,
-    "scambi_24h": 346612,
+    "chance_pct": 4.8,
+    "scambi_24h": 332891,
     "var_24h_pct": 0.1
    },
    {
     "domanda": "Will China invade Taiwan by December 31, 2027?",
     "chance_pct": 10.5,
-    "scambi_24h": 242774,
-    "var_24h_pct": -2.0
+    "scambi_24h": 241705,
+    "var_24h_pct": -1.0
    },
    {
     "domanda": "Russia x Ukraine ceasefire by December 31, 2027?",
-    "chance_pct": 34.5,
-    "scambi_24h": 146668,
-    "var_24h_pct": 2.0
+    "chance_pct": 35.0,
+    "scambi_24h": 147547,
+    "var_24h_pct": 2.5
    },
    {
     "domanda": "US announces end of Iranian blockade by January 31, 2027?",
     "chance_pct": 8.5,
-    "scambi_24h": 142792,
+    "scambi_24h": 140723,
     "var_24h_pct": -2.0
    },
    {
     "domanda": "Will China invade Taiwan by June 30, 2027?",
-    "chance_pct": 8.8,
-    "scambi_24h": 101932,
-    "var_24h_pct": 1.2
+    "chance_pct": 7.3,
+    "scambi_24h": 101455,
+    "var_24h_pct": -0.2
    },
    {
     "domanda": "Will China blockade Taiwan by December 31, 2027?",
     "chance_pct": 17.0,
-    "scambi_24h": 41229,
-    "var_24h_pct": -4.5
+    "scambi_24h": 40499,
+    "var_24h_pct": -2.5
    },
    {
     "domanda": "Will the Iranian regime fall by March 31, 2027?",
-    "chance_pct": 5.6,
-    "scambi_24h": 35708,
-    "var_24h_pct": -0.9
+    "chance_pct": 6.1,
+    "scambi_24h": 35509,
+    "var_24h_pct": -0.1
    },
    {
     "domanda": "Will Russia invade another country by December 31, 2027?",
@@ -901,7 +901,7 @@
    {
     "domanda": "Will the Iranian regime fall before 2028?",
     "chance_pct": 19.5,
-    "scambi_24h": 19253,
+    "scambi_24h": 20447,
     "var_24h_pct": 3.0
    }
   ],
@@ -1007,11 +1007,11 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 129,
+  "titoli_letti": 109,
   "temi": [
    {
     "tema": "guerra",
-    "titoli": 22,
+    "titoli": 18,
     "quota_pct": 17,
     "quota_solita_pct": 10,
     "in_accelerazione": false,
@@ -1019,32 +1019,24 @@
    },
    {
     "tema": "Fed severa",
-    "titoli": 14,
-    "quota_pct": 11,
+    "titoli": 9,
+    "quota_pct": 8,
     "quota_solita_pct": 4,
     "in_accelerazione": true,
     "esempio": "Gold price falls again as the Fed signals more rate hikes - Kitco"
    },
    {
     "tema": "dazi",
-    "titoli": 5,
-    "quota_pct": 4,
+    "titoli": 6,
+    "quota_pct": 6,
     "quota_solita_pct": 0,
     "in_accelerazione": true,
     "esempio": "Precious metals rally as U.S. jobless claims rise, copper surges on new import tariffs – Kitco AM Report - Kitco"
    },
    {
-    "tema": "inflazione",
-    "titoli": 3,
-    "quota_pct": 2,
-    "quota_solita_pct": 4,
-    "in_accelerazione": false,
-    "esempio": "Gold price will rise to $4,500/oz in 2027, silver will reach $56/oz as inflation cools and the Fed pauses – J.P. Morgan - Kitco"
-   },
-   {
     "tema": "oro da record",
     "titoli": 3,
-    "quota_pct": 2,
+    "quota_pct": 3,
     "quota_solita_pct": 1,
     "in_accelerazione": false,
     "esempio": "Gold could return to record highs in 2027 once the Fed blinks – AuAg Funds’ Eric Strand - Kitco"
@@ -1064,6 +1056,14 @@
     "quota_solita_pct": 1,
     "in_accelerazione": false,
     "esempio": "Indian Rupee weakens further as oil prices bounce back - FXStreet"
+   },
+   {
+    "tema": "inflazione",
+    "titoli": 1,
+    "quota_pct": 1,
+    "quota_solita_pct": 4,
+    "in_accelerazione": false,
+    "esempio": "Gold price will rise to $4,500/oz in 2027, silver will reach $56/oz as inflation cools and the Fed pauses – J.P. Morgan - Kitco"
    },
    {
     "tema": "debito USA",
@@ -1261,12 +1261,12 @@
   {
    "fonte": "polymarket",
    "stato": "ok",
-   "letta": "2026-12-31T22:31:57Z"
+   "letta": "2026-12-31T23:31:49Z"
   },
   {
    "fonte": "politica",
    "stato": "ok",
-   "letta": "2026-12-31T22:31:57Z"
+   "letta": "2026-12-31T23:31:49Z"
   },
   {
    "fonte": "riunioni_fed",
@@ -1327,9 +1327,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-31T23:16:35Z"
+   "letta": "2026-12-31T23:31:49Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 0.8
+ "secondi": 1.8
 }
