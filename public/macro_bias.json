@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-31T06:16:44Z",
+ "timestamp_utc": "2026-12-31T06:31:41Z",
  "bias": -0.179,
  "confidence": 0.358,
  "regime": "moderatamente sfavorevole",
@@ -32,6 +32,7 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
+  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -60,16 +61,16 @@
     "ora": "2026-12-31T00:50:45.000-0500",
     "unita_variazioni": "pb",
     "var_1h": 0.2,
-    "var_4h": 1.7,
+    "var_4h": 1.2,
     "var_24h": 4.6
    },
    "dollaro_dxy": {
-    "ultimo": 106.989,
-    "ora": "2026-12-31T01:15:45.000-0500",
+    "ultimo": 107.025,
+    "ora": "2026-12-31T01:30:50.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.007,
-    "var_4h": -0.062,
-    "var_24h": -0.01
+    "var_1h": 0.026,
+    "var_4h": -0.017,
+    "var_24h": 0.023
    },
    "vix": {
     "ultimo": 16.82,
@@ -80,36 +81,36 @@
     "var_24h": 1.27
    },
    "oro_futures": {
-    "ultimo": 3576.9,
-    "ora": "2026-12-31T01:05:44.000-0500",
+    "ultimo": 3575.4,
+    "ora": "2026-12-31T01:20:48.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.318,
-    "var_4h": 0.96,
-    "var_24h": 1.225
+    "var_1h": -0.36,
+    "var_4h": 0.912,
+    "var_24h": 1.183
    },
    "argento": {
-    "ultimo": 42.16,
-    "ora": "2026-12-31T01:05:37.000-0500",
+    "ultimo": 42.19,
+    "ora": "2026-12-31T01:20:45.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.566,
-    "var_4h": 3.587,
-    "var_24h": 3.922
+    "var_1h": -0.495,
+    "var_4h": 3.648,
+    "var_24h": 3.996
    },
    "petrolio_wti": {
-    "ultimo": 79.4,
-    "ora": "2026-12-31T01:05:42.000-0500",
+    "ultimo": 79.37,
+    "ora": "2026-12-31T01:20:21.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.202,
-    "var_4h": 1.121,
-    "var_24h": 3.981
+    "var_1h": 0.164,
+    "var_4h": 0.89,
+    "var_24h": 3.942
    },
    "rame": {
-    "ultimo": 6.308,
-    "ora": "2026-12-31T01:05:44.000-0500",
+    "ultimo": 6.2795,
+    "ora": "2026-12-31T01:20:47.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -1.645,
-    "var_4h": 13.955,
-    "var_24h": 15.12
+    "var_1h": -2.089,
+    "var_4h": 13.605,
+    "var_24h": 14.6
    },
    "gld": {
     "ultimo": 322.23,
@@ -120,25 +121,25 @@
     "var_24h": 0.0
    },
    "usdcny": {
-    "ultimo": 6.6642,
-    "ora": "2026-12-31T01:15:00.000-0500",
+    "ultimo": 6.665,
+    "ora": "2026-12-31T01:30:00.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.008,
-    "var_4h": -0.002,
-    "var_24h": 0.03
+    "var_1h": 0.02,
+    "var_4h": 0.011,
+    "var_24h": 0.042
    },
-   "punteggio_4h": 0.127,
-   "punteggio_24h": 0.118,
-   "rapporto_oro_argento": 84.84
+   "punteggio_4h": 0.066,
+   "punteggio_24h": 0.095,
+   "rapporto_oro_argento": 84.75
   },
   "etf": {
-   "gld_tonnellate_stimate": 1019.1,
+   "gld_tonnellate_stimate": 1019.5,
    "data": "2026-12-31",
    "giorni_di_storico": 53,
    "nota": "stima: azioni in circolazione x prezzo GLD / prezzo oro",
-   "flusso_5g_t": -12.2,
-   "flusso_20g_t": -5.7,
-   "punteggio": -0.224
+   "flusso_5g_t": -11.8,
+   "flusso_20g_t": -5.3,
+   "punteggio": -0.209
   },
   "nowcast_inflazione": {
    "fonte": "Cleveland Fed",
@@ -326,14 +327,7 @@
    "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
   },
-  "geopolitica": {
-   "intensita_24h": 4.2923,
-   "media_30g": 2.7572,
-   "z": 2.05,
-   "allarme": true,
-   "punteggio": 0.771
-  },
-  "sintesi": "picco di notizie di conflitto"
+  "sintesi": "nessun segnale extra forte"
  },
  "terminale": {
   "peso_nel_bias": 0,
@@ -649,6 +643,6 @@
  },
  "news_giudicate": false,
  "fonti_mancanti_testo": "",
- "extra_sintesi": "Terminale: oro ribassista 20/100, fondi leggeri (24/100) | picco di notizie di conflitto",
+ "extra_sintesi": "Terminale: oro ribassista 20/100, fondi leggeri (24/100) | nessun segnale extra forte",
  "ultimo_dato": ""
 }
