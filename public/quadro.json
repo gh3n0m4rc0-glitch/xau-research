@@ -1,23 +1,16 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-31T06:16:48Z",
+ "timestamp_utc": "2026-12-31T06:31:44Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
- "sintesi": "Nelle ultime 24 ore: scommesse: \"US x Iran effective ceasefire continues through December 31, 2026?\" -86 punti, ora 7%; scommesse: \"US x Cuba effective ceasefire continues through December 31, 2026?\" -19 punti, ora 72%; scommesse: \"Israel x Iran ceasefire continues through January 5, 2027?\" -18 punti, ora 73%. Fed del 27/1/27: rialzo all'86%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, il resto normale.",
+ "sintesi": "Nelle ultime 24 ore: scommesse: \"US x Iran effective ceasefire continues through December 31, 2026?\" -85 punti, ora 8%; scommesse: \"Israel x Iran ceasefire continues through January 5, 2027?\" -18 punti, ora 73%; bitcoin +5,3%. Fed del 27/1/27: rialzo all'86%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, il resto normale.",
  "cambiato": [
   {
    "cosa": "US x Iran effective ceasefire continues through December 31, 2026?",
-   "variazione": -85.5,
+   "variazione": -85.1,
    "unita": "punti",
-   "peso": 10.7,
-   "testo": "Scommesse: \"US x Iran effective ceasefire continues through December 31, 2026?\" -86 punti, ora 7%"
-  },
-  {
-   "cosa": "US x Cuba effective ceasefire continues through December 31, 2026?",
-   "variazione": -19.0,
-   "unita": "punti",
-   "peso": 2.4,
-   "testo": "Scommesse: \"US x Cuba effective ceasefire continues through December 31, 2026?\" -19 punti, ora 72%"
+   "peso": 10.6,
+   "testo": "Scommesse: \"US x Iran effective ceasefire continues through December 31, 2026?\" -85 punti, ora 8%"
   },
   {
    "cosa": "Israel x Iran ceasefire continues through January 5, 2027?",
@@ -28,17 +21,17 @@
   },
   {
    "cosa": "bitcoin",
-   "variazione": 5.43,
+   "variazione": 5.31,
    "unita": "%",
-   "peso": 1.4,
-   "testo": "Bitcoin +5,4%"
+   "peso": 1.3,
+   "testo": "Bitcoin +5,3%"
   }
  ],
  "mercati": {
   "XAUUSD": {
    "nome": "oro",
-   "prezzo": 3577.1,
-   "var_1g_pct": 1.23,
+   "prezzo": 3576.5,
+   "var_1g_pct": 1.21,
    "ampiezza": {
     "nome": "oro",
     "giorno": "2026-12-31",
@@ -61,12 +54,12 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": -1.93,
+    "movimento": -1.94,
     "da": [
      {
       "spinta": "dollaro",
       "su": true,
-      "punti": -1.08
+      "punti": -1.13
      },
      {
       "spinta": "paura in borsa",
@@ -84,7 +77,7 @@
       "punti": -0.0
      }
     ],
-    "non_spiegato": -0.25,
+    "non_spiegato": -0.22,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
     "testo": "Oro -1,9% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
@@ -226,8 +219,8 @@
   },
   "EURUSD": {
    "nome": "euro",
-   "prezzo": 1.0593,
-   "var_1g_pct": -0.05,
+   "prezzo": 1.0589,
+   "var_1g_pct": -0.08,
    "ampiezza": {
     "nome": "euro",
     "giorno": "2026-12-31",
@@ -250,7 +243,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": -1.04,
+    "movimento": -1.08,
     "da": [
      {
       "spinta": "differenza dei tassi",
@@ -260,7 +253,7 @@
      {
       "spinta": "oro",
       "su": false,
-      "punti": -0.09
+      "punti": -0.1
      },
      {
       "spinta": "borse",
@@ -273,10 +266,10 @@
       "punti": -0.04
      }
     ],
-    "non_spiegato": -0.72,
+    "non_spiegato": -0.75,
     "quota_spiegata_di_solito": 0.19,
     "strano": false,
-    "testo": "Euro -1,0% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (19%), si muove per conto suo."
+    "testo": "Euro -1,1% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (19%), si muove per conto suo."
    },
    "vento": {
     "punteggio": 0.0,
@@ -293,8 +286,8 @@
   },
   "GBPUSD": {
    "nome": "sterlina",
-   "prezzo": 1.2698,
-   "var_1g_pct": -0.02,
+   "prezzo": 1.2694,
+   "var_1g_pct": -0.06,
    "ampiezza": {
     "nome": "sterlina",
     "giorno": "2026-12-31",
@@ -317,12 +310,12 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": -0.72,
+    "movimento": -0.75,
     "da": [
      {
       "spinta": "euro",
       "su": false,
-      "punti": -0.93
+      "punti": -0.96
      },
      {
       "spinta": "borse",
@@ -343,7 +336,7 @@
     "non_spiegato": 0.25,
     "quota_spiegata_di_solito": 0.76,
     "strano": false,
-    "testo": "Sterlina -0,7% in 5 giorni: -0,9 dall'euro giù, +0,3 da altro."
+    "testo": "Sterlina -0,8% in 5 giorni: -1,0 dall'euro giù, +0,3 da altro."
    },
    "vento": {
     "punteggio": -0.61,
@@ -360,8 +353,8 @@
   },
   "USDJPY": {
    "nome": "dollaro contro yen",
-   "prezzo": 162.38,
-   "var_1g_pct": -0.04,
+   "prezzo": 162.41,
+   "var_1g_pct": -0.02,
    "ampiezza": {
     "nome": "dollaro contro yen",
     "giorno": "2026-12-31",
@@ -384,7 +377,7 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.27,
+    "movimento": 0.29,
     "da": [
      {
       "spinta": "paura in borsa",
@@ -407,7 +400,7 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": 0.14,
+    "non_spiegato": 0.16,
     "quota_spiegata_di_solito": 0.15,
     "strano": false,
     "testo": "Dollaro contro yen +0,3% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (15%), si muove per conto suo."
@@ -499,8 +492,8 @@
      "verso": "rialzo"
     },
     "polymarket": {
-     "rialzo": 62,
-     "ferma": 33,
+     "rialzo": 64,
+     "ferma": 32,
      "taglio": 4
     }
    },
@@ -513,9 +506,9 @@
      "verso": "rialzo"
     },
     "polymarket": {
-     "rialzo": 39,
+     "rialzo": 40,
      "ferma": 51,
-     "taglio": 10
+     "taglio": 9
     }
    },
    {
@@ -576,7 +569,7 @@
      "rialzo": 9,
      "ferma": 89,
      "taglio": 2,
-     "scambi": 172368
+     "scambi": 172378
     }
    ],
    "boe": [
@@ -584,7 +577,7 @@
      "riunione": "2027-02-04",
      "rialzo": 78,
      "ferma": 22,
-     "taglio": 1,
+     "taglio": 0,
      "scambi": 110857
     }
    ]
@@ -779,74 +772,74 @@
   "scommesse": [
    {
     "domanda": "US x Iran effective ceasefire continues through December 31, 2026?",
-    "chance_pct": 7.0,
-    "scambi_24h": 1481309,
-    "var_24h_pct": -85.5
+    "chance_pct": 7.9,
+    "scambi_24h": 1513542,
+    "var_24h_pct": -85.1
    },
    {
     "domanda": "US x Cuba effective ceasefire continues through December 31, 2026?",
-    "chance_pct": 72.5,
-    "scambi_24h": 886337,
-    "var_24h_pct": -19.0
+    "chance_pct": 84.0,
+    "scambi_24h": 917381,
+    "var_24h_pct": -7.5
    },
    {
     "domanda": "Israel x Iran ceasefire continues through January 5, 2027?",
     "chance_pct": 73.0,
-    "scambi_24h": 573209,
+    "scambi_24h": 589346,
     "var_24h_pct": -18.0
    },
    {
     "domanda": "Cuban regime falls by January 31, 2027?",
-    "chance_pct": 4.7,
-    "scambi_24h": 384492,
-    "var_24h_pct": -0.9
+    "chance_pct": 4.5,
+    "scambi_24h": 383608,
+    "var_24h_pct": -1.0
    },
    {
     "domanda": "Israel x Iran ceasefire continues through December 31?",
-    "chance_pct": 97.5,
-    "scambi_24h": 294257,
-    "var_24h_pct": -0.4
+    "chance_pct": 97.9,
+    "scambi_24h": 293330,
+    "var_24h_pct": -0.1
    },
    {
     "domanda": "Will China invade Taiwan by December 31, 2027?",
     "chance_pct": 9.5,
-    "scambi_24h": 289068,
-    "var_24h_pct": -1.0
-   },
-   {
-    "domanda": "US announces end of Iranian blockade by March 31, 2027?",
-    "chance_pct": 25.5,
-    "scambi_24h": 106985,
+    "scambi_24h": 259459,
     "var_24h_pct": -1.0
    },
    {
     "domanda": "Russia x Ukraine ceasefire by June 30, 2027?",
     "chance_pct": 17.5,
-    "scambi_24h": 105662,
+    "scambi_24h": 140441,
     "var_24h_pct": 1.0
    },
    {
+    "domanda": "US announces end of Iranian blockade by March 31, 2027?",
+    "chance_pct": 25.5,
+    "scambi_24h": 99012,
+    "var_24h_pct": -1.0
+   },
+   {
     "domanda": "Will China invade Taiwan by June 30, 2027?",
-    "chance_pct": 7.3,
-    "scambi_24h": 83638,
+    "chance_pct": 7.2,
+    "scambi_24h": 92941,
     "var_24h_pct": 2.1
    },
    {
     "domanda": "Will China blockade Taiwan by December 31, 2027?",
     "chance_pct": 17.0,
-    "scambi_24h": 62420,
+    "scambi_24h": 65660,
     "var_24h_pct": 1.5
    },
    {
     "domanda": "Will the Iranian regime fall by March 31, 2027?",
-    "chance_pct": 5.7,
-    "scambi_24h": 40428,
-    "var_24h_pct": 1.8
+    "chance_pct": 5.5,
+    "scambi_24h": 40448,
+    "var_24h_pct": 1.7
    },
    {
     "domanda": "Will the Iranian regime fall before 2028?",
     "chance_pct": 18.5,
-    "scambi_24h": 17173,
+    "scambi_24h": 17009,
     "var_24h_pct": 3.0
    }
   ],
@@ -952,7 +945,7 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 135,
+  "titoli_letti": 136,
   "temi": [
    {
     "tema": "Fed severa",
@@ -964,11 +957,11 @@
    },
    {
     "tema": "guerra",
-    "titoli": 20,
-    "quota_pct": 15,
+    "titoli": 16,
+    "quota_pct": 12,
     "quota_solita_pct": 10,
     "in_accelerazione": false,
-    "esempio": "US President Donald Trump weighs fresh strikes on Iran in days as security team meets - FXStreet"
+    "esempio": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite - Bloomberg.com"
    },
    {
     "tema": "inflazione",
@@ -1043,11 +1036,11 @@
    },
    {
     "voce": "Oro: future contro spot",
-    "valore": 3577.1,
+    "valore": 3576.5,
     "fonte": "CNBC, Comex",
     "secondo_valore": 3567.91,
     "seconda_fonte": "CNBC, spot",
-    "differenza": 0.258,
+    "differenza": 0.241,
     "unita": "%",
     "ok": true,
     "nota": "il future vale un po' di più dello spot: è normale"
@@ -1127,12 +1120,12 @@
   {
    "fonte": "polymarket",
    "stato": "ok",
-   "letta": "2026-12-31T05:31:52Z"
+   "letta": "2026-12-31T06:31:44Z"
   },
   {
    "fonte": "politica",
    "stato": "ok",
-   "letta": "2026-12-31T05:31:52Z"
+   "letta": "2026-12-31T06:31:44Z"
   },
   {
    "fonte": "riunioni_fed",
@@ -1193,9 +1186,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-31T06:16:48Z"
+   "letta": "2026-12-31T06:31:44Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 0.6
+ "secondi": 2.6
 }
