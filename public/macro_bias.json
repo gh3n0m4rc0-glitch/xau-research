@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-31T03:03:31Z",
+ "timestamp_utc": "2026-12-31T03:16:38Z",
  "bias": -0.179,
  "confidence": 0.358,
  "regime": "moderatamente sfavorevole",
@@ -32,6 +32,7 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
+  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -51,25 +52,25 @@
     "ultimo": 5.076,
     "ora": "2026-12-30T21:45:53.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": -2.9,
+    "var_1h": 0.0,
     "var_4h": 0.0,
     "var_24h": 2.0
    },
    "tasso_2y": {
-    "ultimo": 4.877,
-    "ora": "2026-12-30T21:51:41.000-0500",
+    "ultimo": 4.875,
+    "ora": "2026-12-30T22:13:33.000-0500",
     "unita_variazioni": "pb",
-    "var_1h": 0.9,
-    "var_4h": 2.3,
-    "var_24h": 3.8
+    "var_1h": 0.7,
+    "var_4h": 2.1,
+    "var_24h": 3.6
    },
    "dollaro_dxy": {
-    "ultimo": 106.989,
-    "ora": "2026-12-30T22:02:41.000-0500",
+    "ultimo": 106.98,
+    "ora": "2026-12-30T22:15:48.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.035,
-    "var_4h": 0.017,
-    "var_24h": -0.01
+    "var_1h": -0.07,
+    "var_4h": 0.008,
+    "var_24h": -0.019
    },
    "vix": {
     "ultimo": 16.82,
@@ -80,36 +81,36 @@
     "var_24h": 1.27
    },
    "oro_futures": {
-    "ultimo": 3570.7,
-    "ora": "2026-12-30T21:52:38.000-0500",
+    "ultimo": 3578.6,
+    "ora": "2026-12-30T22:05:47.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.725,
-    "var_4h": 1.05,
-    "var_24h": 1.05
+    "var_1h": 1.008,
+    "var_4h": 1.273,
+    "var_24h": 1.273
    },
    "argento": {
-    "ultimo": 41.5,
-    "ora": "2026-12-30T21:52:37.000-0500",
+    "ultimo": 41.74,
+    "ora": "2026-12-30T22:05:47.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 2.091,
-    "var_4h": 2.295,
-    "var_24h": 2.295
+    "var_1h": 2.555,
+    "var_4h": 2.886,
+    "var_24h": 2.886
    },
    "petrolio_wti": {
-    "ultimo": 78.91,
-    "ora": "2026-12-30T21:52:38.000-0500",
+    "ultimo": 78.86,
+    "ora": "2026-12-30T22:05:47.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.638,
-    "var_4h": 3.339,
-    "var_24h": 3.339
+    "var_1h": 0.433,
+    "var_4h": 3.274,
+    "var_24h": 3.274
    },
    "rame": {
-    "ultimo": 5.8865,
-    "ora": "2026-12-30T21:52:39.000-0500",
+    "ultimo": 6.0845,
+    "ora": "2026-12-30T22:05:45.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 6.649,
-    "var_4h": 7.428,
-    "var_24h": 7.428
+    "var_1h": 9.918,
+    "var_4h": 11.041,
+    "var_24h": 11.041
    },
    "gld": {
     "ultimo": 322.23,
@@ -120,25 +121,25 @@
     "var_24h": 0.0
    },
    "usdcny": {
-    "ultimo": 6.6638,
-    "ora": "2026-12-30T22:02:00.000-0500",
+    "ultimo": 6.6639,
+    "ora": "2026-12-30T22:15:00.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.036,
-    "var_4h": 0.024,
-    "var_24h": 0.024
+    "var_1h": -0.006,
+    "var_4h": 0.026,
+    "var_24h": 0.026
    },
-   "punteggio_4h": 0.083,
-   "punteggio_24h": 0.112,
-   "rapporto_oro_argento": 86.04
+   "punteggio_4h": 0.093,
+   "punteggio_24h": 0.118,
+   "rapporto_oro_argento": 85.74
   },
   "etf": {
-   "gld_tonnellate_stimate": 1020.9,
+   "gld_tonnellate_stimate": 1018.6,
    "data": "2026-12-31",
    "giorni_di_storico": 53,
    "nota": "stima: azioni in circolazione x prezzo GLD / prezzo oro",
-   "flusso_5g_t": -10.5,
-   "flusso_20g_t": -4.0,
-   "punteggio": -0.159
+   "flusso_5g_t": -12.7,
+   "flusso_20g_t": -6.2,
+   "punteggio": -0.243
   },
   "nowcast_inflazione": {
    "fonte": "Cleveland Fed",
@@ -325,13 +326,6 @@
    "pboc_mesi_di_acquisti": 25,
    "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
-  },
-  "geopolitica": {
-   "intensita_24h": 3.6092,
-   "media_30g": 2.7572,
-   "z": 1.14,
-   "allarme": false,
-   "punteggio": 0.514
   },
   "sintesi": "nessun segnale extra forte"
  },
