@@ -1,9 +1,9 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-31T16:32:11Z",
+ "timestamp_utc": "2026-12-31T16:46:38Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
- "sintesi": "Nelle ultime 24 ore: scommesse: \"US x Iran effective ceasefire continues through December 31, 2026?\" -84 punti, ora 10%; scommesse: \"Israel x Iran ceasefire continues through January 2, 2027?\" -14 punti, ora 75%; tasso USA a 2 anni +10,4 pb. Fed del 27/1/27: rialzo al 90%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, il resto normale. Da notare: oro giù insieme alle borse con la paura che sale.",
+ "sintesi": "Nelle ultime 24 ore: scommesse: \"US x Iran effective ceasefire continues through December 31, 2026?\" -84 punti, ora 10%; scommesse: \"Israel x Iran ceasefire continues through January 2, 2027?\" -14 punti, ora 75%; tasso USA a 2 anni +10,2 pb. Fed del 27/1/27: rialzo all'89%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, il resto normale. Da notare: oro giù insieme alle borse con la paura che sale.",
  "cambiato": [
   {
    "cosa": "US x Iran effective ceasefire continues through December 31, 2026?",
@@ -21,52 +21,52 @@
   },
   {
    "cosa": "tasso USA a 2 anni",
-   "variazione": 10.4,
+   "variazione": 10.2,
    "unita": "pb",
    "peso": 1.7,
-   "testo": "Tasso USA a 2 anni +10,4 pb"
-  },
-  {
-   "cosa": "tasso reale a 10 anni",
-   "variazione": 8.7,
-   "unita": "pb",
-   "peso": 1.5,
-   "testo": "Tasso reale a 10 anni +8,7 pb"
+   "testo": "Tasso USA a 2 anni +10,2 pb"
   },
   {
    "cosa": "Dow",
-   "variazione": -1.45,
+   "variazione": -1.47,
    "unita": "%",
    "peso": 1.5,
    "testo": "Dow -1,5%"
   },
   {
-   "cosa": "VIX",
-   "variazione": 2.51,
-   "unita": "punti",
-   "peso": 1.3,
-   "testo": "VIX +2,5 punti"
+   "cosa": "tasso reale a 10 anni",
+   "variazione": 8.3,
+   "unita": "pb",
+   "peso": 1.4,
+   "testo": "Tasso reale a 10 anni +8,3 pb"
   },
   {
    "cosa": "Nasdaq",
-   "variazione": -1.78,
+   "variazione": -1.77,
    "unita": "%",
    "peso": 1.3,
    "testo": "Nasdaq -1,8%"
   },
   {
+   "cosa": "VIX",
+   "variazione": 2.39,
+   "unita": "punti",
+   "peso": 1.2,
+   "testo": "VIX +2,4 punti"
+  },
+  {
    "cosa": "petrolio",
-   "variazione": 3.27,
+   "variazione": 3.22,
    "unita": "%",
    "peso": 1.1,
-   "testo": "Petrolio +3,3%"
+   "testo": "Petrolio +3,2%"
   }
  ],
  "mercati": {
   "XAUUSD": {
    "nome": "oro",
-   "prezzo": 3583.2,
-   "var_1g_pct": 1.4,
+   "prezzo": 3585.6,
+   "var_1g_pct": 1.47,
    "ampiezza": {
     "nome": "oro",
     "giorno": "2026-12-31",
@@ -89,22 +89,22 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": -1.76,
+    "movimento": -1.69,
     "da": [
      {
       "spinta": "dollaro",
       "su": true,
-      "punti": -1.43
+      "punti": -1.52
      },
      {
       "spinta": "paura in borsa",
       "su": true,
-      "punti": -1.03
+      "punti": -1.0
      },
      {
       "spinta": "tassi reali",
       "su": true,
-      "punti": -0.12
+      "punti": -0.11
      },
      {
       "spinta": "inflazione attesa",
@@ -112,13 +112,13 @@
       "punti": -0.06
      }
     ],
-    "non_spiegato": 0.88,
+    "non_spiegato": 1.0,
     "quota_spiegata_di_solito": 0.14,
     "strano": false,
-    "testo": "Oro -1,8% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
+    "testo": "Oro -1,7% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (14%), si muove per conto suo."
    },
    "vento": {
-    "punteggio": 0.09,
+    "punteggio": 0.08,
     "verso": 0,
     "a_favore": [
      "inflazione attesa",
@@ -135,13 +135,13 @@
   },
   "US100": {
    "nome": "Nasdaq",
-   "prezzo": 27146.98,
+   "prezzo": 27147.909,
    "var_1g_pct": -1.48,
    "ampiezza": {
     "nome": "Nasdaq",
     "giorno": "2026-12-31",
     "attesa_pct": 1.48,
-    "attesa_punti": 400.0,
+    "attesa_punti": 401.0,
     "unita": "punti",
     "fascia_pct": [
      0.92,
@@ -153,18 +153,18 @@
     ],
     "solita_pct": 2.07,
     "livello": "più stretto del solito",
-    "fatta_finora_pct": 1.62,
+    "fatta_finora_pct": 1.63,
     "eventi": [],
-    "testo": "Nasdaq: attesi circa 400 punti fra massimo e minimo (1,48%), 8 volte su 10 fra 250 e 706; più stretto del solito; già fatto 1,62%."
+    "testo": "Nasdaq: attesi circa 401 punti fra massimo e minimo (1,48%), 8 volte su 10 fra 250 e 706; più stretto del solito; già fatto 1,63%."
    },
    "perche": {
     "giorni": 5,
-    "movimento": -3.11,
+    "movimento": -3.1,
     "da": [
      {
       "spinta": "paura in borsa",
       "su": true,
-      "punti": -3.15
+      "punti": -3.06
      },
      {
       "spinta": "tassi USA a 2 anni",
@@ -177,10 +177,10 @@
       "punti": 0.02
      }
     ],
-    "non_spiegato": 0.06,
+    "non_spiegato": -0.02,
     "quota_spiegata_di_solito": 0.66,
     "strano": false,
-    "testo": "Nasdaq -3,1% in 5 giorni: -3,1 dalla paura in borsa su, +0,1 da altro."
+    "testo": "Nasdaq -3,1% in 5 giorni: -3,1 dalla paura in borsa su, -0,0 da altro."
    },
    "vento": {
     "punteggio": 0.08,
@@ -199,8 +199,8 @@
   },
   "US30": {
    "nome": "Dow",
-   "prezzo": 49432.86,
-   "var_1g_pct": -1.06,
+   "prezzo": 49424.34,
+   "var_1g_pct": -1.08,
    "ampiezza": {
     "nome": "Dow",
     "giorno": "2026-12-31",
@@ -223,17 +223,17 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": -2.21,
+    "movimento": -2.23,
     "da": [
      {
       "spinta": "paura in borsa",
       "su": true,
-      "punti": -1.75
+      "punti": -1.71
      },
      {
       "spinta": "tassi USA a 10 anni",
       "su": true,
-      "punti": -0.73
+      "punti": -0.71
      },
      {
       "spinta": "tassi USA a 2 anni",
@@ -241,10 +241,10 @@
       "punti": 0.18
      }
     ],
-    "non_spiegato": 0.09,
+    "non_spiegato": 0.01,
     "quota_spiegata_di_solito": 0.62,
     "strano": false,
-    "testo": "Dow -2,2% in 5 giorni: -1,8 dalla paura in borsa su, -0,7 dai tassi USA a 10 anni su, +0,2 dai tassi USA a 2 anni su, +0,1 da altro."
+    "testo": "Dow -2,2% in 5 giorni: -1,7 dalla paura in borsa su, -0,7 dai tassi USA a 10 anni su, +0,2 dai tassi USA a 2 anni su, +0,0 da altro."
    },
    "vento": {
     "punteggio": 0.08,
@@ -261,8 +261,8 @@
   },
   "EURUSD": {
    "nome": "euro",
-   "prezzo": 1.0559,
-   "var_1g_pct": -0.37,
+   "prezzo": 1.0551,
+   "var_1g_pct": -0.44,
    "ampiezza": {
     "nome": "euro",
     "giorno": "2026-12-31",
@@ -279,13 +279,13 @@
     ],
     "solita_pct": 0.55,
     "livello": "normale",
-    "fatta_finora_pct": 0.52,
+    "fatta_finora_pct": 0.56,
     "eventi": [],
-    "testo": "Euro: attesi circa 59 pip fra massimo e minimo (0,56%), 8 volte su 10 fra 36 e 92; normale; già fatto 0,52%."
+    "testo": "Euro: attesi circa 59 pip fra massimo e minimo (0,56%), 8 volte su 10 fra 36 e 92; normale; già fatto 0,56%."
    },
    "perche": {
     "giorni": 5,
-    "movimento": -1.36,
+    "movimento": -1.44,
     "da": [
      {
       "spinta": "differenza dei tassi",
@@ -298,23 +298,23 @@
       "punti": -0.12
      },
      {
-      "spinta": "oro",
-      "su": false,
-      "punti": -0.09
-     },
-     {
       "spinta": "paura in borsa",
       "su": true,
       "punti": -0.08
+     },
+     {
+      "spinta": "oro",
+      "su": false,
+      "punti": -0.08
      }
     ],
-    "non_spiegato": -0.82,
+    "non_spiegato": -0.9,
     "quota_spiegata_di_solito": 0.19,
     "strano": false,
     "testo": "Euro -1,4% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (19%), si muove per conto suo."
    },
    "vento": {
-    "punteggio": -0.13,
+    "punteggio": -0.12,
     "verso": 0,
     "a_favore": [
      "stress finanziario"
@@ -328,8 +328,8 @@
   },
   "GBPUSD": {
    "nome": "sterlina",
-   "prezzo": 1.2688,
-   "var_1g_pct": -0.1,
+   "prezzo": 1.2675,
+   "var_1g_pct": -0.2,
    "ampiezza": {
     "nome": "sterlina",
     "giorno": "2026-12-31",
@@ -352,12 +352,12 @@
    },
    "perche": {
     "giorni": 5,
-    "movimento": -0.8,
+    "movimento": -0.9,
     "da": [
      {
       "spinta": "euro",
       "su": false,
-      "punti": -1.21
+      "punti": -1.28
      },
      {
       "spinta": "borse",
@@ -375,13 +375,13 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": 0.5,
+    "non_spiegato": 0.46,
     "quota_spiegata_di_solito": 0.76,
     "strano": false,
-    "testo": "Sterlina -0,8% in 5 giorni: -1,2 dall'euro giù, -0,1 dalle borse giù, +0,5 da altro."
+    "testo": "Sterlina -0,9% in 5 giorni: -1,3 dall'euro giù, -0,1 dalle borse giù, +0,5 da altro."
    },
    "vento": {
-    "punteggio": -0.55,
+    "punteggio": -0.54,
     "verso": -1,
     "a_favore": [
      "stress finanziario"
@@ -395,8 +395,8 @@
   },
   "USDJPY": {
    "nome": "dollaro contro yen",
-   "prezzo": 162.84,
-   "var_1g_pct": 0.25,
+   "prezzo": 162.86,
+   "var_1g_pct": 0.26,
    "ampiezza": {
     "nome": "dollaro contro yen",
     "giorno": "2026-12-31",
@@ -413,18 +413,18 @@
     ],
     "solita_pct": 0.49,
     "livello": "normale",
-    "fatta_finora_pct": 0.39,
+    "fatta_finora_pct": 0.41,
     "eventi": [],
-    "testo": "Dollaro contro yen: attesi circa 67 pip fra massimo e minimo (0,41%), 8 volte su 10 fra 39 e 114; normale; già fatto 0,39%."
+    "testo": "Dollaro contro yen: attesi circa 67 pip fra massimo e minimo (0,41%), 8 volte su 10 fra 39 e 114; normale; già fatto 0,41%."
    },
    "perche": {
     "giorni": 5,
-    "movimento": 0.55,
+    "movimento": 0.57,
     "da": [
      {
       "spinta": "tassi USA a 10 anni",
       "su": true,
-      "punti": 0.23
+      "punti": 0.22
      },
      {
       "spinta": "paura in borsa",
@@ -442,13 +442,13 @@
       "punti": 0.0
      }
     ],
-    "non_spiegato": 0.03,
+    "non_spiegato": 0.05,
     "quota_spiegata_di_solito": 0.15,
     "strano": false,
     "testo": "Dollaro contro yen +0,6% in 5 giorni: tassi, dollaro e borse di solito spiegano poco dei suoi movimenti (15%), si muove per conto suo."
    },
    "vento": {
-    "punteggio": 0.57,
+    "punteggio": 0.56,
     "verso": 1,
     "a_favore": [
      "stress finanziario"
@@ -563,9 +563,9 @@
    {
     "riunione": "2027-01-27",
     "future": {
-     "tasso_atteso": 4.36,
+     "tasso_atteso": 4.355,
      "mossa_pb": 22,
-     "chance_mossa_pct": 88,
+     "chance_mossa_pct": 86,
      "verso": "rialzo"
     },
     "polymarket": {
@@ -577,9 +577,9 @@
    {
     "riunione": "2027-03-17",
     "future": {
-     "tasso_atteso": 4.559,
-     "mossa_pb": 20,
-     "chance_mossa_pct": 80,
+     "tasso_atteso": 4.565,
+     "mossa_pb": 21,
+     "chance_mossa_pct": 84,
      "verso": "rialzo"
     },
     "polymarket": {
@@ -592,8 +592,8 @@
     "riunione": "2027-04-28",
     "future": {
      "tasso_atteso": 4.67,
-     "mossa_pb": 11,
-     "chance_mossa_pct": 44,
+     "mossa_pb": 10,
+     "chance_mossa_pct": 42,
      "verso": "rialzo"
     },
     "polymarket": {
@@ -619,38 +619,38 @@
    {
     "riunione": "2027-07-28",
     "future": {
-     "tasso_atteso": 4.835,
+     "tasso_atteso": 4.83,
      "mossa_pb": 5,
-     "chance_mossa_pct": 20,
+     "chance_mossa_pct": 18,
      "verso": "rialzo"
     }
    },
    {
     "riunione": "2027-09-15",
     "future": {
-     "tasso_atteso": 4.845,
-     "mossa_pb": 1,
-     "chance_mossa_pct": 4,
-     "verso": "ferma"
+     "tasso_atteso": 4.85,
+     "mossa_pb": 2,
+     "chance_mossa_pct": 8,
+     "verso": "rialzo"
     }
    }
   ],
   "prossima": {
    "riunione": "2027-01-27",
    "verso": "rialzo",
-   "chance_mossa_pct": 90,
+   "chance_mossa_pct": 89,
    "fonti": {
-    "future": 88,
+    "future": 86,
     "polymarket": 92
    },
-   "distanza_fra_fonti": 4
+   "distanza_fra_fonti": 6
   },
   "fine_strada": {
    "riunione": "2027-09-15",
-   "tasso_atteso": 4.845,
+   "tasso_atteso": 4.85,
    "mosse_da_25": 2.8
   },
-  "testo": "Prossima Fed il 27/1: rialzo dato al 90% (future 88%, scommesse 92%); entro il 15/9/27 il mercato vede il tasso al 4,84%."
+  "testo": "Prossima Fed il 27/1: rialzo dato all'89% (future 86%, scommesse 92%); entro il 15/9/27 il mercato vede il tasso al 4,85%."
  },
  "altre_banche": {
   "scommesse": {
@@ -1045,23 +1045,23 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 112,
+  "titoli_letti": 118,
   "temi": [
    {
-    "tema": "guerra",
-    "titoli": 18,
-    "quota_pct": 16,
-    "quota_solita_pct": 10,
-    "in_accelerazione": false,
-    "esempio": "Gold set for worst year since 2013 amid war, rate hikes - Crypto Briefing"
-   },
-   {
     "tema": "Fed severa",
-    "titoli": 16,
-    "quota_pct": 14,
+    "titoli": 22,
+    "quota_pct": 19,
     "quota_solita_pct": 4,
     "in_accelerazione": true,
     "esempio": "Gold and silver extend losses as hawkish Fed minutes sink Wall Street, crude oil tumbles – Kitco PM Report - Kitco"
+   },
+   {
+    "tema": "guerra",
+    "titoli": 20,
+    "quota_pct": 17,
+    "quota_solita_pct": 10,
+    "in_accelerazione": false,
+    "esempio": "US President Donald Trump weighs fresh strikes on Iran in days as security team meets - FXStreet"
    },
    {
     "tema": "dazi",
@@ -1073,19 +1073,11 @@
    },
    {
     "tema": "inflazione",
-    "titoli": 1,
-    "quota_pct": 1,
+    "titoli": 2,
+    "quota_pct": 2,
     "quota_solita_pct": 4,
     "in_accelerazione": false,
     "esempio": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk - Bloomberg.com"
-   },
-   {
-    "tema": "banche centrali e oro",
-    "titoli": 1,
-    "quota_pct": 1,
-    "quota_solita_pct": 0,
-    "in_accelerazione": false,
-    "esempio": "The world’s central banks are buying Gold. Shouldn’t americans? - FXStreet"
    },
    {
     "tema": "recessione",
@@ -1212,44 +1204,44 @@
    },
    {
     "voce": "Oro: future contro spot",
-    "valore": 3583.2,
+    "valore": 3585.6,
     "fonte": "CNBC, Comex",
-    "secondo_valore": 3571.1,
+    "secondo_valore": 3575.14,
     "seconda_fonte": "CNBC, spot",
-    "differenza": 0.339,
+    "differenza": 0.293,
     "unita": "%",
     "ok": true,
     "nota": "il future vale un po' di più dello spot: è normale"
    },
    {
     "voce": "Euro-dollaro",
-    "valore": 1.0559,
+    "valore": 1.0551,
     "fonte": "CNBC",
     "secondo_valore": 1.0585,
     "seconda_fonte": "BCE, fixing delle 14:15",
-    "differenza": -0.246,
+    "differenza": -0.321,
     "unita": "%",
     "ok": true,
     "nota": "orari diversi nella stessa giornata"
    },
    {
     "voce": "Sterlina-dollaro",
-    "valore": 1.2688,
+    "valore": 1.2675,
     "fonte": "CNBC",
     "secondo_valore": 1.2707,
     "seconda_fonte": "BCE, fixing delle 14:15",
-    "differenza": -0.15,
+    "differenza": -0.253,
     "unita": "%",
     "ok": true,
     "nota": "orari diversi nella stessa giornata"
    },
    {
     "voce": "Dollaro-yen",
-    "valore": 162.84,
+    "valore": 162.86,
     "fonte": "CNBC",
     "secondo_valore": 162.598,
     "seconda_fonte": "BCE, fixing delle 14:15",
-    "differenza": 0.149,
+    "differenza": 0.161,
     "unita": "%",
     "ok": true,
     "nota": "orari diversi nella stessa giornata"
@@ -1277,11 +1269,11 @@
    },
    {
     "voce": "Fed, chance di una mossa alla prossima riunione",
-    "valore": 88.0,
+    "valore": 86.0,
     "fonte": "future",
     "secondo_valore": 92.0,
     "seconda_fonte": "polymarket",
-    "differenza": -4.0,
+    "differenza": -6.0,
     "unita": "punti",
     "ok": true
    }
@@ -1362,9 +1354,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-31T16:32:11Z"
+   "letta": "2026-12-31T16:46:38Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 3.0
+ "secondi": 0.4
 }
