@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-31T21:46:32Z",
+ "timestamp_utc": "2026-12-31T22:02:14Z",
  "bias": 0.022,
  "confidence": 0.011,
  "regime": "moderatamente sfavorevole",
@@ -45,7 +45,7 @@
     "ora": "2026-12-31T14:30:00.000-0500",
     "unita_variazioni": "pb",
     "var_1h": 0.0,
-    "var_4h": 1.5,
+    "var_4h": 0.1,
     "var_24h": 8.7
    },
    "tasso_10y": {
@@ -53,7 +53,7 @@
     "ora": "2026-12-31T14:30:00.000-0500",
     "unita_variazioni": "pb",
     "var_1h": 0.0,
-    "var_4h": 1.7,
+    "var_4h": 0.2,
     "var_24h": 14.4
    },
    "tasso_2y": {
@@ -61,63 +61,63 @@
     "ora": "2026-12-31T14:30:00.000-0500",
     "unita_variazioni": "pb",
     "var_1h": 0.0,
-    "var_4h": 1.2,
+    "var_4h": 0.0,
     "var_24h": 14.4
    },
    "dollaro_dxy": {
-    "ultimo": 107.468,
-    "ora": "2026-12-31T16:45:44.000-0500",
+    "ultimo": 107.463,
+    "ora": "2026-12-31T17:01:04.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.003,
-    "var_4h": 0.048,
-    "var_24h": 0.437
+    "var_1h": -0.006,
+    "var_4h": 0.054,
+    "var_24h": 0.433
    },
    "vix": {
     "ultimo": 17.69,
     "ora": "2026-12-31T16:15:01.000-0500",
     "unita_variazioni": "punti",
-    "var_1h": -0.28,
-    "var_4h": -1.58,
+    "var_1h": -0.23,
+    "var_4h": -1.4,
     "var_24h": 0.87
    },
    "oro_futures": {
-    "ultimo": 3587.4,
-    "ora": "2026-12-31T16:35:41.000-0500",
+    "ultimo": 3590.8,
+    "ora": "2026-12-31T16:51:15.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.084,
-    "var_4h": 0.036,
-    "var_24h": 1.523
+    "var_1h": 0.086,
+    "var_4h": 0.204,
+    "var_24h": 1.619
    },
    "argento": {
-    "ultimo": 42.545,
-    "ora": "2026-12-31T16:35:01.000-0500",
+    "ultimo": 42.565,
+    "ora": "2026-12-31T16:50:56.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.433,
-    "var_4h": 0.071,
-    "var_24h": 4.871
+    "var_1h": -0.164,
+    "var_4h": 0.165,
+    "var_24h": 4.92
    },
    "petrolio_wti": {
-    "ultimo": 80.5,
-    "ora": "2026-12-31T16:35:41.000-0500",
+    "ultimo": 80.53,
+    "ora": "2026-12-31T16:51:05.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.198,
-    "var_4h": -0.617,
-    "var_24h": 5.422
+    "var_1h": -0.149,
+    "var_4h": -0.494,
+    "var_24h": 5.461
    },
    "rame": {
-    "ultimo": 6.025,
-    "ora": "2026-12-31T16:35:12.000-0500",
+    "ultimo": 6.028,
+    "ora": "2026-12-31T16:50:40.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.281,
-    "var_4h": 0.241,
-    "var_24h": 9.955
+    "var_1h": -0.058,
+    "var_4h": 0.141,
+    "var_24h": 10.01
    },
    "gld": {
     "ultimo": 326.88,
     "ora": "2026-12-31T16:10:00.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.205,
-    "var_4h": -0.101,
+    "var_1h": -0.028,
+    "var_4h": -0.183,
     "var_24h": 1.443
    },
    "usdcny": {
@@ -126,20 +126,20 @@
     "unita_variazioni": "%",
     "var_1h": 0.0,
     "var_4h": 0.0,
-    "var_24h": 0.056
+    "var_24h": 0.0
    },
-   "punteggio_4h": -0.293,
-   "punteggio_24h": -0.491,
-   "rapporto_oro_argento": 84.32
+   "punteggio_4h": -0.165,
+   "punteggio_24h": -0.49,
+   "rapporto_oro_argento": 84.36
   },
   "etf": {
-   "gld_tonnellate_stimate": 1029.9,
+   "gld_tonnellate_stimate": 1028.9,
    "data": "2026-12-31",
    "giorni_di_storico": 53,
    "nota": "stima: azioni in circolazione x prezzo GLD / prezzo oro",
-   "flusso_5g_t": -1.4,
-   "flusso_20g_t": 5.1,
-   "punteggio": 0.201
+   "flusso_5g_t": -2.4,
+   "flusso_20g_t": 4.1,
+   "punteggio": 0.163
   },
   "nowcast_inflazione": {
    "fonte": "Cleveland Fed",
@@ -363,7 +363,7 @@
    "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
   },
-  "sintesi": "tassi/dollaro ultime 4h contro oro (-0.29)"
+  "sintesi": "nessun segnale extra forte"
  },
  "terminale": {
   "peso_nel_bias": 0,
@@ -661,6 +661,6 @@
  },
  "news_giudicate": false,
  "fonti_mancanti_testo": "",
- "extra_sintesi": "Terminale: oro ribassista 20/100, fondi leggeri (24/100) | tassi/dollaro ultime 4h contro oro (-0.29)",
+ "extra_sintesi": "Terminale: oro ribassista 20/100, fondi leggeri (24/100) | nessun segnale extra forte",
  "ultimo_dato": ""
 }
