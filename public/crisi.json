@@ -1,71 +1,71 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-31T21:01:10Z",
- "giorno": "2026-12-30",
- "indice_crisi": 60.3,
- "indice_4_settimane_fa": 57.7,
+ "timestamp_utc": "2026-12-31T21:15:57Z",
+ "giorno": "2026-12-31",
+ "indice_crisi": 62.4,
+ "indice_4_settimane_fa": 59.1,
  "fase": "CORREZIONE",
  "allarme": 0,
  "allarme_da": "",
- "calo_dal_massimo_pct": -6.23,
- "chance_meno10_13s_pct": 13,
- "chance_meno5_4s_pct": 14,
+ "calo_dal_massimo_pct": -7.08,
+ "chance_meno10_13s_pct": 14,
+ "chance_meno5_4s_pct": 15,
  "ampiezza_4s_pct": 3.9,
  "attese": "Calo in corso che per ora somiglia a una correzione: 15 volte su 18 non e' diventata una crisi.",
- "blocco_tendenza": 76,
- "blocco_paura": 58,
- "blocco_credito": 42,
- "blocco_tassi": 65,
- "bussola_borsa": 1,
+ "blocco_tendenza": 79,
+ "blocco_paura": 66,
+ "blocco_credito": 41,
+ "blocco_tassi": 64,
+ "bussola_borsa": -1,
  "bussola_borsa200": -1,
  "bussola_tassi": 1,
  "bussola_ok": 1,
- "bussola_testo": "borsa su, tassi su",
- "nasdaq_su_media50_pct": 0.23,
- "tasso_2y": 4.839,
- "tasso_2y_var_60g": 0.279,
+ "bussola_testo": "borsa giu', tassi su: stretta, i SELL sugli indici rendono di piu'",
+ "nasdaq_su_media50_pct": -0.72,
+ "tasso_2y": 4.983,
+ "tasso_2y_var_60g": 0.423,
  "misure": [
   {
    "blocco": "tendenza",
    "nome": "S&P 500 sotto la media di 40 settimane",
-   "valore": 0.0147,
-   "percentile": 81
+   "valore": 0.0235,
+   "percentile": 83
   },
   {
    "blocco": "tendenza",
    "nome": "Calo dal massimo di 52 settimane",
-   "valore": 0.0603,
-   "percentile": 74
+   "valore": 0.0684,
+   "percentile": 76
   },
   {
    "blocco": "tendenza",
    "nome": "S&P 500 sotto la media di 10 settimane",
-   "valore": 0.0079,
-   "percentile": 75
+   "valore": 0.0097,
+   "percentile": 76
   },
   {
    "blocco": "paura",
    "nome": "VIX",
-   "valore": 16.82,
-   "percentile": 46
+   "valore": 17.69,
+   "percentile": 52
   },
   {
    "blocco": "paura",
    "nome": "VIX contro VIX a 3 mesi",
-   "valore": 0.8797,
-   "percentile": 47
+   "valore": 0.8934,
+   "percentile": 54
   },
   {
    "blocco": "paura",
    "nome": "MOVE, la paura sui bond",
-   "valore": 88.64,
-   "percentile": 60
+   "valore": 100.29,
+   "percentile": 72
   },
   {
    "blocco": "paura",
    "nome": "Volatilita' dell'S&P 500 su 13 settimane",
-   "valore": 0.0267,
-   "percentile": 80
+   "valore": 0.0317,
+   "percentile": 88
   },
   {
    "blocco": "credito",
@@ -82,14 +82,14 @@
   {
    "blocco": "credito",
    "nome": "Premio Baa, variazione su 13 settimane",
-   "valore": 0.1,
-   "percentile": 72
+   "valore": 0.08,
+   "percentile": 69
   },
   {
    "blocco": "tassi",
    "nome": "Curva 10 anni meno 3 mesi, variazione su 26 settimane",
-   "valore": -0.03,
-   "percentile": 50
+   "valore": -0.07,
+   "percentile": 48
   },
   {
    "blocco": "tassi",
@@ -615,8 +615,8 @@
    0
   ],
   [
-   "2026-12-30",
-   60.3,
+   "2026-12-31",
+   62.4,
    0
   ]
  ],
@@ -629,7 +629,8 @@
    "2026-12-25": 7430.93,
    "2026-12-28": 7418.97,
    "2026-12-29": 7393.4,
-   "2026-12-30": 7331.44
+   "2026-12-30": 7331.44,
+   "2026-12-31": 7265.61
   },
   "ndx": {
    "2026-12-22": 27528.256,
@@ -638,7 +639,8 @@
    "2026-12-25": 28003.512,
    "2026-12-28": 27924.635,
    "2026-12-29": 27755.769,
-   "2026-12-30": 27555.183
+   "2026-12-30": 27555.183,
+   "2026-12-31": 27264.361
   },
   "vix": {
    "2026-12-22": 17.35,
@@ -647,7 +649,8 @@
    "2026-12-25": 14.82,
    "2026-12-28": 15.43,
    "2026-12-29": 15.55,
-   "2026-12-30": 16.82
+   "2026-12-30": 16.82,
+   "2026-12-31": 17.69
   },
   "vix3m": {
    "2026-12-22": 20.13,
@@ -656,7 +659,8 @@
    "2026-12-25": 18.71,
    "2026-12-28": 18.25,
    "2026-12-29": 18.45,
-   "2026-12-30": 19.12
+   "2026-12-30": 19.12,
+   "2026-12-31": 19.8
   },
   "move": {
    "2026-12-22": 86.89,
@@ -665,7 +669,8 @@
    "2026-12-25": 82.73,
    "2026-12-28": 88.69,
    "2026-12-29": 89.14,
-   "2026-12-30": 88.64
+   "2026-12-30": 88.64,
+   "2026-12-31": 100.29
   },
   "y2": {
    "2026-12-22": 4.843,
@@ -674,7 +679,8 @@
    "2026-12-25": 4.858,
    "2026-12-28": 4.865,
    "2026-12-29": 4.864,
-   "2026-12-30": 4.839
+   "2026-12-30": 4.839,
+   "2026-12-31": 4.983
   }
  }
 }
