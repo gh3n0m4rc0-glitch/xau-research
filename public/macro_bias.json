@@ -1,13 +1,13 @@
 {
- "timestamp_utc": "2026-12-31T21:16:48Z",
- "bias": -0.164,
- "confidence": 0.327,
+ "timestamp_utc": "2026-12-31T21:31:33Z",
+ "bias": 0.022,
+ "confidence": 0.011,
  "regime": "moderatamente sfavorevole",
- "summary": "Macro ribassista (bias -0.16, conf 0.33): VIX contro oro (-0.44); dollaro contro oro (-0.33) | reale 10y 2.89%",
+ "summary": "Macro neutrale (bias +0.02, conf 0.01): VIX contro oro (-0.44); tasso 2y (Fed) pro oro (+0.38); dollaro contro oro (-0.33); rendimenti reali 10y pro oro (+0.23) | reale 10y 2.90%",
  "components": {
-  "real_yield_10y": -0.133,
+  "real_yield_10y": 0.225,
   "dollar_broad": -0.333,
-  "nominal_2y": -0.024,
+  "nominal_2y": 0.376,
   "breakeven_10y": -0.081,
   "vix": -0.443,
   "cot": 0.0
@@ -32,7 +32,6 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
-  "notizie banche centrali: 429 Client Error: Too Many Requests for url: https://news.go",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -65,12 +64,12 @@
     "var_24h": 14.4
    },
    "dollaro_dxy": {
-    "ultimo": 107.477,
-    "ora": "2026-12-31T16:15:59.000-0500",
+    "ultimo": 107.482,
+    "ora": "2026-12-31T16:30:56.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.007,
-    "var_4h": 0.071,
-    "var_24h": 0.446
+    "var_1h": 0.011,
+    "var_4h": 0.075,
+    "var_24h": 0.45
    },
    "vix": {
     "ultimo": 17.69,
@@ -81,32 +80,32 @@
     "var_24h": 0.87
    },
    "oro_futures": {
-    "ultimo": 3586.4,
-    "ora": "2026-12-31T16:05:56.000-0500",
+    "ultimo": 3588.3,
+    "ora": "2026-12-31T16:20:48.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.039,
-    "var_4h": -0.159,
-    "var_24h": 1.494
+    "var_1h": 0.014,
+    "var_4h": -0.106,
+    "var_24h": 1.548
    },
    "argento": {
-    "ultimo": 42.515,
-    "ora": "2026-12-31T16:05:54.000-0500",
+    "ultimo": 42.575,
+    "ora": "2026-12-31T16:20:35.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.352,
-    "var_4h": -0.503,
-    "var_24h": 4.797
+    "var_1h": -0.211,
+    "var_4h": -0.363,
+    "var_24h": 4.945
    },
    "petrolio_wti": {
-    "ultimo": 80.64,
-    "ora": "2026-12-31T16:05:51.000-0500",
+    "ultimo": 80.59,
+    "ora": "2026-12-31T16:20:51.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.062,
-    "var_4h": -0.358,
-    "var_24h": 5.605
+    "var_1h": -0.124,
+    "var_4h": -0.42,
+    "var_24h": 5.54
    },
    "rame": {
     "ultimo": 6.023,
-    "ora": "2026-12-31T16:05:54.000-0500",
+    "ora": "2026-12-31T16:20:30.000-0500",
     "unita_variazioni": "%",
     "var_1h": -0.224,
     "var_4h": -0.372,
@@ -128,18 +127,18 @@
     "var_4h": 0.0,
     "var_24h": 0.056
    },
-   "punteggio_4h": -0.24,
-   "punteggio_24h": -0.494,
-   "rapporto_oro_argento": 84.36
+   "punteggio_4h": -0.248,
+   "punteggio_24h": -0.495,
+   "rapporto_oro_argento": 84.28
   },
   "etf": {
-   "gld_tonnellate_stimate": 1030.2,
+   "gld_tonnellate_stimate": 1029.7,
    "data": "2026-12-31",
    "giorni_di_storico": 53,
    "nota": "stima: azioni in circolazione x prezzo GLD / prezzo oro",
-   "flusso_5g_t": -1.1,
-   "flusso_20g_t": 5.4,
-   "punteggio": 0.213
+   "flusso_5g_t": -1.7,
+   "flusso_20g_t": 4.8,
+   "punteggio": 0.19
   },
   "nowcast_inflazione": {
    "fonte": "Cleveland Fed",
@@ -278,7 +277,43 @@
      "data": "Wed, 25 Mar 2026 20:30:00 GMT"
     }
    ],
-   "agenda_7g": []
+   "agenda_7g": [
+    {
+     "evento": "Panel Discussion - Governor Michael S. Barr",
+     "tipo": "Speeches",
+     "ora_utc": "2027-01-04T13:00:00Z",
+     "orario_indicativo": false,
+     "dove": "At the 2027 Allied Social Science Associations Meeting, hosted by the American E"
+    },
+    {
+     "evento": "Panel Discussion - Governor Lisa D. Cook",
+     "tipo": "Speeches",
+     "ora_utc": "2027-01-04T19:30:00Z",
+     "orario_indicativo": false,
+     "dove": "At the National Association for Business Economics (NABE) Panel: &quot;The AI-Au"
+    },
+    {
+     "evento": "Speech - Vice Chair Philip N. Jefferson",
+     "tipo": "Speeches",
+     "ora_utc": "2027-01-06T14:25:00Z",
+     "orario_indicativo": false,
+     "dove": "At the Federal Reserve Day-After Conference on Financial Markets and Institution"
+    },
+    {
+     "evento": "Discussion - Vice Chair for Supervision Michelle W. Bowman",
+     "tipo": "Speeches",
+     "ora_utc": "2027-01-06T22:00:00Z",
+     "orario_indicativo": false,
+     "dove": "At the California Bankers Association&#8217;s 2027 Bank Presidents Seminar (virt"
+    },
+    {
+     "evento": "Speech - Vice Chair Philip N. Jefferson",
+     "tipo": "Speeches",
+     "ora_utc": "2027-01-07T17:00:00Z",
+     "orario_indicativo": false,
+     "dove": "At the Senior Loan Officer Opinion Survey (SLOOS) 60th Anniversary Conference, W"
+    }
+   ]
   },
   "cot_flusso": {
    "data": "2026-12-28",
@@ -288,14 +323,53 @@
    "flusso_z": 0.06,
    "punteggio_flusso": 0.038
   },
-  "geopolitica": {
-   "intensita_24h": 3.2844,
-   "media_30g": 2.7572,
-   "z": 0.7,
-   "allarme": false,
-   "punteggio": 0.338
+  "banche_centrali": {
+   "titoli_45g": [
+    {
+     "titolo": "Central bank gold buying marches on in October | Post by Marissa Salim | Insights - World Gold Council",
+     "data": "2026-12-03"
+    },
+    {
+     "titolo": "China extends gold-buying streak to 25 months as central bank demand remains strong - Kitco",
+     "data": "2026-12-07"
+    },
+    {
+     "titolo": "World Gold Council survey finds 45% of central banks plan to increase gold reserves - Crypto Briefing",
+     "data": "2026-12-27"
+    },
+    {
+     "titolo": "World Gold Council: Global central bank gold buying momentum continued in October, with China emerging as the largest buyer. - Moomoo",
+     "data": "2026-12-17"
+    },
+    {
+     "titolo": "China’s Central Bank Buys Gold for 25th Straight Month in November - Yicai Global",
+     "data": "2026-12-08"
+    },
+    {
+     "titolo": "China Keeps Buying Gold – Could Its Reserves Eventually Rival America’s? - CoinWeek",
+     "data": "2026-12-08"
+    },
+    {
+     "titolo": "Central Banks Continue to Buy Gold in 2026. Should Your Retirement Account Follow? - Fortune",
+     "data": "2026-12-10"
+    },
+    {
+     "titolo": "China’s net gold imports via Hong Kong fall 18% in November, but inventories remain strong - Kitco",
+     "data": "2026-12-29"
+    }
+   ],
+   "pboc_mesi_di_acquisti": 25,
+   "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
+   "nota": "regime di fondo, mensile: informativo"
   },
-  "sintesi": "tassi/dollaro ultime 4h contro oro (-0.24)"
+  "geopolitica": {
+   "intensita_24h": 3.2921,
+   "media_30g": 2.7572,
+   "z": 0.71,
+   "allarme": false,
+   "punteggio": 0.342
+  },
+  "sintesi": "tassi/dollaro ultime 4h contro oro (-0.25)"
  },
  "terminale": {
   "peso_nel_bias": 0,
@@ -593,6 +667,6 @@
  },
  "news_giudicate": false,
  "fonti_mancanti_testo": "",
- "extra_sintesi": "Terminale: oro ribassista 20/100, fondi leggeri (24/100) | tassi/dollaro ultime 4h contro oro (-0.24)",
+ "extra_sintesi": "Terminale: oro ribassista 20/100, fondi leggeri (24/100) | tassi/dollaro ultime 4h contro oro (-0.25)",
  "ultimo_dato": ""
 }
