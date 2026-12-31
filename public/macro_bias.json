@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-31T21:31:33Z",
+ "timestamp_utc": "2026-12-31T21:46:32Z",
  "bias": 0.022,
  "confidence": 0.011,
  "regime": "moderatamente sfavorevole",
@@ -32,6 +32,7 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
+  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -44,7 +45,7 @@
     "ora": "2026-12-31T14:30:00.000-0500",
     "unita_variazioni": "pb",
     "var_1h": 0.0,
-    "var_4h": 0.9,
+    "var_4h": 1.5,
     "var_24h": 8.7
    },
    "tasso_10y": {
@@ -52,7 +53,7 @@
     "ora": "2026-12-31T14:30:00.000-0500",
     "unita_variazioni": "pb",
     "var_1h": 0.0,
-    "var_4h": 1.3,
+    "var_4h": 1.7,
     "var_24h": 14.4
    },
    "tasso_2y": {
@@ -60,63 +61,63 @@
     "ora": "2026-12-31T14:30:00.000-0500",
     "unita_variazioni": "pb",
     "var_1h": 0.0,
-    "var_4h": 1.4,
+    "var_4h": 1.2,
     "var_24h": 14.4
    },
    "dollaro_dxy": {
-    "ultimo": 107.482,
-    "ora": "2026-12-31T16:30:56.000-0500",
+    "ultimo": 107.468,
+    "ora": "2026-12-31T16:45:44.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.011,
-    "var_4h": 0.075,
-    "var_24h": 0.45
+    "var_1h": -0.003,
+    "var_4h": 0.048,
+    "var_24h": 0.437
    },
    "vix": {
     "ultimo": 17.69,
     "ora": "2026-12-31T16:15:01.000-0500",
     "unita_variazioni": "punti",
-    "var_1h": -0.39,
-    "var_4h": -1.07,
+    "var_1h": -0.28,
+    "var_4h": -1.58,
     "var_24h": 0.87
    },
    "oro_futures": {
-    "ultimo": 3588.3,
-    "ora": "2026-12-31T16:20:48.000-0500",
+    "ultimo": 3587.4,
+    "ora": "2026-12-31T16:35:41.000-0500",
     "unita_variazioni": "%",
-    "var_1h": 0.014,
-    "var_4h": -0.106,
-    "var_24h": 1.548
+    "var_1h": -0.084,
+    "var_4h": 0.036,
+    "var_24h": 1.523
    },
    "argento": {
-    "ultimo": 42.575,
-    "ora": "2026-12-31T16:20:35.000-0500",
+    "ultimo": 42.545,
+    "ora": "2026-12-31T16:35:01.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.211,
-    "var_4h": -0.363,
-    "var_24h": 4.945
+    "var_1h": -0.433,
+    "var_4h": 0.071,
+    "var_24h": 4.871
    },
    "petrolio_wti": {
-    "ultimo": 80.59,
-    "ora": "2026-12-31T16:20:51.000-0500",
+    "ultimo": 80.5,
+    "ora": "2026-12-31T16:35:41.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.124,
-    "var_4h": -0.42,
-    "var_24h": 5.54
+    "var_1h": -0.198,
+    "var_4h": -0.617,
+    "var_24h": 5.422
    },
    "rame": {
-    "ultimo": 6.023,
-    "ora": "2026-12-31T16:20:30.000-0500",
+    "ultimo": 6.025,
+    "ora": "2026-12-31T16:35:12.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.224,
-    "var_4h": -0.372,
-    "var_24h": 9.919
+    "var_1h": -0.281,
+    "var_4h": 0.241,
+    "var_24h": 9.955
    },
    "gld": {
     "ultimo": 326.88,
     "ora": "2026-12-31T16:10:00.000-0500",
     "unita_variazioni": "%",
-    "var_1h": -0.168,
-    "var_4h": -0.183,
+    "var_1h": -0.205,
+    "var_4h": -0.101,
     "var_24h": 1.443
    },
    "usdcny": {
@@ -127,18 +128,18 @@
     "var_4h": 0.0,
     "var_24h": 0.056
    },
-   "punteggio_4h": -0.248,
-   "punteggio_24h": -0.495,
-   "rapporto_oro_argento": 84.28
+   "punteggio_4h": -0.293,
+   "punteggio_24h": -0.491,
+   "rapporto_oro_argento": 84.32
   },
   "etf": {
-   "gld_tonnellate_stimate": 1029.7,
+   "gld_tonnellate_stimate": 1029.9,
    "data": "2026-12-31",
    "giorni_di_storico": 53,
    "nota": "stima: azioni in circolazione x prezzo GLD / prezzo oro",
-   "flusso_5g_t": -1.7,
-   "flusso_20g_t": 4.8,
-   "punteggio": 0.19
+   "flusso_5g_t": -1.4,
+   "flusso_20g_t": 5.1,
+   "punteggio": 0.201
   },
   "nowcast_inflazione": {
    "fonte": "Cleveland Fed",
@@ -362,14 +363,7 @@
    "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
   },
-  "geopolitica": {
-   "intensita_24h": 3.2921,
-   "media_30g": 2.7572,
-   "z": 0.71,
-   "allarme": false,
-   "punteggio": 0.342
-  },
-  "sintesi": "tassi/dollaro ultime 4h contro oro (-0.25)"
+  "sintesi": "tassi/dollaro ultime 4h contro oro (-0.29)"
  },
  "terminale": {
   "peso_nel_bias": 0,
@@ -383,9 +377,9 @@
     "convinzione": 20,
     "frase": "Trend giornaliero ancora in giù (sotto le medie a 20, 50 e 200 giorni) e Fed che vuole alzare a gennaio: più probabile un'altra settimana debole. Il rimbalzo dal minimo di mercoledì (3.582 $), gli ETF di nuovo in acquisto e le tensioni nel Golfo tengono la lettura bassa.",
     "cosa_lo_smentisce": "chiusura di giovedì 31 sopra 3.710 $ (di nuovo sopra la media a 20 giorni)",
-    "ultimo_prezzo": 3590.1,
+    "ultimo_prezzo": 3587.4,
     "ultimo_prezzo_data": "2026-12-31",
-    "da_venerdi_pct": -1.68,
+    "da_venerdi_pct": -1.76,
     "cot": {
      "data": "2026-12-28",
      "netto": 104473,
@@ -400,9 +394,9 @@
     "convinzione": 15,
     "frase": "L'indice tiene sopra le medie a 20 e 50 giorni e la paura è bassa (VIX 14,8): più probabile che regga ancora. La stretta USA sui chip per la Cina, i verbali della Fed e un Capodanno di solito debole tengono la lettura bassa.",
     "cosa_lo_smentisce": "chiusura di giovedì 31 sotto 27.500 (sotto la chiusura di martedì 22 e la media a 50 giorni)",
-    "ultimo_prezzo": 27139.081,
+    "ultimo_prezzo": 27264.361,
     "ultimo_prezzo_data": "2026-12-31",
-    "da_venerdi_pct": -3.09,
+    "da_venerdi_pct": -2.64,
     "cot": {
      "data": "2026-12-28",
      "netto": -14115,
@@ -419,9 +413,9 @@
     "convinzione": 15,
     "frase": "Il migliore dei sei mercati a Natale: rialzo largo, non solo tecnologia, e di nuovo sopra la media a 20 giorni. Più probabile che continui, ma le medie a 50 e 200 giorni sono subito sopra e a Capodanno il Dow di solito rallenta: lettura bassa.",
     "cosa_lo_smentisce": "chiusura di giovedì 31 sotto 49.750 (sotto le chiusure di lunedì e martedì)",
-    "ultimo_prezzo": 49397.86,
+    "ultimo_prezzo": 49520.78,
     "ultimo_prezzo_data": "2026-12-31",
-    "da_venerdi_pct": -2.26,
+    "da_venerdi_pct": -2.02,
     "cot": {
      "data": "2026-12-28",
      "netto": 6283,
@@ -438,9 +432,9 @@
     "convinzione": 15,
     "frase": "Il rimbalzo di Natale è stato piccolo e l'euro resta sotto tutte le medie: la Fed vuole alzare a gennaio, la BCE parla di pausa. A Capodanno l'euro di solito scende (su solo 1 volta su 3): più probabile ancora giù, con lettura bassa perché gli scambi sono pochi.",
     "cosa_lo_smentisce": "chiusura di giovedì 31 sopra 1,0800 (di nuovo sopra la media a 20 giorni)",
-    "ultimo_prezzo": 1.0544,
+    "ultimo_prezzo": 1.0542,
     "ultimo_prezzo_data": "2026-12-31",
-    "da_venerdi_pct": -1.42,
+    "da_venerdi_pct": -1.44,
     "cot": {
      "data": "2026-12-28",
      "netto": -84354,
@@ -457,9 +451,9 @@
     "convinzione": 20,
     "frase": "Resta la valuta più debole delle quattro: PIL inglese rivisto in giù, BoE ferma e dollaro forte. Più probabile ancora giù; lettura bassa perché vicino a 1,27 sono già entrati compratori e il mercato aspetta un rialzo BoE a febbraio.",
     "cosa_lo_smentisce": "chiusura di giovedì 31 sopra 1,2910 (di nuovo sopra la media a 20 giorni)",
-    "ultimo_prezzo": 1.2671,
+    "ultimo_prezzo": 1.2663,
     "ultimo_prezzo_data": "2026-12-31",
-    "da_venerdi_pct": -1.0,
+    "da_venerdi_pct": -1.06,
     "cot": {
      "data": "2026-12-28",
      "netto": -4347,
@@ -476,9 +470,9 @@
     "convinzione": 10,
     "frase": "Ueda non ha dato date e l'inflazione di Tokyo è uscita sotto le attese: lo yen resta debole e il cambio è sopra tutte le medie. Ma siamo attaccati a 162, e con Tokyo chiusa dal 31 un intervento muoverebbe molto: convinzione minima.",
     "cosa_lo_smentisce": "chiusura di giovedì 31 sotto 160,80 (intervento o yen che si rafforza)",
-    "ultimo_prezzo": 162.93,
+    "ultimo_prezzo": 162.94,
     "ultimo_prezzo_data": "2026-12-31",
-    "da_venerdi_pct": 0.62,
+    "da_venerdi_pct": 0.63,
     "cot": {
      "data": "2026-12-28",
      "netto": 40599,
@@ -557,7 +551,7 @@
     "atteso": "giu",
     "dal": "2026-12-04",
     "fino_a": "2026-12-31",
-    "da_allora_pct": -5.75,
+    "da_allora_pct": -5.82,
     "esito": "conferma"
    },
    {
@@ -566,7 +560,7 @@
     "atteso": "giu",
     "dal": "2026-12-04",
     "fino_a": "2026-12-31",
-    "da_allora_pct": 0.91,
+    "da_allora_pct": 1.37,
     "esito": "smentisce"
    },
    {
@@ -575,7 +569,7 @@
     "atteso": "giu",
     "dal": "2026-12-04",
     "fino_a": "2026-12-31",
-    "da_allora_pct": -2.69,
+    "da_allora_pct": -2.44,
     "esito": "conferma"
    },
    {
@@ -584,7 +578,7 @@
     "atteso": "giu",
     "dal": "2026-12-04",
     "fino_a": "2026-12-31",
-    "da_allora_pct": -2.62,
+    "da_allora_pct": -2.64,
     "esito": "conferma"
    },
    {
@@ -593,7 +587,7 @@
     "atteso": "giu",
     "dal": "2026-12-04",
     "fino_a": "2026-12-31",
-    "da_allora_pct": -2.43,
+    "da_allora_pct": -2.49,
     "esito": "conferma"
    },
    {
@@ -602,7 +596,7 @@
     "atteso": "su",
     "dal": "2026-12-04",
     "fino_a": "2026-12-31",
-    "da_allora_pct": 1.41,
+    "da_allora_pct": 1.42,
     "esito": "conferma"
    },
    {
@@ -611,7 +605,7 @@
     "atteso": "su",
     "dal": "2026-12-11",
     "fino_a": "2026-12-31",
-    "da_allora_pct": -2.23,
+    "da_allora_pct": -2.24,
     "esito": "smentisce"
    },
    {
@@ -620,7 +614,7 @@
     "atteso": "su",
     "dal": "2026-10-30",
     "fino_a": "2026-12-31",
-    "da_allora_pct": -5.43,
+    "da_allora_pct": -5.49,
     "esito": "smentisce"
    },
    {
@@ -629,7 +623,7 @@
     "atteso": "giu",
     "dal": "2026-12-11",
     "fino_a": "2026-12-31",
-    "da_allora_pct": 0.97,
+    "da_allora_pct": 0.98,
     "esito": "smentisce"
    }
   ],
@@ -660,13 +654,13 @@
    "GBPUSD": "FRED+CNBC",
    "USDJPY": "FRED+CNBC"
   },
-  "dati_presi_utc": "2026-12-31T19:30:49Z",
+  "dati_presi_utc": "2026-12-31T21:45:40Z",
   "sintesi": "Terminale: oro ribassista 20/100, fondi leggeri (24/100)",
-  "testo_analisti": "Terminale settimanale 28-31 dicembre 2026 (scritto il 2026-12-27, peso zero). XAUUSD: ribassista 20/100, da venerdi' -1.68%, COT fondi 24° pct. US100: rialzista 15/100, da venerdi' -3.09%, COT fondi 82° pct. US30: rialzista 15/100, da venerdi' -2.26%, COT fondi 82° pct. EURUSD: ribassista 15/100, da venerdi' -1.42%, COT fondi 1° pct. GBPUSD: ribassista 20/100, da venerdi' -1.00%, COT fondi 3° pct. USDJPY: rialzista 10/100, da venerdi' +0.62%, COT fondi 48° pct. Fed falco (ultima 2026-12-09, prossima 2027-01-27): grafico XAUUSD conferma, US100 smentisce, US30 conferma, EURUSD conferma, GBPUSD conferma, USDJPY conferma. BCE falco (ultima 2026-12-17, prossima 2027-03-18): grafico EURUSD smentisce. BoE falco (ultima 2026-11-05, prossima 2027-02-04): grafico GBPUSD smentisce. BoJ falco (ultima 2026-12-18, prossima 2027-01-22): grafico USDJPY smentisce.",
+  "testo_analisti": "Terminale settimanale 28-31 dicembre 2026 (scritto il 2026-12-27, peso zero). XAUUSD: ribassista 20/100, da venerdi' -1.76%, COT fondi 24° pct. US100: rialzista 15/100, da venerdi' -2.64%, COT fondi 82° pct. US30: rialzista 15/100, da venerdi' -2.02%, COT fondi 82° pct. EURUSD: ribassista 15/100, da venerdi' -1.44%, COT fondi 1° pct. GBPUSD: ribassista 20/100, da venerdi' -1.06%, COT fondi 3° pct. USDJPY: rialzista 10/100, da venerdi' +0.63%, COT fondi 48° pct. Fed falco (ultima 2026-12-09, prossima 2027-01-27): grafico XAUUSD conferma, US100 smentisce, US30 conferma, EURUSD conferma, GBPUSD conferma, USDJPY conferma. BCE falco (ultima 2026-12-17, prossima 2027-03-18): grafico EURUSD smentisce. BoE falco (ultima 2026-11-05, prossima 2027-02-04): grafico GBPUSD smentisce. BoJ falco (ultima 2026-12-18, prossima 2027-01-22): grafico USDJPY smentisce.",
   "agli_analisti": false
  },
  "news_giudicate": false,
  "fonti_mancanti_testo": "",
- "extra_sintesi": "Terminale: oro ribassista 20/100, fondi leggeri (24/100) | tassi/dollaro ultime 4h contro oro (-0.25)",
+ "extra_sintesi": "Terminale: oro ribassista 20/100, fondi leggeri (24/100) | tassi/dollaro ultime 4h contro oro (-0.29)",
  "ultimo_dato": ""
 }
