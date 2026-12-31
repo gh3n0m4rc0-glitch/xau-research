@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2026-12-31T23:02:08Z",
+ "timestamp_utc": "2026-12-31T23:16:31Z",
  "bias": 0.064,
  "confidence": 0.042,
  "regime": "moderatamente sfavorevole",
@@ -32,7 +32,6 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
-  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -82,7 +81,7 @@
    },
    "oro_futures": {
     "ultimo": 3588.9,
-    "ora": "2026-12-31T17:40:27.000-0500",
+    "ora": "2026-12-31T18:01:11.000-0500",
     "unita_variazioni": "%",
     "var_1h": -0.053,
     "var_4h": -0.003,
@@ -90,7 +89,7 @@
    },
    "argento": {
     "ultimo": 42.54,
-    "ora": "2026-12-31T17:40:40.000-0500",
+    "ora": "2026-12-31T18:01:03.000-0500",
     "unita_variazioni": "%",
     "var_1h": -0.059,
     "var_4h": -0.258,
@@ -98,7 +97,7 @@
    },
    "petrolio_wti": {
     "ultimo": 80.64,
-    "ora": "2026-12-31T17:40:10.000-0500",
+    "ora": "2026-12-31T18:01:22.000-0500",
     "unita_variazioni": "%",
     "var_1h": 0.137,
     "var_4h": -0.012,
@@ -106,7 +105,7 @@
    },
    "rame": {
     "ultimo": 6.026,
-    "ora": "2026-12-31T17:40:02.000-0500",
+    "ora": "2026-12-31T18:01:03.000-0500",
     "unita_variazioni": "%",
     "var_1h": -0.033,
     "var_4h": -0.372,
@@ -343,16 +342,16 @@
      "data": "2026-12-17"
     },
     {
-     "titolo": "The world’s central banks are buying Gold. Shouldn’t americans? - FXStreet",
-     "data": "2026-12-30"
-    },
-    {
      "titolo": "China’s Central Bank Buys Gold for 25th Straight Month in November - Yicai Global",
      "data": "2026-12-08"
     },
     {
      "titolo": "China Keeps Buying Gold – Could Its Reserves Eventually Rival America’s? - CoinWeek",
      "data": "2026-12-08"
+    },
+    {
+     "titolo": "Central Banks Continue to Buy Gold in 2026. Should Your Retirement Account Follow? - Fortune",
+     "data": "2026-12-10"
     },
     {
      "titolo": "China’s net gold imports via Hong Kong fall 18% in November, but inventories remain strong - Kitco",
@@ -362,6 +361,13 @@
    "pboc_mesi_di_acquisti": 25,
    "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
+  },
+  "geopolitica": {
+   "intensita_24h": 3.3228,
+   "media_30g": 2.7572,
+   "z": 0.75,
+   "allarme": false,
+   "punteggio": 0.36
   },
   "sintesi": "nessun segnale extra forte"
  },
