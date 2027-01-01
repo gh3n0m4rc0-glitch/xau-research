@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "timestamp_utc": "2027-01-01T13:16:30Z",
+ "timestamp_utc": "2027-01-01T13:31:42Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
  "sintesi": "Nelle ultime 24 ore: scommesse: \"US x Iran effective ceasefire continues through February 28, 2027?\" -14 punti, ora 15%; paura sui bond (MOVE) +11,7 punti; tasso USA a 2 anni +9,2 pb. Fed del 27/1/27: rialzo al 90%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, il resto normale. Da notare: oro giù insieme alle borse con la paura che sale. 10 numeri controllati con una seconda fonte: 1 da guardare (Tasso reale a 10 anni).",
@@ -25,6 +25,13 @@
    "unita": "pb",
    "peso": 1.5,
    "testo": "Tasso USA a 2 anni +9,2 pb"
+  },
+  {
+   "cosa": "US x Cuba effective ceasefire continues through January 5, 2027?",
+   "variazione": 8.0,
+   "unita": "punti",
+   "peso": 1.0,
+   "testo": "Scommesse: \"US x Cuba effective ceasefire continues through January 5, 2027?\" +8 punti, ora 86%"
   }
  ],
  "mercati": {
@@ -576,8 +583,8 @@
      "verso": "rialzo"
     },
     "polymarket": {
-     "rialzo": 43,
-     "ferma": 50,
+     "rialzo": 44,
+     "ferma": 49,
      "taglio": 7
     }
    },
@@ -619,29 +626,13 @@
  },
  "altre_banche": {
   "scommesse": {
-   "boe": [
-    {
-     "riunione": "2027-02-04",
-     "rialzo": 74,
-     "ferma": 26,
-     "taglio": 1,
-     "scambi": 115400
-    },
-    {
-     "riunione": "2027-04-29",
-     "rialzo": 54,
-     "ferma": 41,
-     "taglio": 5,
-     "scambi": 71733
-    }
-   ],
    "bce": [
     {
      "riunione": "2027-02-04",
-     "rialzo": 8,
-     "ferma": 90,
-     "taglio": 2,
-     "scambi": 174686
+     "rialzo": 6,
+     "ferma": 93,
+     "taglio": 1,
+     "scambi": 176204
     },
     {
      "riunione": "2027-03-18",
@@ -649,6 +640,22 @@
      "ferma": 45,
      "taglio": 2,
      "scambi": 52140
+    }
+   ],
+   "boe": [
+    {
+     "riunione": "2027-02-04",
+     "rialzo": 75,
+     "ferma": 24,
+     "taglio": 0,
+     "scambi": 115718
+    },
+    {
+     "riunione": "2027-04-29",
+     "rialzo": 54,
+     "ferma": 41,
+     "taglio": 5,
+     "scambi": 71733
     }
    ]
   },
@@ -845,62 +852,62 @@
    {
     "domanda": "US x Iran effective ceasefire continues through February 28, 2027?",
     "chance_pct": 15.0,
-    "scambi_24h": 3011925,
+    "scambi_24h": 3024592,
     "var_24h_pct": -14.0
    },
    {
-    "domanda": "Israel x Iran ceasefire continues through January 1, 2027?",
-    "chance_pct": 94.8,
-    "scambi_24h": 1859284,
-    "var_24h_pct": 5.9
+    "domanda": "Israel x Iran ceasefire continues through January 2, 2027?",
+    "chance_pct": 81.5,
+    "scambi_24h": 2226311,
+    "var_24h_pct": 1.5
    },
    {
-    "domanda": "Cuban regime falls by January 31, 2027?",
-    "chance_pct": 2.2,
-    "scambi_24h": 505031,
-    "var_24h_pct": -1.8
+    "domanda": "Cuban regime falls by December 31, 2027?",
+    "chance_pct": 32.5,
+    "scambi_24h": 512762,
+    "var_24h_pct": -2.5
    },
    {
     "domanda": "Will China invade Taiwan by December 31, 2027?",
-    "chance_pct": 9.5,
-    "scambi_24h": 410240,
-    "var_24h_pct": -1.0
+    "chance_pct": 8.5,
+    "scambi_24h": 453882,
+    "var_24h_pct": -2.0
    },
    {
     "domanda": "US x Cuba effective ceasefire continues through January 5, 2027?",
     "chance_pct": 86.5,
-    "scambi_24h": 300165,
-    "var_24h_pct": 5.0
-   },
-   {
-    "domanda": "Russia x Ukraine ceasefire by March 31, 2027?",
-    "chance_pct": 9.5,
-    "scambi_24h": 221492,
-    "var_24h_pct": -1.0
+    "scambi_24h": 291954,
+    "var_24h_pct": 8.0
    },
    {
     "domanda": "US x Iran effective ceasefire continues through January 2, 2027?",
-    "chance_pct": 83.5,
-    "scambi_24h": 189202,
+    "chance_pct": 81.0,
+    "scambi_24h": 246903,
+    "var_24h_pct": 0
+   },
+   {
+    "domanda": "Russia x Ukraine ceasefire by March 31, 2027?",
+    "chance_pct": 10.5,
+    "scambi_24h": 221859,
     "var_24h_pct": 0
    },
    {
     "domanda": "US announces end of Iranian blockade by January 31, 2027?",
     "chance_pct": 8.5,
-    "scambi_24h": 160332,
+    "scambi_24h": 160679,
     "var_24h_pct": 0
    },
    {
     "domanda": "Will the Iranian regime fall by March 31, 2027?",
-    "chance_pct": 4.7,
-    "scambi_24h": 61922,
-    "var_24h_pct": -1.4
+    "chance_pct": 4.4,
+    "scambi_24h": 68610,
+    "var_24h_pct": -1.6
    },
    {
     "domanda": "Will China invade Taiwan by June 30, 2027?",
-    "chance_pct": 5.9,
-    "scambi_24h": 55671,
-    "var_24h_pct": -2.1
+    "chance_pct": 5.5,
+    "scambi_24h": 59158,
+    "var_24h_pct": -1.7
    },
    {
     "domanda": "Will China blockade Taiwan by December 31, 2027?",
@@ -910,8 +917,8 @@
    },
    {
     "domanda": "Cho Jung-tai announced resignation or removal by March 31, 2027?",
-    "chance_pct": 33.0,
-    "scambi_24h": 23959,
+    "chance_pct": 32.5,
+    "scambi_24h": 23945,
     "var_24h_pct": -7.0
    }
   ],
@@ -1017,12 +1024,12 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 104,
+  "titoli_letti": 105,
   "temi": [
    {
     "tema": "guerra",
-    "titoli": 14,
-    "quota_pct": 13,
+    "titoli": 13,
+    "quota_pct": 12,
     "quota_solita_pct": 11,
     "in_accelerazione": false,
     "esempio": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite - Bloomberg.com"
@@ -1211,12 +1218,12 @@
   {
    "fonte": "polymarket",
    "stato": "ok",
-   "letta": "2027-01-01T12:31:59Z"
+   "letta": "2027-01-01T13:31:42Z"
   },
   {
    "fonte": "politica",
    "stato": "ok",
-   "letta": "2027-01-01T12:31:59Z"
+   "letta": "2027-01-01T13:31:42Z"
   },
   {
    "fonte": "riunioni_fed",
@@ -1277,9 +1284,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2027-01-01T13:16:30Z"
+   "letta": "2027-01-01T13:31:42Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 1.7
+ "secondi": 2.6
 }
