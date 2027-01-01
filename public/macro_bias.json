@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2027-01-01T21:16:40Z",
+ "timestamp_utc": "2027-01-01T21:31:49Z",
  "bias": 0.064,
  "confidence": 0.042,
  "regime": "moderatamente sfavorevole",
@@ -32,7 +32,6 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
-  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -356,23 +355,30 @@
    "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
   },
+  "geopolitica": {
+   "intensita_24h": 3.4897,
+   "media_30g": 2.7876,
+   "z": 0.93,
+   "allarme": false,
+   "punteggio": 0.435
+  },
   "sintesi": "nessun segnale extra forte"
  },
  "terminale": {
   "peso_nel_bias": 0,
-  "settimana": "28-31 dicembre 2026",
-  "scritto_il": "2026-12-27",
-  "eta_giorni": 5,
+  "settimana": "4-8 gennaio 2027",
+  "scritto_il": "2027-01-01",
+  "eta_giorni": 0,
   "vecchio": false,
   "mercati": {
    "XAUUSD": {
     "verso": "ribassista",
     "convinzione": 20,
-    "frase": "Trend giornaliero ancora in giù (sotto le medie a 20, 50 e 200 giorni) e Fed che vuole alzare a gennaio: più probabile un'altra settimana debole. Il rimbalzo dal minimo di mercoledì (3.582 $), gli ETF di nuovo in acquisto e le tensioni nel Golfo tengono la lettura bassa.",
-    "cosa_lo_smentisce": "chiusura di giovedì 31 sopra 3.710 $ (di nuovo sopra la media a 20 giorni)",
+    "frase": "Rendimenti e dollaro ai massimi con la Fed pronta ad alzare a gennaio, e prezzo sotto tutte le medie: più probabile un'altra settimana debole. Giovedì però l'oro è salito dell'1,6% con la paura per l'Iran: la lettura resta bassa.",
+    "cosa_lo_smentisce": "chiusura di venerdì 8 sopra 3.690 $ (di nuovo sopra la media a 20 giorni)",
     "ultimo_prezzo": 3588.9,
     "ultimo_prezzo_data": "2026-12-31",
-    "da_venerdi_pct": -1.71,
+    "da_venerdi_pct": null,
     "cot": {
      "data": "2026-12-28",
      "netto": 104473,
@@ -383,13 +389,13 @@
     }
    },
    "US100": {
-    "verso": "rialzista",
+    "verso": "ribassista",
     "convinzione": 15,
-    "frase": "L'indice tiene sopra le medie a 20 e 50 giorni e la paura è bassa (VIX 14,8): più probabile che regga ancora. La stretta USA sui chip per la Cina, i verbali della Fed e un Capodanno di solito debole tengono la lettura bassa.",
-    "cosa_lo_smentisce": "chiusura di giovedì 31 sotto 27.500 (sotto la chiusura di martedì 22 e la media a 50 giorni)",
+    "frase": "Quattro sedute in calo, Treasury a 10 anni al 5,20% e petrolio che risale: più probabile ancora debole. La paura resta contenuta (VIX 17,7) e martedì parte il CES con AMD e Nvidia: può rimbalzare, quindi lettura bassa.",
+    "cosa_lo_smentisce": "chiusura di venerdì 8 sopra 27.800 (sopra la media a 50 giorni e la chiusura di martedì 29)",
     "ultimo_prezzo": 27264.361,
     "ultimo_prezzo_data": "2026-12-31",
-    "da_venerdi_pct": -2.64,
+    "da_venerdi_pct": null,
     "cot": {
      "data": "2026-12-28",
      "netto": -14115,
@@ -402,13 +408,13 @@
     }
    },
    "US30": {
-    "verso": "rialzista",
-    "convinzione": 15,
-    "frase": "Il migliore dei sei mercati a Natale: rialzo largo, non solo tecnologia, e di nuovo sopra la media a 20 giorni. Più probabile che continui, ma le medie a 50 e 200 giorni sono subito sopra e a Capodanno il Dow di solito rallenta: lettura bassa.",
-    "cosa_lo_smentisce": "chiusura di giovedì 31 sotto 49.750 (sotto le chiusure di lunedì e martedì)",
+    "verso": "ribassista",
+    "convinzione": 20,
+    "frase": "Ha perso in quattro giorni tutto il rialzo di Natale ed è sotto tutte le medie: con i rendimenti sopra il 5% e il petrolio che risale è più probabile ancora giù. L'economia USA tiene, quindi la lettura resta bassa.",
+    "cosa_lo_smentisce": "chiusura di venerdì 8 sopra 50.500 (sopra le chiusure di lunedì e martedì)",
     "ultimo_prezzo": 49520.78,
     "ultimo_prezzo_data": "2026-12-31",
-    "da_venerdi_pct": -2.02,
+    "da_venerdi_pct": null,
     "cot": {
      "data": "2026-12-28",
      "netto": 6283,
@@ -422,12 +428,12 @@
    },
    "EURUSD": {
     "verso": "ribassista",
-    "convinzione": 15,
-    "frase": "Il rimbalzo di Natale è stato piccolo e l'euro resta sotto tutte le medie: la Fed vuole alzare a gennaio, la BCE parla di pausa. A Capodanno l'euro di solito scende (su solo 1 volta su 3): più probabile ancora giù, con lettura bassa perché gli scambi sono pochi.",
-    "cosa_lo_smentisce": "chiusura di giovedì 31 sopra 1,0800 (di nuovo sopra la media a 20 giorni)",
+    "convinzione": 20,
+    "frase": "L'euro ha rotto il minimo dell'anno e la differenza dei tassi a favore del dollaro si allarga; l'inflazione europea di mercoledì può uscire bassa e dare ragione alla BCE che si ferma. Più probabile ancora giù, ma è già sceso molto: lettura bassa.",
+    "cosa_lo_smentisce": "chiusura di venerdì 8 sopra 1,0735 (di nuovo sopra la media a 20 giorni)",
     "ultimo_prezzo": 1.054,
     "ultimo_prezzo_data": "2027-01-01",
-    "da_venerdi_pct": -1.46,
+    "da_venerdi_pct": 0.0,
     "cot": {
      "data": "2026-12-28",
      "netto": -84354,
@@ -442,11 +448,11 @@
    "GBPUSD": {
     "verso": "ribassista",
     "convinzione": 20,
-    "frase": "Resta la valuta più debole delle quattro: PIL inglese rivisto in giù, BoE ferma e dollaro forte. Più probabile ancora giù; lettura bassa perché vicino a 1,27 sono già entrati compratori e il mercato aspetta un rialzo BoE a febbraio.",
-    "cosa_lo_smentisce": "chiusura di giovedì 31 sopra 1,2910 (di nuovo sopra la media a 20 giorni)",
+    "frase": "Resta la valuta più debole delle quattro e ha fatto un nuovo minimo da marzo 2025: con il dollaro così forte è più probabile ancora giù. Il rialzo BoE atteso a febbraio e il prezzo già molto basso tengono la lettura bassa.",
+    "cosa_lo_smentisce": "chiusura di venerdì 8 sopra 1,2845 (di nuovo sopra la media a 20 giorni)",
     "ultimo_prezzo": 1.2675,
     "ultimo_prezzo_data": "2027-01-01",
-    "da_venerdi_pct": -0.97,
+    "da_venerdi_pct": 0.04,
     "cot": {
      "data": "2026-12-28",
      "netto": -4347,
@@ -461,11 +467,11 @@
    "USDJPY": {
     "verso": "rialzista",
     "convinzione": 10,
-    "frase": "Ueda non ha dato date e l'inflazione di Tokyo è uscita sotto le attese: lo yen resta debole e il cambio è sopra tutte le medie. Ma siamo attaccati a 162, e con Tokyo chiusa dal 31 un intervento muoverebbe molto: convinzione minima.",
-    "cosa_lo_smentisce": "chiusura di giovedì 31 sotto 160,80 (intervento o yen che si rafforza)",
+    "frase": "I tassi USA spingono il cambio verso 163 e la BoJ non ha fretta: più probabile ancora un po' su. Ma tra 163 e 164 il Giappone è già intervenuto a luglio, insieme agli Stati Uniti: convinzione minima.",
+    "cosa_lo_smentisce": "chiusura di venerdì 8 sotto 161,30 (intervento o yen che si rafforza)",
     "ultimo_prezzo": 162.97,
     "ultimo_prezzo_data": "2026-12-31",
-    "da_venerdi_pct": 0.65,
+    "da_venerdi_pct": null,
     "cot": {
      "data": "2026-12-28",
      "netto": 40599,
@@ -622,24 +628,97 @@
   ],
   "cambiamenti": [],
   "resoconto": [
-   "Settimana di Natale buona per le borse: Dow +1,9% (50.539), Nasdaq 100 +0,6% (28.004), S&P 500 ai massimi dal 13 novembre e VIX a 14,8. Oro -0,5% (3.651,5 $), terza settimana in calo, ma rimbalzato dal minimo di mercoledì (3.582 $).",
-   "Fed: l'inflazione PCE di novembre è uscita in linea (core +0,2%), il PIL è confermato al 4,3% e il rialzo a gennaio resta all'85%, con un altro a marzo al 63%. Il dollaro ha preso fiato dopo otto settimane di rialzi (DXY 106,1, -0,4%): euro 1,0696, sterlina 1,2799, dollaro/yen 161,9.",
-   "Lettura per la settimana di Capodanno (28-31 dicembre, venerdì chiuso): oro più probabilmente giù, Nasdaq e Dow su, euro e sterlina giù, dollaro/yen su di poco. Tutte letture deboli (10-20 su 100): pochi scambi e un solo evento vero, i verbali della Fed di mercoledì.",
-   "Da tenere d'occhio: la stretta USA sui chip per la Cina (indice dei chip -4,4% in settimana), il Golfo (nel fine settimana l'Iran parla di petroliere finite su mine vicino a Hormuz, non confermato) e un possibile intervento del Giappone col dollaro/yen attaccato a 162.",
-   "Date da segnare (ora italiana): notte tra domenica e lunedì sintesi delle opinioni BoJ; lunedì Londra chiusa; mercoledì 15:45 PMI di Chicago e 20:00 verbali della Fed; giovedì 14:30 richieste di disoccupazione, poi si chiude l'anno; venerdì 1 gennaio tutto chiuso; venerdì 8 gennaio il lavoro USA."
+   "Fine anno in calo per quasi tutto: Nasdaq 100 -2,6% (27.264), Dow -2,0% (49.521), oro -1,7% (3.588,9 $), con quattro sedute di borsa di fila in rosso. Il motivo principale: rendimenti in salita, Treasury a 10 anni al 5,20% (+17 punti base in settimana).",
+   "Fed: nei verbali di mercoledì quasi tutti i membri vedono altri rialzi nel 2027, e un paio anche più grandi del solito. Il rialzo del 27 gennaio sale al 90%. Dollaro ai massimi da 22 mesi (DXY 107,4, +1,3%): euro 1,0540 e sterlina 1,2670, minimi da marzo 2025, dollaro/yen 162,97.",
+   "Iran: giovedì il petrolio è salito del 5,6% sulle voci di nuovi attacchi americani; in serata Trump ha detto che niente è imminente. Domenica a Teheran c'è l'incontro con i paesi della regione: l'apertura di domenica notte può essere mossa.",
+   "Lettura per il 4-8 gennaio: oro, Nasdaq, Dow, euro e sterlina più probabilmente giù, dollaro/yen su di poco. Tutte letture deboli (10-20 su 100): il rialzo Fed è già quasi tutto nei prezzi e venerdì il lavoro USA può ribaltare il quadro. Nasdaq e Dow cambiano verso: la settimana scorsa erano dati in salita.",
+   "Date da segnare (ora italiana): martedì 16:00 ISM manifattura e dalle 19:00 il CES con AMD e Nvidia; mercoledì 11:00 inflazione dell'area euro; giovedì 16:00 ISM servizi; venerdì 14:30 lavoro USA. Poi inflazione USA il 13, BoJ il 22 e Fed il 27 gennaio."
   ],
-  "prossimi_eventi": [],
+  "prossimi_eventi": [
+   {
+    "quando": "2027-01-03T23:00:00Z",
+    "evento": "Riaprono i mercati dopo Capodanno; domenica a Teheran l'incontro dell'Iran con i paesi della regione",
+    "impatto": "medio",
+    "previsione": "",
+    "precedente": "",
+    "perche": "notizie di nuovi attacchi USA = petrolio e oro su, borse giù all'apertura; segnali di dialogo = petrolio giù, borse su, oro incerto",
+    "mercati": "XAUUSD US100 US30 EURUSD GBPUSD USDJPY"
+   },
+   {
+    "quando": "2027-01-05T00:55:00Z",
+    "evento": "Fixing di Tokyo del giorno 5 (gotobi)",
+    "impatto": "basso",
+    "previsione": "",
+    "precedente": "",
+    "perche": "le aziende giapponesi comprano dollari: di solito dollaro/yen un po' su prima del fixing. Tokyo ha riaperto lunedì",
+    "mercati": "USDJPY"
+   },
+   {
+    "quando": "2027-01-05T13:00:00Z",
+    "evento": "Germania: inflazione di dicembre (prima stima)",
+    "impatto": "medio",
+    "previsione": "+0,3%",
+    "precedente": "-0,5%",
+    "perche": "sopra le attese = BCE più dura, euro su; in linea = poco effetto; sotto, come in Spagna = BCE ferma, euro giù",
+    "mercati": "EURUSD"
+   },
+   {
+    "quando": "2027-01-05T15:00:00Z",
+    "evento": "ISM manifattura USA (dicembre) e posti di lavoro aperti (JOLTS)",
+    "impatto": "alto",
+    "previsione": "55,2; JOLTS 7,64 milioni",
+    "precedente": "55,4; 7,74 milioni",
+    "perche": "sopra le attese (56 o più, prezzi pagati in salita) = rendimenti e dollaro su, oro giù; in linea = poco effetto; sotto (54 o meno) = rendimenti giù, oro ed euro su",
+    "mercati": "XAUUSD US100 US30 EURUSD GBPUSD USDJPY"
+   },
+   {
+    "quando": "2027-01-05T18:00:00Z",
+    "evento": "CES di Las Vegas: presentazioni di AMD e Nvidia (fino al 9 gennaio)",
+    "impatto": "medio",
+    "previsione": "",
+    "precedente": "",
+    "perche": "novità forti sui chip per l'intelligenza artificiale = Nasdaq su; niente di nuovo = delusione su un settore già debole",
+    "mercati": "US100"
+   },
+   {
+    "quando": "2027-01-06T10:00:00Z",
+    "evento": "Area euro: inflazione di dicembre (prima stima)",
+    "impatto": "alto",
+    "previsione": "3,6%; di fondo 2,5%",
+    "precedente": "3,7%; di fondo 2,4%",
+    "perche": "sopra le attese = più chance di un rialzo BCE a marzo, euro su; in linea = poco effetto; sotto (3,4% o meno) = BCE ferma, euro giù",
+    "mercati": "EURUSD GBPUSD"
+   },
+   {
+    "quando": "2027-01-06T13:15:00Z",
+    "evento": "ADP: posti di lavoro privati USA (dicembre)",
+    "impatto": "medio",
+    "previsione": "40 mila",
+    "precedente": "76 mila",
+    "perche": "sopra le attese = dollaro e rendimenti su; in linea = si aspetta venerdì; sotto = dollaro giù, oro su. Spesso non anticipa il dato di venerdì",
+    "mercati": "XAUUSD US100 US30 EURUSD GBPUSD USDJPY"
+   },
+   {
+    "quando": "2027-01-07T13:30:00Z",
+    "evento": "Richieste di disoccupazione USA",
+    "impatto": "basso",
+    "previsione": "",
+    "precedente": "188 mila",
+    "perche": "sopra 200 mila = lavoro che rallenta, rendimenti giù e oro su; intorno a 190 mila = poco effetto",
+    "mercati": "XAUUSD US100 US30 EURUSD GBPUSD USDJPY"
+   }
+  ],
   "fonti_prezzi": {
-   "XAUUSD": "Yahoo+CNBC",
-   "US100": "FRED+CNBC",
-   "US30": "FRED+CNBC",
-   "EURUSD": "FRED+CNBC",
-   "GBPUSD": "FRED+CNBC",
-   "USDJPY": "FRED+CNBC"
+   "XAUUSD": "Yahoo+lettura",
+   "US100": "FRED",
+   "US30": "FRED",
+   "EURUSD": "FRED+lettura+CNBC",
+   "GBPUSD": "FRED+lettura+CNBC",
+   "USDJPY": "FRED+lettura"
   },
   "dati_presi_utc": "2027-01-01T21:15:36Z",
   "sintesi": "Terminale: oro ribassista 20/100, fondi leggeri (24/100)",
-  "testo_analisti": "Terminale settimanale 28-31 dicembre 2026 (scritto il 2026-12-27, peso zero). XAUUSD: ribassista 20/100, da venerdi' -1.71%, COT fondi 24° pct. US100: rialzista 15/100, da venerdi' -2.64%, COT fondi 82° pct. US30: rialzista 15/100, da venerdi' -2.02%, COT fondi 82° pct. EURUSD: ribassista 15/100, da venerdi' -1.46%, COT fondi 1° pct. GBPUSD: ribassista 20/100, da venerdi' -0.97%, COT fondi 3° pct. USDJPY: rialzista 10/100, da venerdi' +0.65%, COT fondi 48° pct. Fed falco (ultima 2026-12-09, prossima 2027-01-27): grafico XAUUSD conferma, US100 smentisce, US30 conferma, EURUSD conferma, GBPUSD conferma, USDJPY conferma. BCE falco (ultima 2026-12-17, prossima 2027-03-18): grafico EURUSD smentisce. BoE falco (ultima 2026-11-05, prossima 2027-02-04): grafico GBPUSD smentisce. BoJ falco (ultima 2026-12-18, prossima 2027-01-22): grafico USDJPY smentisce.",
+  "testo_analisti": "Terminale settimanale 4-8 gennaio 2027 (scritto il 2027-01-01, peso zero). XAUUSD: ribassista 20/100, COT fondi 24° pct. US100: ribassista 15/100, COT fondi 82° pct. US30: ribassista 20/100, COT fondi 82° pct. EURUSD: ribassista 20/100, da venerdi' +0.00%, COT fondi 1° pct. GBPUSD: ribassista 20/100, da venerdi' +0.04%, COT fondi 3° pct. USDJPY: rialzista 10/100, COT fondi 48° pct. Fed falco (ultima 2026-12-09, prossima 2027-01-27): grafico XAUUSD conferma, US100 smentisce, US30 conferma, EURUSD conferma, GBPUSD conferma, USDJPY conferma. BCE falco (ultima 2026-12-17, prossima 2027-03-18): grafico EURUSD smentisce. BoE falco (ultima 2026-11-05, prossima 2027-02-04): grafico GBPUSD smentisce. BoJ falco (ultima 2026-12-18, prossima 2027-01-22): grafico USDJPY smentisce.",
   "agli_analisti": false
  },
  "news_giudicate": false,
