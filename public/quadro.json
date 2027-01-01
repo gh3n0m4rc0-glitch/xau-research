@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "timestamp_utc": "2027-01-01T00:16:33Z",
+ "timestamp_utc": "2027-01-01T00:22:23Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
  "sintesi": "Nelle ultime 24 ore: tasso USA a 2 anni +13,1 pb; scommesse: \"US x Iran effective ceasefire continues through February 28, 2027?\" -14 punti, ora 15%; paura sui bond (MOVE) +11,7 punti. Fed del 27/1/27: rialzo al 90%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, il resto normale. Da notare: oro giù insieme alle borse con la paura che sale. 16 numeri controllati con una seconda fonte: 1 da guardare (Tasso reale a 10 anni).",
@@ -49,7 +49,7 @@
   },
   {
    "cosa": "bitcoin",
-   "variazione": -4.09,
+   "variazione": -4.11,
    "unita": "%",
    "peso": 1.0,
    "testo": "Bitcoin -4,1%"
@@ -1014,47 +1014,63 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 96,
+  "titoli_letti": 131,
   "temi": [
    {
     "tema": "guerra",
-    "titoli": 19,
-    "quota_pct": 20,
+    "titoli": 21,
+    "quota_pct": 16,
     "quota_solita_pct": 11,
-    "in_accelerazione": true,
-    "esempio": "Why gold prices are plunging amid the Iran war, despite being a supposedly safe asset - ABC News - Breaking News, Latest News and Videos"
+    "in_accelerazione": false,
+    "esempio": "How could the strike on Cuba affect markets? - Kitco"
    },
    {
     "tema": "Fed severa",
-    "titoli": 6,
-    "quota_pct": 6,
+    "titoli": 13,
+    "quota_pct": 10,
     "quota_solita_pct": 5,
-    "in_accelerazione": false,
-    "esempio": "Fed rate hike fears drag gold price towards worst annual loss since 2013 - Mining.com"
+    "in_accelerazione": true,
+    "esempio": "Gold price falls again as the Fed signals more rate hikes - Kitco"
+   },
+   {
+    "tema": "dazi",
+    "titoli": 6,
+    "quota_pct": 5,
+    "quota_solita_pct": 1,
+    "in_accelerazione": true,
+    "esempio": "Precious metals rally as U.S. jobless claims rise, copper surges on new import tariffs – Kitco AM Report - Kitco"
    },
    {
     "tema": "inflazione",
     "titoli": 4,
-    "quota_pct": 4,
+    "quota_pct": 3,
     "quota_solita_pct": 4,
     "in_accelerazione": false,
     "esempio": "Gold price will rise to $4,500/oz in 2027, silver will reach $56/oz as inflation cools and the Fed pauses – J.P. Morgan - Kitco"
    },
    {
-    "tema": "dazi",
-    "titoli": 4,
-    "quota_pct": 4,
+    "tema": "oro da record",
+    "titoli": 3,
+    "quota_pct": 2,
     "quota_solita_pct": 1,
+    "in_accelerazione": false,
+    "esempio": "Gold could return to record highs in 2027 once the Fed blinks – AuAg Funds’ Eric Strand - Kitco"
+   },
+   {
+    "tema": "recessione",
+    "titoli": 2,
+    "quota_pct": 2,
+    "quota_solita_pct": 0,
     "in_accelerazione": false,
     "esempio": "Precious metals rally as U.S. jobless claims rise, copper surges on new import tariffs – Kitco AM Report - Kitco"
    },
    {
-    "tema": "recessione",
-    "titoli": 1,
-    "quota_pct": 1,
-    "quota_solita_pct": 0,
+    "tema": "petrolio",
+    "titoli": 2,
+    "quota_pct": 2,
+    "quota_solita_pct": 1,
     "in_accelerazione": false,
-    "esempio": "Precious metals rally as U.S. jobless claims rise, copper surges on new import tariffs – Kitco AM Report - Kitco"
+    "esempio": "Indian Rupee weakens further as oil prices bounce back - FXStreet"
    },
    {
     "tema": "debito USA",
@@ -1063,14 +1079,6 @@
     "quota_solita_pct": 1,
     "in_accelerazione": false,
     "esempio": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ"
-   },
-   {
-    "tema": "oro da record",
-    "titoli": 1,
-    "quota_pct": 1,
-    "quota_solita_pct": 1,
-    "in_accelerazione": false,
-    "esempio": "Gold and Silver Suffer Worst Years on Record - WSJ"
    }
   ],
   "giorni_di_confronto": 9
@@ -1330,5 +1338,5 @@
   }
  ],
  "pezzi_guasti": [],
- "secondi": 1.7
+ "secondi": 0.7
 }
