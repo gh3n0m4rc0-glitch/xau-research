@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "timestamp_utc": "2027-01-01T01:16:41Z",
+ "timestamp_utc": "2027-01-01T01:31:42Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
  "sintesi": "Nelle ultime 24 ore: tasso USA a 2 anni +13,1 pb; scommesse: \"US x Iran effective ceasefire continues through February 28, 2027?\" -14 punti, ora 15%; paura sui bond (MOVE) +11,7 punti. Fed del 27/1/27: rialzo al 90%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, il resto normale. Da notare: oro giù insieme alle borse con la paura che sale. 16 numeri controllati con una seconda fonte: 1 da guardare (Tasso reale a 10 anni).",
@@ -49,10 +49,10 @@
   },
   {
    "cosa": "bitcoin",
-   "variazione": -4.43,
+   "variazione": -4.61,
    "unita": "%",
-   "peso": 1.1,
-   "testo": "Bitcoin -4,4%"
+   "peso": 1.2,
+   "testo": "Bitcoin -4,6%"
   }
  ],
  "mercati": {
@@ -635,8 +635,8 @@
    "boe": [
     {
      "riunione": "2027-02-04",
-     "rialzo": 75,
-     "ferma": 24,
+     "rialzo": 74,
+     "ferma": 25,
      "taglio": 0,
      "scambi": 114882
     },
@@ -842,73 +842,73 @@
    {
     "domanda": "US x Iran effective ceasefire continues through February 28, 2027?",
     "chance_pct": 15.0,
-    "scambi_24h": 3659528,
+    "scambi_24h": 3106640,
     "var_24h_pct": -14.0
    },
    {
     "domanda": "Israel x Iran ceasefire continues through January 2, 2027?",
-    "chance_pct": 76.5,
-    "scambi_24h": 1128028,
-    "var_24h_pct": -6.0
+    "chance_pct": 82.0,
+    "scambi_24h": 1185496,
+    "var_24h_pct": -1.5
    },
    {
     "domanda": "US x Cuba effective ceasefire continues through December 31, 2026?",
-    "chance_pct": 97.0,
-    "scambi_24h": 650215,
-    "var_24h_pct": 6.5
+    "chance_pct": 96.7,
+    "scambi_24h": 659939,
+    "var_24h_pct": 5.7
    },
    {
     "domanda": "Cuban regime falls by January 31, 2027?",
-    "chance_pct": 5.1,
-    "scambi_24h": 311355,
+    "chance_pct": 5.0,
+    "scambi_24h": 305043,
     "var_24h_pct": 0.5
    },
    {
     "domanda": "Will China invade Taiwan by December 31, 2027?",
     "chance_pct": 9.5,
-    "scambi_24h": 242006,
+    "scambi_24h": 243846,
     "var_24h_pct": -2.0
    },
    {
     "domanda": "Russia x Ukraine ceasefire by March 31, 2027?",
     "chance_pct": 9.5,
-    "scambi_24h": 153427,
+    "scambi_24h": 183089,
     "var_24h_pct": -1.0
    },
    {
     "domanda": "US announces end of Iranian blockade by January 31, 2027?",
     "chance_pct": 8.5,
-    "scambi_24h": 140570,
-    "var_24h_pct": -2.0
+    "scambi_24h": 151961,
+    "var_24h_pct": -3.0
    },
    {
     "domanda": "Will China invade Taiwan by June 30, 2027?",
-    "chance_pct": 7.1,
-    "scambi_24h": 100949,
-    "var_24h_pct": -5.6
+    "chance_pct": 6.9,
+    "scambi_24h": 86585,
+    "var_24h_pct": -2.8
+   },
+   {
+    "domanda": "US x Iran effective ceasefire continues through January 2, 2027?",
+    "chance_pct": 64.0,
+    "scambi_24h": 55134,
+    "var_24h_pct": 0
    },
    {
     "domanda": "Will China blockade Taiwan by December 31, 2027?",
     "chance_pct": 17.0,
-    "scambi_24h": 40499,
-    "var_24h_pct": -2.5
+    "scambi_24h": 39894,
+    "var_24h_pct": -3.0
    },
    {
     "domanda": "Will the Iranian regime fall by March 31, 2027?",
-    "chance_pct": 7.0,
-    "scambi_24h": 39517,
-    "var_24h_pct": 1.1
-   },
-   {
-    "domanda": "US x Iran effective ceasefire continues through January 2, 2027?",
-    "chance_pct": 62.0,
-    "scambi_24h": 39022,
-    "var_24h_pct": 0
+    "chance_pct": 6.6,
+    "scambi_24h": 37697,
+    "var_24h_pct": 0.5
    },
    {
     "domanda": "Will Russia invade another country by December 31, 2027?",
     "chance_pct": 17.5,
-    "scambi_24h": 31643,
+    "scambi_24h": 31650,
     "var_24h_pct": -2.0
    }
   ],
@@ -1014,71 +1014,39 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 130,
+  "titoli_letti": 59,
   "temi": [
    {
     "tema": "guerra",
-    "titoli": 20,
-    "quota_pct": 15,
+    "titoli": 14,
+    "quota_pct": 24,
     "quota_solita_pct": 11,
-    "in_accelerazione": false,
-    "esempio": "How could the strike on Cuba affect markets? - Kitco"
+    "in_accelerazione": true,
+    "esempio": "Trump raises US auto tariffs on Canada in trade war escalation"
    },
    {
     "tema": "Fed severa",
-    "titoli": 12,
-    "quota_pct": 9,
+    "titoli": 3,
+    "quota_pct": 5,
     "quota_solita_pct": 5,
-    "in_accelerazione": true,
-    "esempio": "Gold price falls again as the Fed signals more rate hikes - Kitco"
+    "in_accelerazione": false,
+    "esempio": "Fed rate hike fears drag gold price towards worst annual loss since 2013 - Mining.com"
    },
    {
     "tema": "dazi",
-    "titoli": 7,
-    "quota_pct": 5,
-    "quota_solita_pct": 1,
-    "in_accelerazione": true,
-    "esempio": "Precious metals rally as U.S. jobless claims rise, copper surges on new import tariffs – Kitco AM Report - Kitco"
-   },
-   {
-    "tema": "inflazione",
-    "titoli": 4,
+    "titoli": 2,
     "quota_pct": 3,
-    "quota_solita_pct": 4,
+    "quota_solita_pct": 1,
     "in_accelerazione": false,
-    "esempio": "Gold price will rise to $4,500/oz in 2027, silver will reach $56/oz as inflation cools and the Fed pauses – J.P. Morgan - Kitco"
+    "esempio": "Trump raises US auto tariffs on Canada in trade war escalation"
    },
    {
     "tema": "oro da record",
-    "titoli": 3,
+    "titoli": 1,
     "quota_pct": 2,
     "quota_solita_pct": 1,
     "in_accelerazione": false,
-    "esempio": "Gold could return to record highs in 2027 once the Fed blinks – AuAg Funds’ Eric Strand - Kitco"
-   },
-   {
-    "tema": "recessione",
-    "titoli": 2,
-    "quota_pct": 2,
-    "quota_solita_pct": 0,
-    "in_accelerazione": false,
-    "esempio": "Precious metals rally as U.S. jobless claims rise, copper surges on new import tariffs – Kitco AM Report - Kitco"
-   },
-   {
-    "tema": "debito USA",
-    "titoli": 1,
-    "quota_pct": 1,
-    "quota_solita_pct": 1,
-    "in_accelerazione": false,
-    "esempio": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ"
-   },
-   {
-    "tema": "petrolio",
-    "titoli": 1,
-    "quota_pct": 1,
-    "quota_solita_pct": 1,
-    "in_accelerazione": false,
-    "esempio": "Indian Rupee weakens further as oil prices bounce back - FXStreet"
+    "esempio": "Gold is set to record its worst annual performance since 2013, weighed down by geopolitical conflicts and interest rate hikes. - 富途牛牛"
    }
   ],
   "giorni_di_confronto": 9
@@ -1268,12 +1236,12 @@
   {
    "fonte": "polymarket",
    "stato": "ok",
-   "letta": "2027-01-01T00:31:39Z"
+   "letta": "2027-01-01T01:31:42Z"
   },
   {
    "fonte": "politica",
    "stato": "ok",
-   "letta": "2027-01-01T00:31:39Z"
+   "letta": "2027-01-01T01:31:42Z"
   },
   {
    "fonte": "riunioni_fed",
@@ -1334,9 +1302,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2027-01-01T01:16:41Z"
+   "letta": "2027-01-01T01:31:42Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 2.5
+ "secondi": 2.1
 }
