@@ -1,16 +1,16 @@
 {
- "timestamp_utc": "2027-01-01T04:46:23Z",
- "bias": 0.064,
+ "timestamp_utc": "2027-01-01T05:01:52Z",
+ "bias": 0.071,
  "confidence": 0.042,
  "regime": "moderatamente sfavorevole",
- "summary": "Macro neutrale (bias +0.06, conf 0.04): VIX contro oro (-0.44); tasso 2y (Fed) pro oro (+0.38); inflazione attesa pro oro (+0.34); dollaro contro oro (-0.33) | reale 10y 2.90%",
+ "summary": "Macro neutrale (bias +0.07, conf 0.04): VIX contro oro (-0.44); tasso 2y (Fed) pro oro (+0.38); inflazione attesa pro oro (+0.34); dollaro contro oro (-0.33) | reale 10y 2.90%",
  "components": {
   "real_yield_10y": 0.225,
   "dollar_broad": -0.333,
   "nominal_2y": 0.376,
   "breakeven_10y": 0.34,
   "vix": -0.443,
-  "cot": 0.0
+  "cot": null
  },
  "news": {},
  "risk_flags": [],
@@ -26,10 +26,12 @@
   "nominal_2y": "FRED",
   "breakeven_10y": "FRED",
   "vix": "FRED",
-  "cot": "CFTC",
+  "cot": "MANCA: 500 Server Error: Server Error for url: https://publicreporting.cftc.gov/resource/72hh-3qpy.json?%24",
   "calendario": "ForexFactory"
  },
- "fonti_mancanti": [],
+ "fonti_mancanti": [
+  "cot"
+ ],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
   "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
@@ -74,7 +76,7 @@
    },
    "vix": {
     "ultimo": 17.69,
-    "ora": "2026-12-31T16:15:01.000-0500",
+    "ora": "2026-12-31",
     "unita_variazioni": "punti",
     "var_1h": 0.0,
     "var_4h": 0.0,
@@ -82,7 +84,7 @@
    },
    "oro_futures": {
     "ultimo": 3588.9,
-    "ora": "2026-12-31T19:16:07.000-0500",
+    "ora": "2026-12-31",
     "unita_variazioni": "%",
     "var_1h": 0.0,
     "var_4h": 0.0,
@@ -90,7 +92,7 @@
    },
    "argento": {
     "ultimo": 42.54,
-    "ora": "2026-12-31T19:16:18.000-0500",
+    "ora": "2026-12-31",
     "unita_variazioni": "%",
     "var_1h": 0.0,
     "var_4h": 0.0,
@@ -98,7 +100,7 @@
    },
    "petrolio_wti": {
     "ultimo": 80.64,
-    "ora": "2026-12-31T19:15:55.000-0500",
+    "ora": "2026-12-31",
     "unita_variazioni": "%",
     "var_1h": 0.0,
     "var_4h": 0.0,
@@ -106,7 +108,7 @@
    },
    "rame": {
     "ultimo": 6.026,
-    "ora": "2026-12-31T19:13:54.000-0500",
+    "ora": "2026-12-31",
     "unita_variazioni": "%",
     "var_1h": 0.0,
     "var_4h": 0.0,
@@ -114,7 +116,7 @@
    },
    "gld": {
     "ultimo": 326.88,
-    "ora": "2026-12-31T16:10:00.000-0500",
+    "ora": "2026-12-31",
     "unita_variazioni": "%",
     "var_1h": 0.0,
     "var_4h": 0.0,
@@ -309,14 +311,6 @@
     }
    ]
   },
-  "cot_flusso": {
-   "data": "2026-12-28",
-   "netto_fondi_pct_oi": 28.2,
-   "percentile_3anni": 0.38,
-   "variazione_4sett_pct_oi": 0.2,
-   "flusso_z": 0.06,
-   "punteggio_flusso": 0.038
-  },
   "banche_centrali": {
    "titoli_45g": [
     {
@@ -336,7 +330,7 @@
      "data": "2026-12-17"
     },
     {
-     "titolo": "China’s Central Bank Buys Gold for 25th Straight Month in November - Yicai Global",
+     "titolo": "China’s Central Bank Buys Gold for 25th Straight Month in November - 一财全球Yicai Global",
      "data": "2026-12-08"
     },
     {
@@ -653,7 +647,7 @@
   "agli_analisti": false
  },
  "news_giudicate": false,
- "fonti_mancanti_testo": "",
+ "fonti_mancanti_testo": "posizionamento COT",
  "extra_sintesi": "Terminale: oro ribassista 20/100, fondi leggeri (24/100) | nessun segnale extra forte",
  "ultimo_dato": ""
 }
