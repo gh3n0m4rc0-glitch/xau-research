@@ -1,9 +1,9 @@
 {
  "versione": 1,
- "timestamp_utc": "2027-01-01T09:16:26Z",
+ "timestamp_utc": "2027-01-01T09:31:56Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
- "sintesi": "Nelle ultime 24 ore: scommesse: \"US x Iran effective ceasefire continues through February 28, 2027?\" -14 punti, ora 15%; paura sui bond (MOVE) +11,7 punti; tasso USA a 2 anni +6,9 pb. Fed del 27/1/27: rialzo al 90%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, il resto normale. Da notare: oro giù insieme alle borse con la paura che sale. 10 numeri controllati con una seconda fonte: 1 da guardare (Tasso reale a 10 anni).",
+ "sintesi": "Nelle ultime 24 ore: scommesse: \"US x Iran effective ceasefire continues through February 28, 2027?\" -14 punti, ora 15%; paura sui bond (MOVE) +11,7 punti; scommesse: \"Cho Jung-tai announced resignation or removal by March 31, 2027?\" -10 punti, ora 30%. Fed del 27/1/27: rialzo al 90%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, il resto normale. Da notare: oro giù insieme alle borse con la paura che sale. 10 numeri controllati con una seconda fonte: 1 da guardare (Tasso reale a 10 anni).",
  "cambiato": [
   {
    "cosa": "US x Iran effective ceasefire continues through February 28, 2027?",
@@ -20,18 +20,18 @@
    "testo": "Paura sui bond (MOVE) +11,7 punti"
   },
   {
+   "cosa": "Cho Jung-tai announced resignation or removal by March 31, 2027?",
+   "variazione": -9.5,
+   "unita": "punti",
+   "peso": 1.2,
+   "testo": "Scommesse: \"Cho Jung-tai announced resignation or removal by March 31, 2027?\" -10 punti, ora 30%"
+  },
+  {
    "cosa": "tasso USA a 2 anni",
    "variazione": 6.9,
    "unita": "pb",
    "peso": 1.1,
    "testo": "Tasso USA a 2 anni +6,9 pb"
-  },
-  {
-   "cosa": "US x Cuba effective ceasefire continues through January 5, 2027?",
-   "variazione": 8.0,
-   "unita": "punti",
-   "peso": 1.0,
-   "testo": "Scommesse: \"US x Cuba effective ceasefire continues through January 5, 2027?\" +8 punti, ora 84%"
   }
  ],
  "mercati": {
@@ -583,8 +583,8 @@
      "verso": "rialzo"
     },
     "polymarket": {
-     "rialzo": 48,
-     "ferma": 45,
+     "rialzo": 46,
+     "ferma": 46,
      "taglio": 7
     }
    },
@@ -632,11 +632,11 @@
      "rialzo": 75,
      "ferma": 24,
      "taglio": 1,
-     "scambi": 115365
+     "scambi": 115373
     },
     {
      "riunione": "2027-04-29",
-     "rialzo": 54,
+     "rialzo": 53,
      "ferma": 41,
      "taglio": 5,
      "scambi": 71733
@@ -644,11 +644,18 @@
    ],
    "bce": [
     {
-     "riunione": "2027-03-18",
-     "rialzo": 54,
-     "ferma": 44,
+     "riunione": "2027-02-04",
+     "rialzo": 8,
+     "ferma": 90,
      "taglio": 2,
-     "scambi": 52129
+     "scambi": 174686
+    },
+    {
+     "riunione": "2027-03-18",
+     "rialzo": 52,
+     "ferma": 45,
+     "taglio": 2,
+     "scambi": 52134
     }
    ]
   },
@@ -845,74 +852,74 @@
    {
     "domanda": "US x Iran effective ceasefire continues through February 28, 2027?",
     "chance_pct": 15.0,
-    "scambi_24h": 2897032,
+    "scambi_24h": 2882186,
     "var_24h_pct": -14.0
    },
    {
     "domanda": "Israel x Iran ceasefire continues through January 1, 2027?",
-    "chance_pct": 96.2,
-    "scambi_24h": 1437290,
-    "var_24h_pct": 7.2
+    "chance_pct": 91.9,
+    "scambi_24h": 1541638,
+    "var_24h_pct": 2.9
    },
    {
     "domanda": "Will China invade Taiwan by December 31, 2027?",
-    "chance_pct": 8.5,
-    "scambi_24h": 409517,
-    "var_24h_pct": -3.0
+    "chance_pct": 9.5,
+    "scambi_24h": 360689,
+    "var_24h_pct": -2.0
    },
    {
     "domanda": "US x Cuba effective ceasefire continues through January 5, 2027?",
     "chance_pct": 84.5,
-    "scambi_24h": 372253,
-    "var_24h_pct": 8.0
+    "scambi_24h": 338002,
+    "var_24h_pct": 6.5
    },
    {
     "domanda": "Cuban regime falls by January 31, 2027?",
-    "chance_pct": 4.8,
-    "scambi_24h": 278972,
-    "var_24h_pct": 0.4
+    "chance_pct": 4.5,
+    "scambi_24h": 286135,
+    "var_24h_pct": 0.1
    },
    {
     "domanda": "Russia x Ukraine ceasefire by March 31, 2027?",
-    "chance_pct": 10.5,
-    "scambi_24h": 175773,
-    "var_24h_pct": 0
+    "chance_pct": 10.0,
+    "scambi_24h": 223511,
+    "var_24h_pct": -0.5
    },
    {
     "domanda": "US announces end of Iranian blockade by January 31, 2027?",
     "chance_pct": 9.5,
-    "scambi_24h": 112646,
+    "scambi_24h": 137080,
     "var_24h_pct": 0
    },
    {
     "domanda": "US x Iran effective ceasefire continues through January 2, 2027?",
     "chance_pct": 81.5,
-    "scambi_24h": 111373,
+    "scambi_24h": 116743,
     "var_24h_pct": 0
    },
    {
     "domanda": "Will China invade Taiwan by June 30, 2027?",
-    "chance_pct": 5.7,
-    "scambi_24h": 50294,
-    "var_24h_pct": -2.1
+    "chance_pct": 6.2,
+    "scambi_24h": 57826,
+    "var_24h_pct": -2.2
    },
    {
     "domanda": "Will the Iranian regime fall by March 31, 2027?",
-    "chance_pct": 5.1,
-    "scambi_24h": 47399,
-    "var_24h_pct": -0.5
-   },
-   {
-    "domanda": "Will Russia invade another country by December 31, 2027?",
-    "chance_pct": 17.5,
-    "scambi_24h": 28285,
-    "var_24h_pct": -1.0
+    "chance_pct": 5.8,
+    "scambi_24h": 52964,
+    "var_24h_pct": 0.1
    },
    {
     "domanda": "Will China blockade Taiwan by December 31, 2027?",
     "chance_pct": 16.5,
-    "scambi_24h": 27125,
-    "var_24h_pct": -0.5
+    "scambi_24h": 29607,
+    "var_24h_pct": -1.5
+   },
+   {
+    "domanda": "Cho Jung-tai announced resignation or removal by March 31, 2027?",
+    "chance_pct": 30.5,
+    "scambi_24h": 20542,
+    "var_24h_pct": -9.5
    }
   ],
   "fonte_scommesse": "Polymarket",
@@ -1017,7 +1024,7 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 126,
+  "titoli_letti": 127,
   "temi": [
    {
     "tema": "guerra",
@@ -1029,15 +1036,15 @@
    },
    {
     "tema": "Fed severa",
-    "titoli": 9,
-    "quota_pct": 7,
+    "titoli": 8,
+    "quota_pct": 6,
     "quota_solita_pct": 5,
     "in_accelerazione": false,
     "esempio": "Gold heads for worst year since 2013 amid hawkish Fed outlook - FXStreet"
    },
    {
     "tema": "dazi",
-    "titoli": 8,
+    "titoli": 7,
     "quota_pct": 6,
     "quota_solita_pct": 1,
     "in_accelerazione": true,
@@ -1211,12 +1218,12 @@
   {
    "fonte": "polymarket",
    "stato": "ok",
-   "letta": "2027-01-01T08:31:48Z"
+   "letta": "2027-01-01T09:31:56Z"
   },
   {
    "fonte": "politica",
    "stato": "ok",
-   "letta": "2027-01-01T08:31:48Z"
+   "letta": "2027-01-01T09:31:56Z"
   },
   {
    "fonte": "riunioni_fed",
@@ -1277,9 +1284,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2027-01-01T09:16:26Z"
+   "letta": "2027-01-01T09:31:56Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 1.0
+ "secondi": 2.6
 }
