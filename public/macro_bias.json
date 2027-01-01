@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2027-01-01T07:46:29Z",
+ "timestamp_utc": "2027-01-01T08:01:56Z",
  "bias": 0.064,
  "confidence": 0.042,
  "regime": "moderatamente sfavorevole",
@@ -32,6 +32,7 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
+  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -355,13 +356,6 @@
    "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
   },
-  "geopolitica": {
-   "intensita_24h": 3.9326,
-   "media_30g": 2.7876,
-   "z": 1.52,
-   "allarme": false,
-   "punteggio": 0.641
-  },
   "sintesi": "nessun segnale extra forte"
  },
  "terminale": {
@@ -634,17 +628,7 @@
    "Da tenere d'occhio: la stretta USA sui chip per la Cina (indice dei chip -4,4% in settimana), il Golfo (nel fine settimana l'Iran parla di petroliere finite su mine vicino a Hormuz, non confermato) e un possibile intervento del Giappone col dollaro/yen attaccato a 162.",
    "Date da segnare (ora italiana): notte tra domenica e lunedì sintesi delle opinioni BoJ; lunedì Londra chiusa; mercoledì 15:45 PMI di Chicago e 20:00 verbali della Fed; giovedì 14:30 richieste di disoccupazione, poi si chiude l'anno; venerdì 1 gennaio tutto chiuso; venerdì 8 gennaio il lavoro USA."
   ],
-  "prossimi_eventi": [
-   {
-    "quando": "2027-01-01T08:00:00Z",
-    "evento": "Capodanno: mercati chiusi",
-    "impatto": "basso",
-    "previsione": "",
-    "precedente": "",
-    "perche": "si riparte domenica 3 gennaio alla sera; il primo dato pesante è il lavoro USA di venerdì 8 gennaio",
-    "mercati": "XAUUSD US100 US30 EURUSD GBPUSD USDJPY"
-   }
-  ],
+  "prossimi_eventi": [],
   "fonti_prezzi": {
    "XAUUSD": "Yahoo+CNBC",
    "US100": "FRED+CNBC",
