@@ -1,16 +1,16 @@
 {
  "versione": 1,
- "timestamp_utc": "2026-12-31T23:46:25Z",
+ "timestamp_utc": "2027-01-01T00:02:14Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
- "sintesi": "Nelle ultime 24 ore: tasso USA a 2 anni +12,9 pb; scommesse: \"US x Iran effective ceasefire continues through February 28, 2027?\" -14 punti, ora 15%; paura sui bond (MOVE) +11,7 punti. Fed del 27/1/27: rialzo al 90%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, il resto normale. Da notare: oro giù insieme alle borse con la paura che sale. 16 numeri controllati con una seconda fonte: 1 da guardare (Tasso reale a 10 anni).",
+ "sintesi": "Nelle ultime 24 ore: tasso USA a 2 anni +13,1 pb; scommesse: \"US x Iran effective ceasefire continues through February 28, 2027?\" -14 punti, ora 15%; paura sui bond (MOVE) +11,7 punti. Fed del 27/1/27: rialzo al 90%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, il resto normale. Da notare: oro giù insieme alle borse con la paura che sale. 16 numeri controllati con una seconda fonte: 1 da guardare (Tasso reale a 10 anni).",
  "cambiato": [
   {
    "cosa": "tasso USA a 2 anni",
-   "variazione": 12.9,
+   "variazione": 13.1,
    "unita": "pb",
-   "peso": 2.1,
-   "testo": "Tasso USA a 2 anni +12,9 pb"
+   "peso": 2.2,
+   "testo": "Tasso USA a 2 anni +13,1 pb"
   },
   {
    "cosa": "US x Iran effective ceasefire continues through February 28, 2027?",
@@ -27,25 +27,32 @@
    "testo": "Paura sui bond (MOVE) +11,7 punti"
   },
   {
+   "cosa": "oro",
+   "variazione": 1.92,
+   "unita": "%",
+   "peso": 1.6,
+   "testo": "Oro +1,9%"
+  },
+  {
    "cosa": "tasso reale a 10 anni",
-   "variazione": 8.7,
+   "variazione": 8.8,
    "unita": "pb",
    "peso": 1.5,
-   "testo": "Tasso reale a 10 anni +8,7 pb"
+   "testo": "Tasso reale a 10 anni +8,8 pb"
   },
   {
    "cosa": "petrolio",
-   "variazione": 3.77,
-   "unita": "%",
-   "peso": 1.3,
-   "testo": "Petrolio +3,8%"
-  },
-  {
-   "cosa": "oro",
-   "variazione": 1.47,
+   "variazione": 3.71,
    "unita": "%",
    "peso": 1.2,
-   "testo": "Oro +1,5%"
+   "testo": "Petrolio +3,7%"
+  },
+  {
+   "cosa": "bitcoin",
+   "variazione": -4.17,
+   "unita": "%",
+   "peso": 1.0,
+   "testo": "Bitcoin -4,2%"
   }
  ],
  "mercati": {
@@ -749,11 +756,11 @@
   "nota": "solo dati pubblici: acquisti dichiarati per legge dai dirigenti, scambi fuori borsa, posizioni dichiarate",
   "dirigenti": {
    "giorni": 14,
-   "acquisti": 266,
-   "aziende": 168,
-   "acquisti_dei_capi": 104,
-   "aziende_con_3_o_piu_persone": 9,
-   "valore_mln": 508.2,
+   "acquisti": 205,
+   "aziende": 125,
+   "acquisti_dei_capi": 80,
+   "aziende_con_3_o_piu_persone": 8,
+   "valore_mln": 439.4,
    "moduli_letti_pct": 100,
    "a_gruppi": [
     {
@@ -793,8 +800,8 @@
      "valore_mln": 0.8
     }
    ],
-   "percentile_storico": 45,
-   "di_solito": 170
+   "percentile_storico": 77,
+   "di_solito": 85
   },
   "fuori_borsa": {
    "data": "2026-12-30",
@@ -803,7 +810,7 @@
    "freno_opzioni_mld": 2.55,
    "freno_percentile_2anni": 18
   },
-  "testo": "I dirigenti USA in 14 giorni hanno fatto 266 acquisti da oltre 25 mila dollari in 168 aziende, nella norma per questo periodo dell'anno (45° posto su 100 dal 2006); a gruppi in Sixth Street Lending Partners, Borr Drilling Ltd. Fuori borsa si compra poco (16° posto su 100 in due anni). Le opzioni non frenano la borsa: giornate più larghe."
+  "testo": "I dirigenti USA in 14 giorni hanno fatto 205 acquisti da oltre 25 mila dollari in 125 aziende, nella norma per questo periodo dell'anno (77° posto su 100 dal 2006); a gruppi in Sixth Street Lending Partners, Borr Drilling Ltd. Fuori borsa si compra poco (16° posto su 100 in due anni). Le opzioni non frenano la borsa: giornate più larghe."
  },
  "stress": {
   "data": "2026-12-29",
@@ -1007,13 +1014,13 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 130,
+  "titoli_letti": 131,
   "temi": [
    {
     "tema": "guerra",
     "titoli": 21,
     "quota_pct": 16,
-    "quota_solita_pct": 10,
+    "quota_solita_pct": 11,
     "in_accelerazione": false,
     "esempio": "How could the strike on Cuba affect markets? - Kitco"
    },
@@ -1021,7 +1028,7 @@
     "tema": "Fed severa",
     "titoli": 13,
     "quota_pct": 10,
-    "quota_solita_pct": 4,
+    "quota_solita_pct": 5,
     "in_accelerazione": true,
     "esempio": "Gold price falls again as the Fed signals more rate hikes - Kitco"
    },
@@ -1029,7 +1036,7 @@
     "tema": "dazi",
     "titoli": 6,
     "quota_pct": 5,
-    "quota_solita_pct": 0,
+    "quota_solita_pct": 1,
     "in_accelerazione": true,
     "esempio": "Precious metals rally as U.S. jobless claims rise, copper surges on new import tariffs – Kitco AM Report - Kitco"
    },
@@ -1074,7 +1081,7 @@
     "esempio": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ"
    }
   ],
-  "giorni_di_confronto": 8
+  "giorni_di_confronto": 9
  },
  "prima_dei_dati": [],
  "aste": [],
@@ -1327,9 +1334,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2026-12-31T23:46:25Z"
+   "letta": "2027-01-01T00:02:14Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 0.8
+ "secondi": 1.5
 }
