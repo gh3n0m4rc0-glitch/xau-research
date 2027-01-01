@@ -1,10 +1,17 @@
 {
  "versione": 1,
- "timestamp_utc": "2027-01-01T18:16:28Z",
+ "timestamp_utc": "2027-01-01T18:31:21Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
- "sintesi": "Nelle ultime 24 ore: scommesse: \"US x Iran effective ceasefire continues through February 28, 2027?\" -14 punti, ora 15%; scommesse: \"US x Cuba effective ceasefire continues through January 5, 2027?\" +12 punti, ora 90%. Fed del 27/1/27: rialzo al 90%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, il resto normale. Da notare: oro giù insieme alle borse con la paura che sale. 10 numeri controllati con una seconda fonte: 1 da guardare (Tasso reale a 10 anni).",
+ "sintesi": "Nelle ultime 24 ore: scommesse: \"Israel x Iran ceasefire continues through January 2, 2027?\" -19 punti, ora 56%; scommesse: \"US x Iran effective ceasefire continues through February 28, 2027?\" -14 punti, ora 15%; scommesse: \"US x Cuba effective ceasefire continues through January 5, 2027?\" +12 punti, ora 90%. Fed del 27/1/27: rialzo al 90%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, il resto normale. Da notare: oro giù insieme alle borse con la paura che sale. 10 numeri controllati con una seconda fonte: 1 da guardare (Tasso reale a 10 anni).",
  "cambiato": [
+  {
+   "cosa": "Israel x Iran ceasefire continues through January 2, 2027?",
+   "variazione": -19.0,
+   "unita": "punti",
+   "peso": 2.4,
+   "testo": "Scommesse: \"Israel x Iran ceasefire continues through January 2, 2027?\" -19 punti, ora 56%"
+  },
   {
    "cosa": "US x Iran effective ceasefire continues through February 28, 2027?",
    "variazione": -14.0,
@@ -14,9 +21,9 @@
   },
   {
    "cosa": "US x Cuba effective ceasefire continues through January 5, 2027?",
-   "variazione": 11.5,
+   "variazione": 12.5,
    "unita": "punti",
-   "peso": 1.4,
+   "peso": 1.6,
    "testo": "Scommesse: \"US x Cuba effective ceasefire continues through January 5, 2027?\" +12 punti, ora 90%"
   }
  ],
@@ -626,6 +633,13 @@
      "ferma": 45,
      "taglio": 2,
      "scambi": 52200
+    },
+    {
+     "riunione": "2027-04-29",
+     "rialzo": 17,
+     "ferma": 75,
+     "taglio": 8,
+     "scambi": 30893
     }
    ],
    "boj": [
@@ -635,15 +649,6 @@
      "ferma": 69,
      "taglio": 3,
      "scambi": 60355
-    }
-   ],
-   "boe": [
-    {
-     "riunione": "2027-04-29",
-     "rialzo": 54,
-     "ferma": 42,
-     "taglio": 5,
-     "scambi": 71733
     }
    ]
   },
@@ -840,74 +845,74 @@
    {
     "domanda": "US x Iran effective ceasefire continues through February 28, 2027?",
     "chance_pct": 15.0,
-    "scambi_24h": 3527001,
+    "scambi_24h": 3684681,
     "var_24h_pct": -14.0
    },
    {
     "domanda": "Israel x Iran ceasefire continues through January 2, 2027?",
-    "chance_pct": 71.0,
-    "scambi_24h": 2901237,
-    "var_24h_pct": 2.0
-   },
-   {
-    "domanda": "Cuban regime falls by January 31, 2027?",
-    "chance_pct": 2.1,
-    "scambi_24h": 503082,
-    "var_24h_pct": -2.1
+    "chance_pct": 56.0,
+    "scambi_24h": 3319800,
+    "var_24h_pct": -19.0
    },
    {
     "domanda": "Will China invade Taiwan by December 31, 2027?",
     "chance_pct": 8.5,
-    "scambi_24h": 455645,
+    "scambi_24h": 543133,
     "var_24h_pct": -2.0
    },
    {
+    "domanda": "Cuban regime falls by January 31, 2027?",
+    "chance_pct": 2.1,
+    "scambi_24h": 503154,
+    "var_24h_pct": -1.9
+   },
+   {
     "domanda": "US x Iran effective ceasefire continues through January 2, 2027?",
-    "chance_pct": 70.5,
-    "scambi_24h": 323605,
+    "chance_pct": 47.5,
+    "scambi_24h": 348980,
     "var_24h_pct": 0
    },
    {
     "domanda": "US x Cuba effective ceasefire continues through January 5, 2027?",
-    "chance_pct": 89.5,
-    "scambi_24h": 310951,
-    "var_24h_pct": 11.5
+    "chance_pct": 90.5,
+    "scambi_24h": 312409,
+    "var_24h_pct": 12.5
    },
    {
     "domanda": "Russia x Ukraine ceasefire by March 31, 2027?",
     "chance_pct": 9.5,
-    "scambi_24h": 211574,
+    "scambi_24h": 239822,
     "var_24h_pct": -1.0
    },
    {
     "domanda": "US announces end of Iranian blockade by January 31, 2027?",
     "chance_pct": 7.5,
-    "scambi_24h": 210308,
+    "scambi_24h": 189140,
     "var_24h_pct": -1.0
+   },
+   {
+    "domanda": "Will the Iranian regime fall before 2028?",
+    "chance_pct": 20.5,
+    "scambi_24h": 131478,
+    "var_24h_pct": 1.0
+   },
+   {
+    "domanda": "Will the Iranian regime fall by June 30, 2027?",
+    "chance_pct": 10.5,
+    "scambi_24h": 106448,
+    "var_24h_pct": 0.5
    },
    {
     "domanda": "Will the Iranian regime fall by March 31, 2027?",
     "chance_pct": 5.1,
-    "scambi_24h": 85648,
+    "scambi_24h": 102639,
     "var_24h_pct": -0.4
-   },
-   {
-    "domanda": "Will China invade Taiwan by June 30, 2027?",
-    "chance_pct": 5.1,
-    "scambi_24h": 57484,
-    "var_24h_pct": -4.5
    },
    {
     "domanda": "Will China blockade Taiwan by December 31, 2027?",
     "chance_pct": 16.5,
-    "scambi_24h": 49111,
+    "scambi_24h": 48714,
     "var_24h_pct": -1.0
-   },
-   {
-    "domanda": "Will the Iranian regime fall by June 30, 2027?",
-    "chance_pct": 8.0,
-    "scambi_24h": 29930,
-    "var_24h_pct": -2.0
    }
   ],
   "fonte_scommesse": "Polymarket",
@@ -1012,7 +1017,7 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 120,
+  "titoli_letti": 111,
   "temi": [
    {
     "tema": "guerra",
@@ -1020,12 +1025,12 @@
     "quota_pct": 8,
     "quota_solita_pct": 11,
     "in_accelerazione": false,
-    "esempio": "Gold Price Forecast — XAU/USD ($3,552) $3,669 Upside Target on Iran Strike Risk and 2.90% Real Yields - TradingNEWS"
+    "esempio": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ"
    },
    {
     "tema": "dazi",
-    "titoli": 8,
-    "quota_pct": 7,
+    "titoli": 7,
+    "quota_pct": 6,
     "quota_solita_pct": 1,
     "in_accelerazione": true,
     "esempio": "Precious metals rally on final trading day of 2026 as copper tariffs and geopolitical tensions roil markets – Kitco PM Report - Kitco"
@@ -1033,26 +1038,18 @@
    {
     "tema": "oro da record",
     "titoli": 4,
-    "quota_pct": 3,
+    "quota_pct": 4,
     "quota_solita_pct": 1,
     "in_accelerazione": false,
     "esempio": "Gold could return to record highs in 2027 once the Fed blinks – AuAg Funds’ Eric Strand - Kitco"
    },
    {
-    "tema": "inflazione",
-    "titoli": 2,
-    "quota_pct": 2,
-    "quota_solita_pct": 4,
-    "in_accelerazione": false,
-    "esempio": "U.S. copper tariffs ignite fresh inflation fears, creating another headwind for gold in 2027 - Kitco"
-   },
-   {
     "tema": "debito USA",
-    "titoli": 2,
-    "quota_pct": 2,
+    "titoli": 3,
+    "quota_pct": 3,
     "quota_solita_pct": 1,
     "in_accelerazione": false,
-    "esempio": "Copper jumps 10.84% as Treasury yields rise and dollar gains on Dec. 31 - CEO Economy"
+    "esempio": "This Gold ETF Sees Best Day In Nearly Four Years As Treasury Yields Drop On Bessent's Bond Buyback Move - Stocktwits"
    },
    {
     "tema": "Fed severa",
@@ -1061,6 +1058,14 @@
     "quota_solita_pct": 5,
     "in_accelerazione": false,
     "esempio": "Gold Faces Two More Fed Hikes: Can Low-Cost Miners Absorb More? - Crux Investor"
+   },
+   {
+    "tema": "inflazione",
+    "titoli": 1,
+    "quota_pct": 1,
+    "quota_solita_pct": 4,
+    "in_accelerazione": false,
+    "esempio": "It's a Wrap: 2026 — The year inflation returned, yields surged and the AI trade lost its momentum - investingLive"
    },
    {
     "tema": "banche centrali e oro",
@@ -1198,12 +1203,12 @@
   {
    "fonte": "polymarket",
    "stato": "ok",
-   "letta": "2027-01-01T17:31:45Z"
+   "letta": "2027-01-01T18:31:21Z"
   },
   {
    "fonte": "politica",
    "stato": "ok",
-   "letta": "2027-01-01T17:31:45Z"
+   "letta": "2027-01-01T18:31:21Z"
   },
   {
    "fonte": "riunioni_fed",
@@ -1264,9 +1269,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2027-01-01T18:16:28Z"
+   "letta": "2027-01-01T18:31:21Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 0.8
+ "secondi": 3.1
 }
