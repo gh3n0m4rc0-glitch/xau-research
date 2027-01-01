@@ -1,17 +1,10 @@
 {
  "versione": 1,
- "timestamp_utc": "2027-01-01T23:16:30Z",
+ "timestamp_utc": "2027-01-01T23:31:44Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
- "sintesi": "Nelle ultime 24 ore: scommesse: \"US x Iran effective ceasefire continues through January 2, 2027?\" -62 punti, ora 18%; scommesse: \"US x Iran effective ceasefire continues through February 28, 2027?\" -14 punti, ora 15%; bitcoin -4,8%. Fed del 27/1/27: rialzo al 90%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, il resto normale. Da notare: oro giù insieme alle borse con la paura che sale. 10 numeri controllati con una seconda fonte: 1 da guardare (Tasso reale a 10 anni).",
+ "sintesi": "Nelle ultime 24 ore: scommesse: \"US x Iran effective ceasefire continues through February 28, 2027?\" -14 punti, ora 15%; bitcoin -4,9%; scommesse: \"Israel x Iran ceasefire continues through January 1, 2027?\" +9 punti, ora 92%. Fed del 27/1/27: rialzo al 90%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, il resto normale. Da notare: oro giù insieme alle borse con la paura che sale. 10 numeri controllati con una seconda fonte: 1 da guardare (Tasso reale a 10 anni).",
  "cambiato": [
-  {
-   "cosa": "US x Iran effective ceasefire continues through January 2, 2027?",
-   "variazione": -62.0,
-   "unita": "punti",
-   "peso": 7.8,
-   "testo": "Scommesse: \"US x Iran effective ceasefire continues through January 2, 2027?\" -62 punti, ora 18%"
-  },
   {
    "cosa": "US x Iran effective ceasefire continues through February 28, 2027?",
    "variazione": -14.0,
@@ -21,10 +14,17 @@
   },
   {
    "cosa": "bitcoin",
-   "variazione": -4.76,
+   "variazione": -4.92,
    "unita": "%",
    "peso": 1.2,
-   "testo": "Bitcoin -4,8%"
+   "testo": "Bitcoin -4,9%"
+  },
+  {
+   "cosa": "Israel x Iran ceasefire continues through January 1, 2027?",
+   "variazione": 8.6,
+   "unita": "punti",
+   "peso": 1.1,
+   "testo": "Scommesse: \"Israel x Iran ceasefire continues through January 1, 2027?\" +9 punti, ora 92%"
   }
  ],
  "mercati": {
@@ -563,7 +563,7 @@
     },
     "polymarket": {
      "rialzo": 44,
-     "ferma": 47,
+     "ferma": 46,
      "taglio": 10
     }
    },
@@ -576,8 +576,8 @@
      "verso": "rialzo"
     },
     "polymarket": {
-     "rialzo": 43,
-     "ferma": 50,
+     "rialzo": 44,
+     "ferma": 49,
      "taglio": 7
     }
    },
@@ -625,13 +625,13 @@
      "rialzo": 7,
      "ferma": 93,
      "taglio": 0,
-     "scambi": 197799
+     "scambi": 197802
     },
     {
      "riunione": "2027-03-18",
      "rialzo": 56,
      "ferma": 42,
-     "taglio": 1,
+     "taglio": 2,
      "scambi": 53385
     }
    ],
@@ -837,75 +837,75 @@
   "scommesse": [
    {
     "domanda": "Israel x Iran ceasefire continues through January 1, 2027?",
-    "chance_pct": 96.0,
-    "scambi_24h": 8264422,
-    "var_24h_pct": 6.5
+    "chance_pct": 91.6,
+    "scambi_24h": 12349611,
+    "var_24h_pct": 8.6
    },
    {
     "domanda": "US x Iran effective ceasefire continues through February 28, 2027?",
     "chance_pct": 15.0,
-    "scambi_24h": 3736331,
+    "scambi_24h": 3707025,
     "var_24h_pct": -14.0
    },
    {
     "domanda": "Will China invade Taiwan by December 31, 2027?",
-    "chance_pct": 7.5,
-    "scambi_24h": 675236,
-    "var_24h_pct": -3.0
-   },
-   {
-    "domanda": "US x Iran effective ceasefire continues through January 2, 2027?",
-    "chance_pct": 18.0,
-    "scambi_24h": 630044,
-    "var_24h_pct": -62.0
+    "chance_pct": 8.5,
+    "scambi_24h": 970275,
+    "var_24h_pct": -2.0
    },
    {
     "domanda": "Cuban regime falls by January 31, 2027?",
-    "chance_pct": 2.0,
-    "scambi_24h": 541310,
-    "var_24h_pct": -2.7
+    "chance_pct": 2.4,
+    "scambi_24h": 559470,
+    "var_24h_pct": -2.4
    },
    {
     "domanda": "US x Cuba effective ceasefire continues through January 5, 2027?",
-    "chance_pct": 79.0,
-    "scambi_24h": 473796,
-    "var_24h_pct": 1.0
+    "chance_pct": 82.0,
+    "scambi_24h": 490374,
+    "var_24h_pct": 3.5
    },
    {
     "domanda": "Will the Iranian regime fall by March 31, 2027?",
-    "chance_pct": 6.2,
-    "scambi_24h": 222865,
-    "var_24h_pct": 0.5
-   },
-   {
-    "domanda": "Russia x Ukraine ceasefire by March 31, 2027?",
-    "chance_pct": 9.5,
-    "scambi_24h": 221525,
-    "var_24h_pct": -1.0
+    "chance_pct": 7.0,
+    "scambi_24h": 355147,
+    "var_24h_pct": 0.9
    },
    {
     "domanda": "US announces end of Iranian blockade by January 31, 2027?",
     "chance_pct": 9.5,
-    "scambi_24h": 196388,
+    "scambi_24h": 267765,
     "var_24h_pct": 1.0
    },
    {
     "domanda": "Will the Iranian regime fall before 2028?",
-    "chance_pct": 19.5,
-    "scambi_24h": 151061,
-    "var_24h_pct": 0
+    "chance_pct": 23.0,
+    "scambi_24h": 267171,
+    "var_24h_pct": 3.5
    },
    {
-    "domanda": "Strait of Hormuz traffic returns to normal by March 31, 2027?",
-    "chance_pct": 5.5,
-    "scambi_24h": 125632,
+    "domanda": "Russia x Ukraine ceasefire by March 31, 2027?",
+    "chance_pct": 9.5,
+    "scambi_24h": 243421,
     "var_24h_pct": -1.0
    },
    {
     "domanda": "Will the Iranian regime fall by June 30, 2027?",
-    "chance_pct": 12.5,
-    "scambi_24h": 121266,
-    "var_24h_pct": 2.0
+    "chance_pct": 15.5,
+    "scambi_24h": 211874,
+    "var_24h_pct": 5.0
+   },
+   {
+    "domanda": "Strait of Hormuz traffic returns to normal by March 31, 2027?",
+    "chance_pct": 6.0,
+    "scambi_24h": 175527,
+    "var_24h_pct": -0.5
+   },
+   {
+    "domanda": "US-Iran Nuclear Deal by January 31, 2027?",
+    "chance_pct": 2.2,
+    "scambi_24h": 50995,
+    "var_24h_pct": -1.1
    }
   ],
   "fonte_scommesse": "Polymarket",
@@ -933,6 +933,14 @@
   ],
   "casa_bianca": [],
   "presidente": [
+   {
+    "ora": "2027-01-01T23:17:08Z",
+    "testo": "A STATEMENT FROM DONALD J. TRUMP, PRESIDENT OF THE UNITED STATES OF AMERICA This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been…",
+    "temi": [
+     "iran",
+     "missile"
+    ]
+   },
    {
     "ora": "2026-12-31T19:19:24Z",
     "testo": "The story about me receiving “graphic war pornography” of people and soldiers being vaporized, as though I enjoy it, is FAKE NEWS! Not only don’t I receive it, if I did, I would be repulsed. These are all made up storie…",
@@ -998,13 +1006,6 @@
     "temi": [
      "iran"
     ]
-   },
-   {
-    "ora": "2026-12-25T11:00:20Z",
-    "testo": "Witkoff, Kushner oversee Russia-Ukraine prisoner exchange: https:// abcnews.com/International/witk off-kushner-land-belarus-ahead-russia-ukraine-prisoner/story?utm_source=twitter&utm_medium=social&utm_campaign=dhtwitter…",
-    "temi": [
-     "russia"
-    ]
    }
   ]
  },
@@ -1014,8 +1015,8 @@
   "temi": [
    {
     "tema": "guerra",
-    "titoli": 9,
-    "quota_pct": 8,
+    "titoli": 8,
+    "quota_pct": 7,
     "quota_solita_pct": 11,
     "in_accelerazione": false,
     "esempio": "Exclusive | U.S. Prepares for Possible Second Round of Cuba Strikes, Renews Sweeping Demands - WSJ"
@@ -1051,14 +1052,6 @@
     "quota_solita_pct": 5,
     "in_accelerazione": false,
     "esempio": "What Happens to Gold and Silver Between the Fed’s Last Hike and Its First Cut? - GoldSilver"
-   },
-   {
-    "tema": "Fed morbida",
-    "titoli": 1,
-    "quota_pct": 1,
-    "quota_solita_pct": 0,
-    "in_accelerazione": false,
-    "esempio": "Changjiang Securities: The gold bull market has not ended; a bottom may form in Q1 2027, and positioning need not wait for the Federal Reserve to cut rates. - 富途牛牛"
    },
    {
     "tema": "banche centrali e oro",
@@ -1196,12 +1189,12 @@
   {
    "fonte": "polymarket",
    "stato": "ok",
-   "letta": "2027-01-01T22:32:16Z"
+   "letta": "2027-01-01T23:31:44Z"
   },
   {
    "fonte": "politica",
    "stato": "ok",
-   "letta": "2027-01-01T22:32:16Z"
+   "letta": "2027-01-01T23:31:44Z"
   },
   {
    "fonte": "riunioni_fed",
@@ -1262,9 +1255,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2027-01-01T23:16:30Z"
+   "letta": "2027-01-01T23:31:44Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 0.7
+ "secondi": 2.7
 }
