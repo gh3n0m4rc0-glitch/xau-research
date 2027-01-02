@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2027-01-02T05:31:36Z",
+ "timestamp_utc": "2027-01-02T05:46:37Z",
  "bias": 0.064,
  "confidence": 0.042,
  "regime": "moderatamente sfavorevole",
@@ -32,7 +32,6 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
-  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -356,7 +355,14 @@
    "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
   },
-  "sintesi": "nessun segnale extra forte"
+  "geopolitica": {
+   "intensita_24h": 6.1719,
+   "media_30g": 2.7876,
+   "z": 4.49,
+   "allarme": true,
+   "punteggio": 0.978
+  },
+  "sintesi": "picco di notizie di conflitto"
  },
  "terminale": {
   "peso_nel_bias": 0,
@@ -371,8 +377,8 @@
     "frase": "Rendimenti e dollaro ai massimi con la Fed pronta ad alzare a gennaio, e prezzo sotto tutte le medie: più probabile un'altra settimana debole. Giovedì però l'oro è salito dell'1,6% con la paura per l'Iran: la lettura resta bassa.",
     "cosa_lo_smentisce": "chiusura di venerdì 8 sopra 3.690 $ (di nuovo sopra la media a 20 giorni)",
     "ultimo_prezzo": 3588.9,
-    "ultimo_prezzo_data": "2026-12-31",
-    "da_venerdi_pct": null,
+    "ultimo_prezzo_data": "2027-01-01",
+    "da_venerdi_pct": 0.0,
     "cot": {
      "data": "2026-12-28",
      "netto": 104473,
@@ -543,7 +549,7 @@
     "mercato": "XAUUSD",
     "atteso": "giu",
     "dal": "2026-12-04",
-    "fino_a": "2026-12-31",
+    "fino_a": "2027-01-01",
     "da_allora_pct": -5.78,
     "esito": "conferma"
    },
@@ -703,20 +709,20 @@
    }
   ],
   "fonti_prezzi": {
-   "XAUUSD": "Yahoo+lettura",
+   "XAUUSD": "Yahoo+lettura+CNBC",
    "US100": "FRED",
    "US30": "FRED",
    "EURUSD": "FRED+lettura+CNBC",
    "GBPUSD": "FRED+lettura+CNBC",
    "USDJPY": "FRED+lettura"
   },
-  "dati_presi_utc": "2027-01-02T03:30:46Z",
+  "dati_presi_utc": "2027-01-02T05:45:41Z",
   "sintesi": "Terminale: oro ribassista 20/100, fondi leggeri (24/100)",
-  "testo_analisti": "Terminale settimanale 4-8 gennaio 2027 (scritto il 2027-01-01, peso zero). XAUUSD: ribassista 20/100, COT fondi 24° pct. US100: ribassista 15/100, COT fondi 82° pct. US30: ribassista 20/100, COT fondi 82° pct. EURUSD: ribassista 20/100, da venerdi' +0.00%, COT fondi 1° pct. GBPUSD: ribassista 20/100, da venerdi' +0.04%, COT fondi 3° pct. USDJPY: rialzista 10/100, COT fondi 48° pct. Fed falco (ultima 2026-12-09, prossima 2027-01-27): grafico XAUUSD conferma, US100 smentisce, US30 conferma, EURUSD conferma, GBPUSD conferma, USDJPY conferma. BCE falco (ultima 2026-12-17, prossima 2027-03-18): grafico EURUSD smentisce. BoE falco (ultima 2026-11-05, prossima 2027-02-04): grafico GBPUSD smentisce. BoJ falco (ultima 2026-12-18, prossima 2027-01-22): grafico USDJPY smentisce.",
+  "testo_analisti": "Terminale settimanale 4-8 gennaio 2027 (scritto il 2027-01-01, peso zero). XAUUSD: ribassista 20/100, da venerdi' +0.00%, COT fondi 24° pct. US100: ribassista 15/100, COT fondi 82° pct. US30: ribassista 20/100, COT fondi 82° pct. EURUSD: ribassista 20/100, da venerdi' +0.00%, COT fondi 1° pct. GBPUSD: ribassista 20/100, da venerdi' +0.04%, COT fondi 3° pct. USDJPY: rialzista 10/100, COT fondi 48° pct. Fed falco (ultima 2026-12-09, prossima 2027-01-27): grafico XAUUSD conferma, US100 smentisce, US30 conferma, EURUSD conferma, GBPUSD conferma, USDJPY conferma. BCE falco (ultima 2026-12-17, prossima 2027-03-18): grafico EURUSD smentisce. BoE falco (ultima 2026-11-05, prossima 2027-02-04): grafico GBPUSD smentisce. BoJ falco (ultima 2026-12-18, prossima 2027-01-22): grafico USDJPY smentisce.",
   "agli_analisti": false
  },
  "news_giudicate": false,
  "fonti_mancanti_testo": "",
- "extra_sintesi": "Terminale: oro ribassista 20/100, fondi leggeri (24/100) | nessun segnale extra forte",
+ "extra_sintesi": "Terminale: oro ribassista 20/100, fondi leggeri (24/100) | picco di notizie di conflitto",
  "ultimo_dato": ""
 }
