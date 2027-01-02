@@ -1,5 +1,5 @@
 {
- "timestamp_utc": "2027-01-02T11:16:35Z",
+ "timestamp_utc": "2027-01-02T11:31:18Z",
  "bias": 0.064,
  "confidence": 0.042,
  "regime": "moderatamente sfavorevole",
@@ -32,7 +32,6 @@
  "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
-  "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
   "Myfxbook: 403 Client Error: Forbidden for url: https://www.myfxbook.com/community/outlook/",
   "SGE: en.sge.com.cn: SGE: prezzo non trovato; www.sge.com.cn: SGE: prezzo non trovato"
  ],
@@ -324,12 +323,12 @@
      "data": "2026-12-03"
     },
     {
-     "titolo": "Gold Price Prediction: Central Bank Demand and $5,000 Target - Coinpaper",
-     "data": "2027-01-01"
-    },
-    {
      "titolo": "China extends gold-buying streak to 25 months as central bank demand remains strong - Kitco",
      "data": "2026-12-07"
+    },
+    {
+     "titolo": "Gold Price Prediction: Central Bank Demand and $5,000 Target - Coinpaper",
+     "data": "2027-01-01"
     },
     {
      "titolo": "World Gold Council survey finds 45% of central banks plan to increase gold reserves - Crypto Briefing",
@@ -356,7 +355,14 @@
    "prossimo_dato_pboc_utc": "2027-01-07T01:00:00Z",
    "nota": "regime di fondo, mensile: informativo"
   },
-  "sintesi": "nessun segnale extra forte"
+  "geopolitica": {
+   "intensita_24h": 5.5873,
+   "media_30g": 2.7876,
+   "z": 3.72,
+   "allarme": true,
+   "punteggio": 0.953
+  },
+  "sintesi": "picco di notizie di conflitto"
  },
  "terminale": {
   "peso_nel_bias": 0,
@@ -717,6 +723,6 @@
  },
  "news_giudicate": false,
  "fonti_mancanti_testo": "",
- "extra_sintesi": "Terminale: oro ribassista 20/100, fondi leggeri (24/100) | nessun segnale extra forte",
+ "extra_sintesi": "Terminale: oro ribassista 20/100, fondi leggeri (24/100) | picco di notizie di conflitto",
  "ultimo_dato": ""
 }
