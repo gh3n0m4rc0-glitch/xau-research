@@ -1,10 +1,18 @@
 {
  "versione": 1,
- "timestamp_utc": "2027-01-02T03:46:32Z",
+ "timestamp_utc": "2027-01-02T04:01:58Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
- "sintesi": "Fed del 27/1/27: rialzo al 90%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, il resto normale. Da notare: oro giù insieme alle borse con la paura che sale. 10 numeri controllati con una seconda fonte: 1 da guardare (Tasso reale a 10 anni).",
- "cambiato": [],
+ "sintesi": "Nelle ultime 24 ore: bitcoin -4,1%. Fed del 27/1/27: rialzo al 90%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, il resto normale. Da notare: oro giù insieme alle borse con la paura che sale. 10 numeri controllati con una seconda fonte: 1 da guardare (Tasso reale a 10 anni).",
+ "cambiato": [
+  {
+   "cosa": "bitcoin",
+   "variazione": -4.11,
+   "unita": "%",
+   "peso": 1.0,
+   "testo": "Bitcoin -4,1%"
+  }
+ ],
  "mercati": {
   "XAUUSD": {
    "nome": "oro",
@@ -999,15 +1007,15 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 110,
+  "titoli_letti": 90,
   "temi": [
    {
     "tema": "guerra",
-    "titoli": 13,
-    "quota_pct": 12,
+    "titoli": 12,
+    "quota_pct": 13,
     "quota_solita_pct": 10,
     "in_accelerazione": false,
-    "esempio": "Trump Calls Cuba Strike “Phase One” as Officials Question the Drone Rationale - WSJ"
+    "esempio": "Inside Havana shipyard targeted by US strikes"
    },
    {
     "tema": "oro da record",
@@ -1252,9 +1260,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2027-01-02T03:46:32Z"
+   "letta": "2027-01-02T04:01:58Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 0.8
+ "secondi": 1.2
 }
