@@ -1,12 +1,13 @@
 {
- "timestamp_utc": "2027-01-02T00:02:37Z",
- "bias": 0.009,
- "confidence": 0.003,
+ "timestamp_utc": "2027-01-02T00:16:28Z",
+ "bias": 0.064,
+ "confidence": 0.042,
  "regime": "moderatamente sfavorevole",
- "summary": "Macro neutrale (bias +0.01, conf 0.00): VIX contro oro (-0.44); inflazione attesa pro oro (+0.34); dollaro contro oro (-0.33); rendimenti reali 10y pro oro (+0.23) | reale 10y 2.90%",
+ "summary": "Macro neutrale (bias +0.06, conf 0.04): VIX contro oro (-0.44); tasso 2y (Fed) pro oro (+0.38); inflazione attesa pro oro (+0.34); dollaro contro oro (-0.33) | reale 10y 2.90%",
  "components": {
   "real_yield_10y": 0.225,
   "dollar_broad": -0.333,
+  "nominal_2y": 0.376,
   "breakeven_10y": 0.34,
   "vix": -0.443,
   "cot": 0.0
@@ -22,15 +23,13 @@
  "fonti": {
   "real_yield_10y": "FRED",
   "dollar_broad": "FRED",
-  "nominal_2y": "MANCA: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/int",
+  "nominal_2y": "FRED",
   "breakeven_10y": "FRED",
   "vix": "FRED",
   "cot": "CFTC",
   "calendario": "ForexFactory"
  },
- "fonti_mancanti": [
-  "nominal_2y"
- ],
+ "fonti_mancanti": [],
  "macro_incompleta": false,
  "fonti_extra_mancanti": [
   "GDELT: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2",
@@ -717,7 +716,7 @@
   "agli_analisti": false
  },
  "news_giudicate": false,
- "fonti_mancanti_testo": "tasso 2y (Fed)",
+ "fonti_mancanti_testo": "",
  "extra_sintesi": "Terminale: oro ribassista 20/100, fondi leggeri (24/100) | nessun segnale extra forte",
  "ultimo_dato": ""
 }
