@@ -1,30 +1,16 @@
 {
  "versione": 1,
- "timestamp_utc": "2027-01-02T01:16:50Z",
+ "timestamp_utc": "2027-01-02T01:31:47Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
- "sintesi": "Nelle ultime 24 ore: scommesse: \"US x Iran effective ceasefire continues through February 28, 2027?\" -14 punti, ora 15%; bitcoin -4,7%; scommesse: \"Israel x Iran ceasefire continues through January 1, 2027?\" +10 punti, ora 96%. Fed del 27/1/27: rialzo al 90%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, il resto normale. Da notare: oro giù insieme alle borse con la paura che sale. 10 numeri controllati con una seconda fonte: 1 da guardare (Tasso reale a 10 anni).",
+ "sintesi": "Nelle ultime 24 ore: bitcoin -4,4%. Fed del 27/1/27: rialzo al 90%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, il resto normale. Da notare: oro giù insieme alle borse con la paura che sale. 10 numeri controllati con una seconda fonte: 1 da guardare (Tasso reale a 10 anni).",
  "cambiato": [
   {
-   "cosa": "US x Iran effective ceasefire continues through February 28, 2027?",
-   "variazione": -14.0,
-   "unita": "punti",
-   "peso": 1.8,
-   "testo": "Scommesse: \"US x Iran effective ceasefire continues through February 28, 2027?\" -14 punti, ora 15%"
-  },
-  {
    "cosa": "bitcoin",
-   "variazione": -4.71,
+   "variazione": -4.36,
    "unita": "%",
-   "peso": 1.2,
-   "testo": "Bitcoin -4,7%"
-  },
-  {
-   "cosa": "Israel x Iran ceasefire continues through January 1, 2027?",
-   "variazione": 9.6,
-   "unita": "punti",
-   "peso": 1.2,
-   "testo": "Scommesse: \"Israel x Iran ceasefire continues through January 1, 2027?\" +10 punti, ora 96%"
+   "peso": 1.1,
+   "testo": "Bitcoin -4,4%"
   }
  ],
  "mercati": {
@@ -534,8 +520,8 @@
      "verso": "rialzo"
     },
     "polymarket": {
-     "rialzo": 92,
-     "ferma": 7,
+     "rialzo": 91,
+     "ferma": 8,
      "taglio": 1
     }
    },
@@ -550,7 +536,7 @@
     "polymarket": {
      "rialzo": 72,
      "ferma": 25,
-     "taglio": 3
+     "taglio": 4
     }
    },
    {
@@ -606,16 +592,16 @@
    "chance_mossa_pct": 90,
    "fonti": {
     "future": 88,
-    "polymarket": 93
+    "polymarket": 92
    },
-   "distanza_fra_fonti": 5
+   "distanza_fra_fonti": 4
   },
   "fine_strada": {
    "riunione": "2027-09-15",
    "tasso_atteso": 4.885,
    "mosse_da_25": 3.0
   },
-  "testo": "Prossima Fed il 27/1: rialzo dato al 90% (future 88%, scommesse 93%); entro il 15/9/27 il mercato vede il tasso al 4,88%."
+  "testo": "Prossima Fed il 27/1: rialzo dato al 90% (future 88%, scommesse 92%); entro il 15/9/27 il mercato vede il tasso al 4,88%."
  },
  "altre_banche": {
   "scommesse": {
@@ -625,7 +611,7 @@
      "rialzo": 7,
      "ferma": 93,
      "taglio": 0,
-     "scambi": 197802
+     "scambi": 199117
     },
     {
      "riunione": "2027-03-18",
@@ -637,18 +623,20 @@
    ],
    "boj": [
     {
-     "riunione": "2027-01-22",
-     "rialzo": 3,
-     "ferma": 97,
-     "taglio": 0,
-     "scambi": 73545
-    },
-    {
      "riunione": "2027-04-28",
      "rialzo": 30,
      "ferma": 67,
      "taglio": 3,
      "scambi": 60649
+    }
+   ],
+   "boe": [
+    {
+     "riunione": "2027-04-29",
+     "rialzo": 47,
+     "ferma": 48,
+     "taglio": 5,
+     "scambi": 73299
     }
    ]
   },
@@ -844,75 +832,75 @@
   "scommesse": [
    {
     "domanda": "Israel x Iran ceasefire continues through January 1, 2027?",
-    "chance_pct": 96.0,
-    "scambi_24h": 12930816,
-    "var_24h_pct": 9.6
-   },
-   {
-    "domanda": "US x Iran effective ceasefire continues through February 28, 2027?",
-    "chance_pct": 15.0,
-    "scambi_24h": 4172751,
-    "var_24h_pct": -14.0
+    "chance_pct": 96.7,
+    "scambi_24h": 13123375,
+    "var_24h_pct": 4.2
    },
    {
     "domanda": "Will China invade Taiwan by December 31, 2027?",
     "chance_pct": 8.5,
-    "scambi_24h": 975605,
+    "scambi_24h": 979742,
     "var_24h_pct": -1.0
    },
    {
     "domanda": "Cuban regime falls by January 31, 2027?",
-    "chance_pct": 5.5,
-    "scambi_24h": 788281,
-    "var_24h_pct": 0.4
+    "chance_pct": 5.2,
+    "scambi_24h": 795077,
+    "var_24h_pct": -0.1
    },
    {
     "domanda": "US x Cuba effective ceasefire continues through January 5, 2027?",
-    "chance_pct": 82.0,
-    "scambi_24h": 506401,
-    "var_24h_pct": 1.5
+    "chance_pct": 79.5,
+    "scambi_24h": 525758,
+    "var_24h_pct": 0.5
    },
    {
     "domanda": "Will the Iranian regime fall by March 31, 2027?",
-    "chance_pct": 8.1,
-    "scambi_24h": 386543,
-    "var_24h_pct": 1.1
+    "chance_pct": 8.8,
+    "scambi_24h": 445047,
+    "var_24h_pct": 2.3
    },
    {
     "domanda": "US announces end of Iranian blockade by January 31, 2027?",
-    "chance_pct": 11.5,
-    "scambi_24h": 384688,
-    "var_24h_pct": 3.0
+    "chance_pct": 12.5,
+    "scambi_24h": 381770,
+    "var_24h_pct": 4.0
    },
    {
     "domanda": "Will the Iranian regime fall before 2028?",
-    "chance_pct": 22.5,
-    "scambi_24h": 278472,
-    "var_24h_pct": 3.5
+    "chance_pct": 22.0,
+    "scambi_24h": 279254,
+    "var_24h_pct": 3.0
+   },
+   {
+    "domanda": "Will the Iranian regime fall by June 30, 2027?",
+    "chance_pct": 14.5,
+    "scambi_24h": 226822,
+    "var_24h_pct": 4.0
    },
    {
     "domanda": "Russia x Ukraine ceasefire by March 31, 2027?",
     "chance_pct": 9.5,
-    "scambi_24h": 242142,
+    "scambi_24h": 209930,
     "var_24h_pct": 0
    },
    {
-    "domanda": "Will the Iranian regime fall by June 30, 2027?",
-    "chance_pct": 13.5,
-    "scambi_24h": 224643,
-    "var_24h_pct": 3.0
-   },
-   {
     "domanda": "Strait of Hormuz traffic returns to normal by March 31, 2027?",
-    "chance_pct": 6.0,
-    "scambi_24h": 186434,
-    "var_24h_pct": -0.5
+    "chance_pct": 6.5,
+    "scambi_24h": 187052,
+    "var_24h_pct": 0
    },
    {
     "domanda": "Will China blockade Taiwan by December 31, 2027?",
     "chance_pct": 17.5,
-    "scambi_24h": 103402,
+    "scambi_24h": 103948,
     "var_24h_pct": 0.5
+   },
+   {
+    "domanda": "US-Iran Hormuz Agreement by January 31, 2027?",
+    "chance_pct": 5.5,
+    "scambi_24h": 71372,
+    "var_24h_pct": -0.9
    }
   ],
   "fonte_scommesse": "Polymarket",
@@ -1022,8 +1010,8 @@
   "temi": [
    {
     "tema": "guerra",
-    "titoli": 12,
-    "quota_pct": 10,
+    "titoli": 13,
+    "quota_pct": 11,
     "quota_solita_pct": 10,
     "in_accelerazione": false,
     "esempio": "Exclusive | U.S. Prepares for Possible Second Round of Cuba Strikes, Renews Sweeping Demands - WSJ"
@@ -1035,14 +1023,6 @@
     "quota_solita_pct": 1,
     "in_accelerazione": false,
     "esempio": "Trump Auto-Tariff Increase Tees Up More Talks With Canada - WSJ"
-   },
-   {
-    "tema": "banche centrali e oro",
-    "titoli": 2,
-    "quota_pct": 2,
-    "quota_solita_pct": 0,
-    "in_accelerazione": false,
-    "esempio": "Gold Price Prediction: Central Bank Demand and $5,000 Target - Coinpaper"
    },
    {
     "tema": "oro da record",
@@ -1061,12 +1041,12 @@
     "esempio": "What Happens to Gold and Silver Between the Fed’s Last Hike and Its First Cut? - GoldSilver"
    },
    {
-    "tema": "debito USA",
+    "tema": "banche centrali e oro",
     "titoli": 1,
     "quota_pct": 1,
-    "quota_solita_pct": 1,
+    "quota_solita_pct": 0,
     "in_accelerazione": false,
-    "esempio": "India bonds extend losses into 2027, track US Treasury yields, debt auction - Investify"
+    "esempio": "Gold Price Prediction: Central Bank Demand and $5,000 Target - Coinpaper"
    }
   ],
   "giorni_di_confronto": 10
@@ -1176,9 +1156,9 @@
     "voce": "Fed, chance di una mossa alla prossima riunione",
     "valore": 88.0,
     "fonte": "future",
-    "secondo_valore": 93.0,
+    "secondo_valore": 92.0,
     "seconda_fonte": "polymarket",
-    "differenza": -5.0,
+    "differenza": -4.0,
     "unita": "punti",
     "ok": true
    }
@@ -1196,12 +1176,12 @@
   {
    "fonte": "polymarket",
    "stato": "ok",
-   "letta": "2027-01-02T00:32:26Z"
+   "letta": "2027-01-02T01:31:47Z"
   },
   {
    "fonte": "politica",
    "stato": "ok",
-   "letta": "2027-01-02T00:32:26Z"
+   "letta": "2027-01-02T01:31:47Z"
   },
   {
    "fonte": "riunioni_fed",
@@ -1262,9 +1242,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2027-01-02T01:16:50Z"
+   "letta": "2027-01-02T01:31:47Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 2.0
+ "secondi": 3.3
 }
