@@ -1,10 +1,18 @@
 {
  "versione": 1,
- "timestamp_utc": "2027-01-02T02:46:24Z",
+ "timestamp_utc": "2027-01-02T02:55:17Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
- "sintesi": "Fed del 27/1/27: rialzo al 90%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, il resto normale. Da notare: oro giù insieme alle borse con la paura che sale. 10 numeri controllati con una seconda fonte: 1 da guardare (Tasso reale a 10 anni).",
- "cambiato": [],
+ "sintesi": "Nelle ultime 24 ore: bitcoin -4,0%. Fed del 27/1/27: rialzo al 90%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, il resto normale. Da notare: oro giù insieme alle borse con la paura che sale. 10 numeri controllati con una seconda fonte: 1 da guardare (Tasso reale a 10 anni).",
+ "cambiato": [
+  {
+   "cosa": "bitcoin",
+   "variazione": -4.03,
+   "unita": "%",
+   "peso": 1.0,
+   "testo": "Bitcoin -4,0%"
+  }
+ ],
  "mercati": {
   "XAUUSD": {
    "nome": "oro",
@@ -999,12 +1007,12 @@
  },
  "recessione": [],
  "temi": {
-  "titoli_letti": 115,
+  "titoli_letti": 113,
   "temi": [
    {
     "tema": "guerra",
     "titoli": 13,
-    "quota_pct": 11,
+    "quota_pct": 12,
     "quota_solita_pct": 10,
     "in_accelerazione": false,
     "esempio": "Exclusive | U.S. Prepares for Possible Second Round of Cuba Strikes, Renews Sweeping Demands - WSJ"
@@ -1235,9 +1243,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2027-01-02T02:46:24Z"
+   "letta": "2027-01-02T02:55:17Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 0.7
+ "secondi": 0.9
 }
