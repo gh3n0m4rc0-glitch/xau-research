@@ -1,9 +1,9 @@
 {
  "versione": 1,
- "timestamp_utc": "2027-01-01T23:46:27Z",
+ "timestamp_utc": "2027-01-02T00:02:41Z",
  "peso_nei_bot": 0,
  "nota": "informazioni: nessun bot cambia i trade per questo file",
- "sintesi": "Nelle ultime 24 ore: scommesse: \"US x Iran effective ceasefire continues through February 28, 2027?\" -14 punti, ora 15%; bitcoin -4,7%; scommesse: \"Israel x Iran ceasefire continues through January 1, 2027?\" +9 punti, ora 92%. Fed del 27/1/27: rialzo al 90%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, il resto normale. Da notare: oro giù insieme alle borse con la paura che sale. 10 numeri controllati con una seconda fonte: 1 da guardare (Tasso reale a 10 anni).",
+ "sintesi": "Nelle ultime 24 ore: scommesse: \"US x Iran effective ceasefire continues through February 28, 2027?\" -14 punti, ora 15%; scommesse: \"Israel x Iran ceasefire continues through January 1, 2027?\" +9 punti, ora 92%. Fed del 27/1/27: rialzo al 90%. Movimento atteso: Nasdaq più stretto del solito, Dow più stretto del solito, il resto normale. Da notare: oro giù insieme alle borse con la paura che sale. 10 numeri controllati con una seconda fonte: 1 da guardare (Tasso reale a 10 anni).",
  "cambiato": [
   {
    "cosa": "US x Iran effective ceasefire continues through February 28, 2027?",
@@ -11,13 +11,6 @@
    "unita": "punti",
    "peso": 1.8,
    "testo": "Scommesse: \"US x Iran effective ceasefire continues through February 28, 2027?\" -14 punti, ora 15%"
-  },
-  {
-   "cosa": "bitcoin",
-   "variazione": -4.68,
-   "unita": "%",
-   "peso": 1.2,
-   "testo": "Bitcoin -4,7%"
   },
   {
    "cosa": "Israel x Iran ceasefire continues through January 1, 2027?",
@@ -752,11 +745,11 @@
   "nota": "solo dati pubblici: acquisti dichiarati per legge dai dirigenti, scambi fuori borsa, posizioni dichiarate",
   "dirigenti": {
    "giorni": 14,
-   "acquisti": 216,
-   "aziende": 132,
-   "acquisti_dei_capi": 83,
-   "aziende_con_3_o_piu_persone": 8,
-   "valore_mln": 457.4,
+   "acquisti": 169,
+   "aziende": 102,
+   "acquisti_dei_capi": 67,
+   "aziende_con_3_o_piu_persone": 7,
+   "valore_mln": 431.1,
    "moduli_letti_pct": 100,
    "a_gruppi": [
     {
@@ -796,7 +789,7 @@
      "valore_mln": 0.8
     }
    ],
-   "percentile_storico": 80,
+   "percentile_storico": 62,
    "di_solito": 85
   },
   "fuori_borsa": {
@@ -806,7 +799,7 @@
    "freno_opzioni_mld": 0.79,
    "freno_percentile_2anni": 9
   },
-  "testo": "I dirigenti USA in 14 giorni hanno fatto 216 acquisti da oltre 25 mila dollari in 132 aziende, molti per questo periodo dell'anno (80° posto su 100 dal 2006); a gruppi in Sixth Street Lending Partners, Borr Drilling Ltd. Fuori borsa si compra poco (16° posto su 100 in due anni). Le opzioni non frenano la borsa: giornate più larghe."
+  "testo": "I dirigenti USA in 14 giorni hanno fatto 169 acquisti da oltre 25 mila dollari in 102 aziende, nella norma per questo periodo dell'anno (62° posto su 100 dal 2006); a gruppi in Sixth Street Lending Partners, Borr Drilling Ltd. Fuori borsa si compra poco (16° posto su 100 in due anni). Le opzioni non frenano la borsa: giornate più larghe."
  },
  "stress": {
   "data": "2026-12-30",
@@ -1017,7 +1010,7 @@
     "tema": "guerra",
     "titoli": 8,
     "quota_pct": 7,
-    "quota_solita_pct": 11,
+    "quota_solita_pct": 10,
     "in_accelerazione": false,
     "esempio": "Exclusive | U.S. Prepares for Possible Second Round of Cuba Strikes, Renews Sweeping Demands - WSJ"
    },
@@ -1028,6 +1021,14 @@
     "quota_solita_pct": 1,
     "in_accelerazione": false,
     "esempio": "Copper price soars in New York as Trump imposes tariff on refined metal - Mining.com"
+   },
+   {
+    "tema": "banche centrali e oro",
+    "titoli": 2,
+    "quota_pct": 2,
+    "quota_solita_pct": 0,
+    "in_accelerazione": false,
+    "esempio": "Gold Price Prediction: Central Bank Demand and $5,000 Target - Coinpaper"
    },
    {
     "tema": "oro da record",
@@ -1041,17 +1042,9 @@
     "tema": "Fed severa",
     "titoli": 1,
     "quota_pct": 1,
-    "quota_solita_pct": 5,
+    "quota_solita_pct": 4,
     "in_accelerazione": false,
     "esempio": "What Happens to Gold and Silver Between the Fed’s Last Hike and Its First Cut? - GoldSilver"
-   },
-   {
-    "tema": "banche centrali e oro",
-    "titoli": 1,
-    "quota_pct": 1,
-    "quota_solita_pct": 0,
-    "in_accelerazione": false,
-    "esempio": "Gold Price Prediction: Central Bank Demand and $5,000 Target - Coinpaper"
    },
    {
     "tema": "debito USA",
@@ -1062,7 +1055,7 @@
     "esempio": "India bonds extend losses into 2027, track US Treasury yields, debt auction - Investify"
    }
   ],
-  "giorni_di_confronto": 9
+  "giorni_di_confronto": 10
  },
  "prima_dei_dati": [],
  "aste": [],
@@ -1104,9 +1097,9 @@
     "voce": "Oro: future contro spot",
     "valore": 3588.9,
     "fonte": "CNBC, Comex",
-    "secondo_valore": 3578.29,
+    "secondo_valore": 3577.45,
     "seconda_fonte": "CNBC, spot",
-    "differenza": 0.297,
+    "differenza": 0.32,
     "unita": "%",
     "ok": true,
     "nota": "il future vale un po' di più dello spot: è normale"
@@ -1255,9 +1248,9 @@
   {
    "fonte": "dirigenti",
    "stato": "ok",
-   "letta": "2027-01-01T23:46:27Z"
+   "letta": "2027-01-02T00:02:41Z"
   }
  ],
  "pezzi_guasti": [],
- "secondi": 1.3
+ "secondi": 0.9
 }
